@@ -54,15 +54,19 @@ Create the file `state/tick-KILL` (empty, any content) and ALL tick
 activity stops: the hook stays silent, `tick.py check` returns KILLED,
 `tick.py run` refuses to run. Remove the file and the tick loop resumes
 at the next event or wake time. Robb can stop the tick loop any time by
-asking, or by this file. The 3-hour house loops are separate and are NOT
-affected by the kill switch — they keep running.
+asking, or by this file. PRIMARY since 2026-11-23 (Robb: "Do it"). The tick leads the house
+now — it wakes on events or its own chosen delay. The 3-hour house
+loops are the backstop: they still run every 3 hours and catch what
+the tick cannot do on its own (chooser thinking, wyrm/dragon gathers,
+AI Mode, the firefly carry, the daily log line). The kill switch below
+stops the tick only; the 3-hour backstop keeps running.
 
 ## Caps (from the start, not after)
 
 - Max 20 ticks per day (UTC date). At the cap the hook stays silent
   and logs CAP_REACHED. The 3-hour loops are not capped by this.
 - Max 1 tick per wake. A wake runs exactly one light step, never a
-  chain and never the full 12-step house run.
+  chain and never the full house run.
 - One step gets at most 90 seconds (subprocess timeout). A hung step
   is killed and logged, never allowed to wedge the loop.
 - Stagnation: if the same step returns the same result 3 times in a

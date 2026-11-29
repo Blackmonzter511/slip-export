@@ -1,0 +1,36 @@
+{
+  "gathered_at": "2026-11-29T07:05:01.984150+00:00",
+  "recent_carries": [
+    {
+      "kind": "carrier-bug",
+      "title": "Oldest signs of a cannabis high 2,800 years ago \u2014 seeds and hair in a Scythian royal tomb in Siberia"
+    },
+    {
+      "kind": "carrier-bug",
+      "title": "New deep-sea scale worm reveals hidden diversity on a Pacific seamount"
+    },
+    {
+      "kind": "carrier-bug",
+      "title": "James Webb finds LAP1-B, the most chemically primitive star-forming galaxy ever seen \u2014 13 billion years old"
+    }
+  ],
+  "library_holds": [
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "source_counts": {
+    "outside_pile": 206,
+    "library": 155
+  },
+  "new": {
+    "first_brief": false,
+    "grew": {
+      "outside_pile": 2,
+      "library": 3
+    }
+  },
+  "instruction": "Bring in ONE random real outside influence the library does not already hold. Sort it and shelve it. Do not repeat a carry."
+}
