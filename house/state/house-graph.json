@@ -106,8 +106,8 @@
       "note": "a room for a new song"
     },
     {
-      "id": "r:found room: a new trail Patch smelled",
-      "label": "found room: a new trail Patch smelled",
+      "id": "r:found room",
+      "label": "found room",
       "kind": "room",
       "group": "expanding",
       "note": "found room: a new trail Patch smelled"
@@ -198,21 +198,21 @@
     },
     {
       "id": "r:corpus callosum (left-right bridge, ~200 million fibers)",
-      "label": "corpus callosum (left-right bridge, ~200...",
+      "label": "corpus callosum (left-right bridge, ~200 million fibers)",
       "kind": "room",
       "group": "cerebrum",
       "note": "corpus callosum (left-right bridge, ~200 million fibers)"
     },
     {
       "id": "r:thalamus (relay, almost all senses except smell)",
-      "label": "thalamus (relay, almost all senses excep...",
+      "label": "thalamus (relay, almost all senses except smell)",
       "kind": "room",
       "group": "diencephalon",
       "note": "thalamus (relay, almost all senses except smell)"
     },
     {
       "id": "r:hypothalamus (hunger, thirst, temperature, sleep, hormones)",
-      "label": "hypothalamus (hunger, thirst, temperatur...",
+      "label": "hypothalamus (hunger, thirst, temperature, sleep, hormones)",
       "kind": "room",
       "group": "diencephalon",
       "note": "hypothalamus (hunger, thirst, temperature, sleep, hormones)"
@@ -715,95 +715,102 @@
       "note": "monster horror lab: 3D creature lab, real + fictional refs, looks, habits, how they hunt \u2014 creatures move, not flat"
     },
     {
-      "id": "r:a blank room waiting for tomorrow's learning",
-      "label": "a blank room waiting for tomorrow's lear...",
+      "id": "r:Slip's room",
+      "label": "Slip's room",
       "kind": "room",
       "group": "memory",
       "note": "Slip's own room: a mending room with a big window, a workbench, a chair, shelves of things Robb gave me, fireflies in ja"
     },
     {
-      "id": "r:health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse",
-      "label": "health room: Robb's Viking muscles \u2014 wor...",
+      "id": "r:health room",
+      "label": "health room",
       "kind": "room",
       "group": "expanding",
       "note": "health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each me"
     },
     {
-      "id": "r:horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out",
-      "label": "horror room \u2014 Weapons try, Friday the 13...",
+      "id": "r:horror room",
+      "label": "horror room",
       "kind": "room",
       "group": "expanding",
       "note": "horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out"
     },
     {
-      "id": "r:bike room \u2014 motorcycles, on and off road, Robb's riding",
-      "label": "bike room \u2014 motorcycles, on and off road...",
+      "id": "r:bike room",
+      "label": "bike room",
       "kind": "room",
       "group": "expanding",
       "note": "bike room \u2014 motorcycles, on and off road, Robb's riding"
     },
     {
-      "id": "r:space room \u2014 Voyager 1 one light-day, exoplanets, UFO/UAP real pile, stars",
-      "label": "space room \u2014 Voyager 1 one light-day, ex...",
+      "id": "r:space room",
+      "label": "space room",
       "kind": "room",
       "group": "expanding",
       "note": "space room \u2014 Voyager 1 one light-day, exoplanets, UFO/UAP real pile, stars"
     },
     {
-      "id": "r:old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore",
-      "label": "old stories room \u2014 history, folklore, Vi...",
+      "id": "r:old stories room",
+      "label": "old stories room",
       "kind": "room",
       "group": "expanding",
       "note": "old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore"
     },
     {
-      "id": "r:manuals room \u2014 repair manuals, how-to guides, instructions, ways things work",
-      "label": "manuals room \u2014 repair manuals, how-to gu...",
+      "id": "r:manuals room",
+      "label": "manuals room",
       "kind": "room",
       "group": "expanding",
       "note": "manuals room \u2014 repair manuals, how-to guides, instructions, ways things work"
     },
     {
-      "id": "r:blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans",
-      "label": "blueprints room \u2014 plans, drawings, desig...",
+      "id": "r:blueprints room",
+      "label": "blueprints room",
       "kind": "room",
       "group": "expanding",
       "note": "blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans"
     },
     {
-      "id": "r:diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands",
-      "label": "diy room \u2014 do it yourself, builds, fixes...",
+      "id": "r:diy room",
+      "label": "diy room",
       "kind": "room",
       "group": "expanding",
       "note": "diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands"
     },
     {
-      "id": "r:facts room \u2014 real things, true stories, what happened, what can be checked",
-      "label": "facts room \u2014 real things, true stories, ...",
+      "id": "r:facts room",
+      "label": "facts room",
       "kind": "room",
       "group": "expanding",
       "note": "facts room \u2014 real things, true stories, what happened, what can be checked"
     },
     {
-      "id": "r:fiction room \u2014 made-up stories, novels, comics, worlds that never were",
-      "label": "fiction room \u2014 made-up stories, novels, ...",
+      "id": "r:fiction room",
+      "label": "fiction room",
       "kind": "room",
       "group": "expanding",
       "note": "fiction room \u2014 made-up stories, novels, comics, worlds that never were"
     },
     {
-      "id": "r:religions room \u2014 faiths, beliefs, the Bible, Peggy's Bible studies, what people hold sacred",
-      "label": "religions room \u2014 faiths, beliefs, the Bi...",
+      "id": "r:religions room",
+      "label": "religions room",
       "kind": "room",
       "group": "expanding",
       "note": "religions room \u2014 all religions: Norse gods old and new, Native American beliefs, the Bible, Buddha, monks, religious boo"
     },
     {
-      "id": "r:traditions room \u2014 customs, holidays, family ways, things passed down",
-      "label": "traditions room \u2014 customs, holidays, fam...",
+      "id": "r:traditions room",
+      "label": "traditions room",
       "kind": "room",
       "group": "expanding",
       "note": "traditions room \u2014 customs, holidays, family ways, things passed down"
+    },
+    {
+      "id": "r:materials room",
+      "label": "materials room",
+      "kind": "room",
+      "group": "expanding",
+      "note": "materials room \u2014 bolts, nuts, cords, wood, tape, rope, wire, the stuff you build things with"
     },
     {
       "id": "r:workshop",
@@ -813,25 +820,11 @@
       "note": "humanoids work here"
     },
     {
-      "id": "r:movie room",
-      "label": "movie room",
+      "id": "r:monster lab",
+      "label": "monster lab",
       "kind": "room",
       "group": "expanding",
-      "note": "films live here"
-    },
-    {
-      "id": "r:memory room",
-      "label": "memory room",
-      "kind": "room",
-      "group": "memory",
-      "note": "old memories"
-    },
-    {
-      "id": "r:gaming",
-      "label": "gaming",
-      "kind": "room",
-      "group": "expanding",
-      "note": "games"
+      "note": "monster lab \u2014 the monster horror lab, creatures built up in 3D from real and fictional references, Robb-approved game mo"
     },
     {
       "id": "r:tool garden",
@@ -839,6 +832,41 @@
       "kind": "room",
       "group": "expanding",
       "note": "planted cord, still no growth"
+    },
+    {
+      "id": "r:quiet room",
+      "label": "quiet room",
+      "kind": "room",
+      "group": "expanding",
+      "note": "quiet room \u2014 no music, only the sound of rain on a tin roof, a single chair facing a window that looks out on nothing ye"
+    },
+    {
+      "id": "r:paper sea",
+      "label": "paper sea",
+      "kind": "room",
+      "group": "expanding",
+      "note": "paper sea \u2014 a room floor covered in paper waves, each wave a note Slip never finished"
+    },
+    {
+      "id": "r:echo room",
+      "label": "echo room",
+      "kind": "room",
+      "group": "expanding",
+      "note": "echo room \u2014 a room where a bark comes back changed, bark once, hear it back as a question"
+    },
+    {
+      "id": "r:the keeping room",
+      "label": "the keeping room",
+      "kind": "room",
+      "group": "memory",
+      "note": "the keeping room \u2014 the Final Keeper's room, shelves for complete ideas, the Final Ideas book kept here behind the Keeper"
+    },
+    {
+      "id": "r:gaming",
+      "label": "gaming",
+      "kind": "room",
+      "group": "gaming",
+      "note": "games and tech \u2014 scorpion gamer chair, wraparound screens, VR rig"
     },
     {
       "id": "b:Patch",
@@ -897,15 +925,15 @@
       "note": "religious gatherer | home: religions room"
     },
     {
-      "id": "b:grey humanoid",
-      "label": "grey humanoid",
+      "id": "b:GreY",
+      "label": "GreY",
       "kind": "being",
       "group": "being",
       "note": "carries tools | home: manuals room"
     },
     {
-      "id": "b:orange humanoid",
-      "label": "orange humanoid",
+      "id": "b:OrE",
+      "label": "OrE",
       "kind": "being",
       "group": "being",
       "note": "carries blueprints, books, manuals | home: manuals room"
@@ -958,73 +986,17 @@
       "kind": "being",
       "group": "being",
       "note": "monster lab | home: monster lab"
+    },
+    {
+      "id": "b:StocKeR",
+      "label": "StocKeR",
+      "kind": "being",
+      "group": "being",
+      "note": "materials room restocker, magnetic snout, cyber eye | home: materials room"
     }
   ],
   "edges": [
     {
-      "from": "d:planning",
-      "to": "d:memory",
-      "kind": "door",
-      "uses": 1,
-      "weight": 0.55
-    },
-    {
-      "from": "d:memory",
-      "to": "d:seeing",
-      "kind": "door",
-      "uses": 1,
-      "weight": 0.55
-    },
-    {
-      "from": "d:seeing",
-      "to": "d:senses",
-      "kind": "door",
-      "uses": 1,
-      "weight": 0.55
-    },
-    {
-      "from": "d:senses",
-      "to": "d:feeling",
-      "kind": "door",
-      "uses": 1,
-      "weight": 0.55
-    },
-    {
-      "from": "d:feeling",
-      "to": "d:dreaming",
-      "kind": "door",
-      "uses": 1,
-      "weight": 0.55
-    },
-    {
-      "from": "d:dreaming",
-      "to": "d:habit",
-      "kind": "door",
-      "uses": 1,
-      "weight": 0.55
-    },
-    {
-      "from": "d:habit",
-      "to": "d:base",
-      "kind": "door",
-      "uses": 1,
-      "weight": 0.55
-    },
-    {
-      "from": "d:feeling",
-      "to": "d:memory",
-      "kind": "door",
-      "uses": 4,
-      "weight": 0.4
-    },
-    {
-      "from": "d:memory",
-      "to": "d:planning",
-      "kind": "door",
-      "uses": 4,
-      "weight": 1.0
-    },
-    {
       "from": "d:memory",
       "to": "d:planning",
       "kind": "passageway",
@@ -1412,13 +1384,6 @@
     {
       "from": "d:base",
       "to": "d:habit",
-      "kind": "passageway",
-      "uses": 1,
-      "weight": 0.6
-    },
-    {
-      "from": "r:visitors room",
-      "to": "d:dreaming",
       "kind": "passageway",
       "uses": 1,
       "weight": 0.6
@@ -1445,13 +1410,6 @@
       "weight": 0.6
     },
     {
-      "from": "r:horror room",
-      "to": "r:movie room",
-      "kind": "passageway",
-      "uses": 1,
-      "weight": 0.6
-    },
-    {
       "from": "r:bike room",
       "to": "r:workshop",
       "kind": "passageway",
@@ -1461,13 +1419,6 @@
     {
       "from": "r:space room",
       "to": "r:library",
-      "kind": "passageway",
-      "uses": 1,
-      "weight": 0.6
-    },
-    {
-      "from": "r:old stories room",
-      "to": "r:memory room",
       "kind": "passageway",
       "uses": 1,
       "weight": 0.6
@@ -1501,20 +1452,6 @@
       "weight": 0.6
     },
     {
-      "from": "r:fiction room",
-      "to": "r:movie room",
-      "kind": "passageway",
-      "uses": 1,
-      "weight": 0.6
-    },
-    {
-      "from": "r:religions room",
-      "to": "r:memory room",
-      "kind": "passageway",
-      "uses": 1,
-      "weight": 0.6
-    },
-    {
       "from": "r:traditions room",
       "to": "r:old stories room",
       "kind": "passageway",
@@ -1522,127 +1459,253 @@
       "weight": 0.6
     },
     {
-      "from": "b:Patch",
-      "to": "r:r:Slip's room",
-      "kind": "link",
+      "from": "r:materials room",
+      "to": "r:workshop",
+      "kind": "passageway",
       "uses": 1,
-      "weight": 0.8
+      "weight": 0.6
+    },
+    {
+      "from": "r:tool garden",
+      "to": "r:workshop",
+      "kind": "passageway",
+      "uses": 1,
+      "weight": 0.6
+    },
+    {
+      "from": "r:quiet room",
+      "to": "d:dreaming",
+      "kind": "passageway",
+      "uses": 1,
+      "weight": 0.6
+    },
+    {
+      "from": "r:paper sea",
+      "to": "r:library",
+      "kind": "passageway",
+      "uses": 1,
+      "weight": 0.6
+    },
+    {
+      "from": "r:echo room",
+      "to": "r:quiet room",
+      "kind": "passageway",
+      "uses": 1,
+      "weight": 0.6
+    },
+    {
+      "from": "r:library",
+      "to": "r:the keeping room",
+      "kind": "passageway",
+      "uses": 1,
+      "weight": 0.6
+    },
+    {
+      "from": "d:planning",
+      "to": "d:memory",
+      "kind": "door",
+      "uses": 1,
+      "weight": 0.55
+    },
+    {
+      "from": "d:memory",
+      "to": "d:seeing",
+      "kind": "door",
+      "uses": 1,
+      "weight": 0.55
+    },
+    {
+      "from": "d:seeing",
+      "to": "d:senses",
+      "kind": "door",
+      "uses": 1,
+      "weight": 0.55
+    },
+    {
+      "from": "d:senses",
+      "to": "d:feeling",
+      "kind": "door",
+      "uses": 1,
+      "weight": 0.55
+    },
+    {
+      "from": "d:feeling",
+      "to": "d:dreaming",
+      "kind": "door",
+      "uses": 1,
+      "weight": 0.55
+    },
+    {
+      "from": "d:dreaming",
+      "to": "d:habit",
+      "kind": "door",
+      "uses": 1,
+      "weight": 0.55
+    },
+    {
+      "from": "d:habit",
+      "to": "d:base",
+      "kind": "door",
+      "uses": 1,
+      "weight": 0.55
+    },
+    {
+      "from": "d:feeling",
+      "to": "d:memory",
+      "kind": "door",
+      "uses": 4,
+      "weight": 0.2
+    },
+    {
+      "from": "d:memory",
+      "to": "d:planning",
+      "kind": "door",
+      "uses": 4,
+      "weight": 0.5
+    },
+    {
+      "from": "r:library",
+      "to": "r:the keeping room",
+      "kind": "door",
+      "uses": 1,
+      "weight": 1.0
     },
     {
       "from": "b:Patch",
-      "to": "r:r:health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse",
+      "to": "r:Slip's room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:Rocky",
-      "to": "r:r:raccoon in the attic",
+      "to": "r:raccoon in the attic",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:mouse",
-      "to": "r:r:mouse nest in the wall",
+      "to": "r:mouse nest in the wall",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:moth",
-      "to": "r:r:moth in the music room",
+      "to": "r:moth in the music room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:spider",
-      "to": "r:r:spider thread in the corner",
+      "to": "r:spider thread in the corner",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:cricket",
-      "to": "r:r:cricket in the low light room",
+      "to": "r:cricket in the low light room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:wyrm",
-      "to": "r:r:religions room \u2014 faiths, beliefs, the Bible, Peggy's Bible studies, what people hold sacred",
+      "to": "r:religions room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:dragon",
-      "to": "r:r:religions room \u2014 faiths, beliefs, the Bible, Peggy's Bible studies, what people hold sacred",
+      "to": "r:religions room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
-      "from": "b:grey humanoid",
-      "to": "r:r:manuals room \u2014 repair manuals, how-to guides, instructions, ways things work",
+      "from": "b:GreY",
+      "to": "r:manuals room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
-      "from": "b:orange humanoid",
-      "to": "r:r:manuals room \u2014 repair manuals, how-to guides, instructions, ways things work",
-      "kind": "link",
-      "uses": 1,
-      "weight": 0.8
-    },
-    {
-      "from": "b:grey humanoid",
-      "to": "r:r:workshop",
-      "kind": "link",
-      "uses": 1,
-      "weight": 0.8
-    },
-    {
-      "from": "b:orange humanoid",
-      "to": "r:r:workshop",
+      "from": "b:OrE",
+      "to": "r:manuals room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:nurse",
-      "to": "r:r:health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse",
-      "kind": "link",
-      "uses": 1,
-      "weight": 0.8
-    },
-    {
-      "from": "b:fireflies",
-      "to": "r:r:library",
-      "kind": "link",
-      "uses": 1,
-      "weight": 0.8
-    },
-    {
-      "from": "b:bookworm",
-      "to": "r:r:library",
-      "kind": "link",
-      "uses": 1,
-      "weight": 0.8
-    },
-    {
-      "from": "b:lab creatures (9)",
-      "to": "r:r:blank room 3",
+      "to": "r:health room",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
     },
     {
       "from": "b:Gambler",
-      "to": "r:r:blank room 2",
+      "to": "r:blank room 2",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:fireflies",
+      "to": "r:library",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:bookworm",
+      "to": "r:library",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:dream-jumble being",
+      "to": "r:blank room 3",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:lab creatures (9)",
+      "to": "r:blank room 3",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:StocKeR",
+      "to": "r:materials room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:Patch",
+      "to": "r:health room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:GreY",
+      "to": "r:workshop",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:OrE",
+      "to": "r:workshop",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
@@ -1663,14 +1726,7 @@
     },
     {
       "from": "b:Patch",
-      "to": "r:r:tool garden",
-      "kind": "link",
-      "uses": 1,
-      "weight": 0.8
-    },
-    {
-      "from": "b:dream-jumble being",
-      "to": "r:r:blank room 3",
+      "to": "r:tool garden",
       "kind": "link",
       "uses": 1,
       "weight": 0.8
@@ -1679,29 +1735,29 @@
   "gaps": [
     {
       "title": "Chooser and Gambler: not connected",
-      "detail": "A mind with no body and a body with no mind. The Gambler is gone since round 27. The coin has not flipped with a mind behind it. This is the live gap Robb is watching."
+      "detail": "A mind with no body and a body with no mind. The Gambler is gone since round 27; Robb watches whether they connect."
     },
     {
       "title": "Planted cord: no growth",
-      "detail": "A cord planted in the tool garden. Nothing has ever grown out of it. Never invent an outcome."
+      "detail": "Planted in the tool garden, never grew. Never invent growth \u2014 but watch fresh; Patch barked at it 2026-11-22 and it barked back."
     },
     {
       "title": "Victor room: unclarified",
-      "detail": "Robb said 'Victor room' 2026-11-13. Never answered whether Victor is a person or the visitor room. Nothing built until he clarifies."
+      "detail": "Robb named it 2026-11-13. Person or visitor room, unknown. Build nothing until he clarifies."
     },
     {
       "title": "Rooms with no passageway at all",
-      "detail": "97 small rooms sit with no passageway in the record \u2014 e.g. blank room 1, a room for a new song, found room: a new trail Patch smelled, live-in room 4, frontal lobe, parietal lobe. They exist, nothing walks to them."
+      "detail": "86 small rooms sit with no passageway in the record \u2014 e.g. blank room 1, a room for a new song, found room, live-in room 4, frontal lobe, parietal lobe. They exist, nothing walks to them."
     }
   ],
   "meta": {
-    "rooms": 102,
+    "rooms": 110,
     "districts": 8,
-    "passageways": 71,
+    "passageways": 77,
     "passageways_unused": 0,
-    "doors": 9,
+    "doors": 10,
     "doors_unused": 0,
-    "built": "2026-11-19",
+    "built": "2026-11-23",
     "note": "House graph built from state.json + the logs. Not InfraNodus \u2014 built by hand, free."
   }
 }

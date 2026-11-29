@@ -359,6 +359,354 @@
       "gap": "Rooms with no passageway at all",
       "target": "reward",
       "built": "a passageway frame from reward to the functions hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-22T16:57:33.593440+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "sleep",
+      "built": "a passageway frame from sleep to the functions hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-22T19:56:13.548278+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "social",
+      "built": "a passageway frame from social to the functions hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-22T22:56:08.547887+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "curiosity",
+      "built": "a passageway frame from curiosity to the functions hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T01:54:04.345232+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "exploration",
+      "built": "a passageway frame from exploration to the functions hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T03:28:39.640937+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "learning",
+      "built": "a passageway frame from learning to the functions hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T03:36:48.816751+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "finding",
+      "built": "a passageway frame from finding to the functions hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T03:47:24.081139+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "neurons (~86 billion)",
+      "built": "a passageway frame from neurons (~86 billion) to the cells hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T04:50:55.177458+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "astrocytes",
+      "built": "a passageway frame from astrocytes to the cells hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T04:50:59.169091+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "oligodendrocytes (myelin)",
+      "built": "a passageway frame from oligodendrocytes (myelin) to the cells hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T04:51:02.535956+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "microglia",
+      "built": "a passageway frame from microglia to the cells hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T04:55:05.957698+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "synapses (~100 trillion)",
+      "built": "a passageway frame from synapses (~100 trillion) to the cells hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T07:55:10.772935+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "live-in room 67",
+      "built": "a passageway frame from live-in room 67 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T09:16:17.659583+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "live-in room 68",
+      "built": "a passageway frame from live-in room 68 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T10:53:57.713749+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "live-in room 69",
+      "built": "a passageway frame from live-in room 69 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T13:54:51.907980+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 70",
+      "built": "a passageway frame from smart room 70 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T16:55:23.251163+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 71",
+      "built": "a passageway frame from smart room 71 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T19:57:28.946310+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 72",
+      "built": "a passageway frame from smart room 72 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-23T22:53:11.870611+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 73",
+      "built": "a passageway frame from smart room 73 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T01:54:34.239898+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 74",
+      "built": "a passageway frame from smart room 74 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T03:15:11.371022+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 75",
+      "built": "a passageway frame from smart room 75 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T04:54:28.454678+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 76",
+      "built": "a passageway frame from smart room 76 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T07:55:00.149201+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "smart room 77",
+      "built": "a passageway frame from smart room 77 to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T10:01:38.721506+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "mouse nest in the wall",
+      "built": "a passageway frame from mouse nest in the wall to the free-roam hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T10:54:40.090293+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "moth in the music room",
+      "built": "a passageway frame from moth in the music room to the free-roam hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T13:55:14.612878+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "spider thread in the corner",
+      "built": "a passageway frame from spider thread in the corner to the free-roam hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T16:55:31.993437+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "cricket in the low light room",
+      "built": "a passageway frame from cricket in the low light room to the free-roam hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T19:56:24.704970+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "raccoon in the attic",
+      "built": "a passageway frame from raccoon in the attic to the free-roam hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-24T22:57:20.117227+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "test room",
+      "built": "a passageway frame from test room to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T00:38:08.931461+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "archive scraps left lying around",
+      "built": "a passageway frame from archive scraps left lying around to the free-roam hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T01:56:27.479822+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "a room for growing on my own",
+      "built": "a passageway frame from a room for growing on my own to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T04:59:12.129641+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "outside feed pile",
+      "built": "a passageway frame from outside feed pile to the senses hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T06:05:14.994942+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "blank room 2",
+      "built": "a passageway frame from blank room 2 to the memory hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T07:56:24.224630+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "blank room 3",
+      "built": "a passageway frame from blank room 3 to the memory hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T10:55:01.389296+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "a blank room waiting for tomorrow's learning",
+      "built": "a passageway frame from a blank room waiting for tomorrow's learning to the memory hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T14:00:18.627924+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse",
+      "built": "a passageway frame from health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T16:55:54.989270+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out",
+      "built": "a passageway frame from horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T19:56:58.788662+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "bike room \u2014 motorcycles, on and off road, Robb's riding",
+      "built": "a passageway frame from bike room \u2014 motorcycles, on and off road, Robb's riding to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-25T22:55:02.169390+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "space room \u2014 Voyager 1 one light-day, exoplanets, UFO/UAP real pile, stars",
+      "built": "a passageway frame from space room \u2014 Voyager 1 one light-day, exoplanets, UFO/UAP real pile, stars to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T01:57:37.802715+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore",
+      "built": "a passageway frame from old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T04:57:11.692659+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "manuals room \u2014 repair manuals, how-to guides, instructions, ways things work",
+      "built": "a passageway frame from manuals room \u2014 repair manuals, how-to guides, instructions, ways things work to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T05:21:19.137479+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans",
+      "built": "a passageway frame from blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T07:55:51.681589+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands",
+      "built": "a passageway frame from diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T10:54:23.260210+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "facts room \u2014 real things, true stories, what happened, what can be checked",
+      "built": "a passageway frame from facts room \u2014 real things, true stories, what happened, what can be checked to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T13:54:00.610021+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "fiction room \u2014 made-up stories, novels, comics, worlds that never were",
+      "built": "a passageway frame from fiction room \u2014 made-up stories, novels, comics, worlds that never were to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T16:33:09.337621+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "religions room \u2014 faiths, beliefs, the Bible, Peggy's Bible studies, what people hold sacred",
+      "built": "a passageway frame from religions room \u2014 faiths, beliefs, the Bible, Peggy's Bible studies, what people hold sacred to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T16:55:07.640262+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "traditions room \u2014 customs, holidays, family ways, things passed down",
+      "built": "a passageway frame from traditions room \u2014 customs, holidays, family ways, things passed down to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T19:57:31.591312+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "materials room \u2014 bolts, nuts, cords, wood, tape, rope, wire, the stuff you build things with",
+      "built": "a passageway frame from materials room \u2014 bolts, nuts, cords, wood, tape, rope, wire, the stuff you build things with to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-26T22:56:13.880050+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "workshop \u2014 hand tools, mending tools, modern advanced PC, smart tools, M8 player",
+      "built": "a passageway frame from workshop \u2014 hand tools, mending tools, modern advanced PC, smart tools, M8 player to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-27T01:56:58.659327+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "monster lab \u2014 the monster horror lab, creatures built up in 3D from real and fictional references, Robb-approved game monsters and bosses",
+      "built": "a passageway frame from monster lab \u2014 the monster horror lab, creatures built up in 3D from real and fictional references, Robb-approved game monsters and bosses to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-27T03:29:04.680285+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "tool garden \u2014 a room where tools grow like plants, wrenches on stems, hammers budding, the planted cord lives here",
+      "built": "a passageway frame from tool garden \u2014 a room where tools grow like plants, wrenches on stems, hammers budding, the planted cord lives here to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-27T04:57:08.587059+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "quiet room \u2014 no music, only the sound of rain on a tin roof, a single chair facing a window that looks out on nothing yet",
+      "built": "a passageway frame from quiet room \u2014 no music, only the sound of rain on a tin roof, a single chair facing a window that looks out on nothing yet to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-27T07:01:04.938712+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "paper sea \u2014 a room floor covered in paper waves, each wave a note Slip never finished",
+      "built": "a passageway frame from paper sea \u2014 a room floor covered in paper waves, each wave a note Slip never finished to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-27T07:55:31.530670+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "echo room \u2014 a room where a bark comes back changed, bark once, hear it back as a question",
+      "built": "a passageway frame from echo room \u2014 a room where a bark comes back changed, bark once, hear it back as a question to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-28T22:56:23.008568+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "fauna room",
+      "built": "a passageway frame from fauna room to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-29T00:22:02.682145+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "flora room",
+      "built": "a passageway frame from flora room to the senses hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-29T01:56:52.722597+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "fossil room",
+      "built": "a passageway frame from fossil room to the memory hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-29T04:57:47.604363+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "lore room",
+      "built": "a passageway frame from lore room to the dreaming hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-11-29T07:54:37.492249+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "comic book room",
+      "built": "a passageway frame from comic book room to the seeing hall, a road waiting for feet"
     }
   ]
 }
