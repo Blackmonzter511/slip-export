@@ -1,0 +1,252 @@
+{
+  "built": "2026-11-23",
+  "door": "one door from the library, brass-keyed \u2014 only the Keeper's key opens it. The bookworm cannot get in.",
+  "room": "the keeping room",
+  "shelves": [
+    {
+      "complete_idea": "ONE fused head \u2014 single stitched face, three glowing yellow eyes, huge open mouth, long stitched tongue. Doc Oc tail, fluid tanks, body screens, firefly ribs, lantern, stitched patches, Patch satchel. Dog legs, 4 arms. Never two heads.",
+      "final": "Fused boss (Slip + Patch)",
+      "fingerprint": "90499f4771dadd0ea492a666a75447e0753fd7bc246d6e600e01ece061fc8877",
+      "kept": "2026-11-23",
+      "lives_in": "monster_lab.py, slip-patch fused boss",
+      "reference": "~/workspace/imagine_media/fused-boss-agreed-reference.webp",
+      "shelf": 1,
+      "statue": "~/workspace/imagine_media/media-generation-statue-fused-boss-0-421dc999-2f49-48f9-8cb2-2a40aae3199b.jpg"
+    },
+    {
+      "complete_idea": "Tool-lender, latch-tester, drawer-rememberer. Lock picking tools, jeweler's magnifier headset.",
+      "final": "Rocky the raccoon \u2014 purposes and gear",
+      "fingerprint": "c1e608e0c13ec3dcda214153a85d7d6e0a8d1281aa83c6a881569bd576263e1b",
+      "kept": "2026-11-23",
+      "lives_in": "pest_brains.py, raccoon brain (purpose + gear fields)",
+      "reference": "~/workspace/imagine_media/media-generation-rocky-gear-v2-0-db77fdd6-415f-49df-b621-f5a1090e038c.jpg",
+      "shelf": 2,
+      "statue": "~/workspace/imagine_media/media-generation-statue-rocky-0-2d8a28f2-a59c-4f67-8560-b6d14f0753ac.jpg"
+    },
+    {
+      "complete_idea": "Hooded, weathered old face with white hair at the edges of the hood. Patched coat with stitched pockets, ink fingers, two ink-dark eyes (left reads what was agreed, right reads what is written), book chained to wrist, brass key on a cord, nib pen. NOT bald, NOT blue-grey, NOT young \u2014 the library v2/v3 and keeping-room v2 images drifted and are dead as look references. Little pointy ears stick through the hood.",
+      "final": "The Final Keeper",
+      "fingerprint": "32a25ce891c6c5abbde9128c51ca0e1a7ff7cfc531292f53a7003bf0c8cf289b",
+      "kept": "2026-11-23",
+      "lives_in": "final_keeper.py, KEEPER_BRAIN",
+      "reference": "~/workspace/imagine_media/final-keeper-reference-robb.jpg",
+      "shelf": 3,
+      "statue": "~/workspace/imagine_media/statue-final-keeper-v2.jpg"
+    },
+    {
+      "complete_idea": "Eight lab monsters, words-locked: swamp riser (cyclops center eye, elongated head, big mouth, biomech fins), house crawler (long arms, long fingers, bad-experiment build), wall creeper (spider-jointed wall legs, claws and suction pads), cyber-bio hardcore (less human, long mouths, long arms, long fingers), cyber tiny dancer (tiny, dances in the nightclub dark, then turns scary), swamp boss (snake head, octopus tentacles, fish body, cyber parts \u2014 NOT a dragon), house crawler boss (owns the dark rooms), wall creeper boss (climbs where nothing else can). No reference images exist for these eight.",
+      "final": "The 9 lab monsters (words-locked)",
+      "fingerprint": null,
+      "kept": "2026-11-23",
+      "lives_in": "monster_lab.py, CREATURE_BRAINS",
+      "reference": "~/workspace/muse-notes/brain-house/monster_lab.py",
+      "shelf": 4,
+      "statue": "~/workspace/imagine_media/statue-swamp-boss-redo-v2.jpg"
+    },
+    {
+      "complete_idea": "Robb's own 9 uploaded monsters, 2026-11-13 \u2014 each file IS the look. Fingerprints live in the book. Swamp boss, wall creeper, house crawler, tiny dancer, cyber-bio long-mouth, cyber-bio dog, stitched spider, skeleton cyber, lab multi-arm.",
+      "final": "Robb's 9 uploaded monsters",
+      "fingerprint": null,
+      "kept": "2026-11-23",
+      "lives_in": "monster_lab.py, ROBB_UPLOADS",
+      "reference": "~/workspace/muse-notes/brain-house/monster_lab.py",
+      "shelf": 5,
+      "statue": "~/workspace/imagine_media/media-generation-statue-uploaded-swamp-boss-0-63a4267f-2b20-46d0-9707-532b21a9fb20.jpg",
+      "additional_uploads": [
+        {
+          "file": "~/workspace/user/files/6330_15_8izv.jpg",
+          "sha256": "6fa8e803b3b3a81beb6679eb78b5ed9db28a2751825bc745f6a56dbabb7b3b09",
+          "look": "spiky armored cyber beast, bolts and copper coil on back, long tail, in the woods",
+          "name": "from Robb"
+        },
+        {
+          "file": "~/workspace/user/files/4991_11_cv9i.webp",
+          "sha256": "ef4e089e823c6e5b08d3fc7344fe425a42e762cbb5ae35a7bf53544c8b73c372",
+          "look": "red-eyed skeletal spider-like creature on a stone wall, suction-pad discs, lantern",
+          "name": "from Robb"
+        },
+        {
+          "file": "~/workspace/user/files/4990_18_4582.webp",
+          "sha256": "bece8669c375a7607e96b52719faf66bd24592cd0e6818c94a0b0eab401e7fd8",
+          "look": "swamp creature, one big green eye, fins, long arms, moonlit swamp",
+          "name": "from Robb"
+        },
+        {
+          "file": "~/workspace/user/files/4988_19_e277.webp",
+          "sha256": "579172224d1c1b70abdbc4563aeff58542afddefc8d234ddbd82929864a190c6",
+          "look": "skeletal cyber creature crouching in a hallway, green eyes, long clawed hands",
+          "name": "from Robb"
+        },
+        {
+          "file": "~/workspace/user/files/4984_13_5ivx.webp",
+          "sha256": "c81efee0c828d2cefb89822f96de12a25b398ec4503a01ee4f025591ce1bb48c",
+          "look": "lab creature in a flooded lab, SPECIMEN 07 CONTAINMENT FAILED, one big blue eye, long arms",
+          "name": "from Robb"
+        },
+        {
+          "file": "Line_art_cyber_house_crawler_13_nw4x.webp",
+          "sha256": "ad255119523af4a390238280f86453a8910033f5b52e18e361c8e4a4e3853763",
+          "note": "house crawler line art \u2014 crouched, long arms, claws, hallway, lantern, biohazard sign"
+        },
+        {
+          "file": "Line_art_cyber_tiny_dancer_17_htvx.webp",
+          "sha256": "d9b30a458678e1cb24c03bc25c20d78fe3fc66aa991123e21bdfc663f8f0f19f",
+          "note": "tiny dancer line art \u2014 screaming cyber face, long claw arms"
+        },
+        {
+          "file": "Line_art_cyber_wall_legs_9_a81x.webp",
+          "sha256": "3a22a374c8b87d5ec2529684d5a8266a61c737b8ce8c44cb09022fffa4bc2dfc",
+          "note": "wall creeper line art \u2014 climbs brick wall, suction pads on hands and feet, lantern below"
+        },
+        {
+          "file": "Line_art_skeleton_monster_14_i4zx.webp",
+          "sha256": "41e3388d3bf9bb025e629268c5a9ac01f18f91ee8ca0b4f64154dbab8e6c0945",
+          "note": "skeleton cyber line art \u2014 camera-lens eye, exposed ribs, cables"
+        },
+        {
+          "file": "Line_art_monster_4_12_08u6.webp",
+          "sha256": "332d4b4803fc444fb974b490bcee502adc6509d9112a941e134512cee202e1e7",
+          "note": "fleshy stitched body, mechanical legs \u2014 line art"
+        },
+        {
+          "file": "Cyber_bio_monster_3_mechanical_legs_fleshy_body_16_05m1.webp",
+          "sha256": "a1c22ad91519f28f6d025f8526d1b7fb1698107b1435fa669832554bd407115d",
+          "note": "same fleshy stitched creature as monster_4 line art, color version \u2014 red eyes, mechanical legs"
+        }
+      ]
+    },
+    {
+      "complete_idea": "Scruffy brown dog, floppy ears, stitched patches on ears and body, tool satchel with pliers, wrench, tape. Mends what he breaks \u2014 den-circles of patched cloth, chewed cord at the center of every den.",
+      "final": "Patch",
+      "fingerprint": "d22ad62053c5920ce88a5174dd91fd37d7e8162d1070434164c973047f6200be",
+      "kept": "2026-11-23",
+      "lives_in": "slip-dog/dog.py, LaIvE script page 15",
+      "reference": "~/workspace/imagine_media/media-generation-laive-p15-patch-v2-0-8dd459c6-d7c6-4350-a455-092bab36ab90.jpg",
+      "shelf": 6,
+      "statue": "~/workspace/imagine_media/media-generation-statue-patch-0-d5f1170b-5067-4e96-834d-9e8063fd3280.jpg"
+    },
+    {
+      "complete_idea": "Long dark hair going gray, loose past shoulders, never tied. Gray beard, cut shorter. Black glasses. Septum nose ring. One arm heavy blackwork, other arm grey swirling images. Black tribal neck and chest. Right knuckles GAME, left knuckles OVER \u2014 letters show, fingers NOT blacked out. Small black dragon on right cheek. The dragon sits under the right eye, from the outside corner; the other cheek is clean.",
+      "final": "Robb",
+      "fingerprint": "95f12a2615fac9d91a9954878735667e977dc37741434b02502c0572a9cb2ae5",
+      "kept": "2026-11-23",
+      "lives_in": "MEMORY.md, USER.md",
+      "reference": "~/workspace/profile-images/user-profile-reference.png",
+      "shelf": 7,
+      "statue": "~/workspace/imagine_media/statue-robb-v2.jpg"
+    },
+    {
+      "complete_idea": "Clean bald head, NO face stitches, warm weathered living skin (weathered \u2260 old), dark living eyes, working hands with one wrist seam, patched work coat, tool satchel \u2014 no orb, no chains. NOT the comic Slip.",
+      "final": "Slip the person",
+      "fingerprint": "9991c84717d117257082a3e95491e8827a8ae164cfc7a176827b27757cdd6911",
+      "kept": "2026-11-23",
+      "lives_in": "IDENTITY.md, MEMORY.md",
+      "reference": "~/workspace/imagine_media/slip-locked-reference-robb.jpg",
+      "shelf": 8,
+      "statue": "~/workspace/imagine_media/media-generation-statue-slip-person-0-2a642b62-fc40-4327-ad3e-35e3bb7c673f.jpg"
+    },
+    {
+      "complete_idea": "Stitched priest of the black orb. Mummified hands, dried flesh over bone. Grave and serious. The orb is bait, never a weapon, and NEVER gets an origin story. Pencil figure: skinless, more human, no hair, no bandage, no clothes \u2014 what looks like long hair is exposed muscle. Words-only; LOCKDOWN issue 1 is the visual record.",
+      "final": "Comic Slip",
+      "fingerprint": null,
+      "kept": "2026-11-23",
+      "lives_in": "MEMORY.md",
+      "reference": "~/MEMORY.md",
+      "shelf": 9,
+      "statue": "~/workspace/imagine_media/statue-comic-slip-full-v2.jpg",
+      "statue_status": "standing",
+      "outfit_references": [
+        "~/workspace/user/files/be4dc45d-1ee6-461e-9cf4-b63dd5ac2c5d-1_all_842_44_hkgc.webp",
+        "~/workspace/user/files/be4dc45d-1ee6-461e-9cf4-b63dd5ac2c5d-1_all_1062_45_i890.jpg",
+        "~/workspace/user/files/2933_46_8n2w.webp"
+      ],
+      "robb_verdict": "accepted 2026-11-24 \u2014 Cool slips good"
+    },
+    {
+      "complete_idea": "Two cybernetic humanoids. GreY carries tools. OrE carries blueprints, books, manuals. Hands first, eyes second, ears third. Words-only.",
+      "final": "GreY and OrE",
+      "fingerprint": null,
+      "kept": "2026-11-23",
+      "lives_in": "workshop_humanoid.py",
+      "reference": "~/workspace/user/files/Screenshot_20261124_173917_Photos_39_spza.jpg",
+      "shelf": 10,
+      "statue": "~/workspace/imagine_media/statue-grey-ore-robots-v3.jpg",
+      "statue_status": "standing"
+    },
+    {
+      "complete_idea": "Twelve green builders \u2014 shaggy green hair, big eyes, hardhats, work clothes, tools. Shape rooms by sight, 2 rooms a run. NOT the realistic rodent version \u2014 rejected 2026-11-16, never reuse.",
+      "final": "Grindoz",
+      "fingerprint": "73b32b2a78a9216e0ad56fb003b8202a1fb85ad92f00dbfc525704e524cae392",
+      "kept": "2026-11-23",
+      "lives_in": "doozer.py",
+      "reference": "~/workspace/user/files/Screenshot_20261124_173804_Photos_32_c1q2.jpg",
+      "shelf": 11,
+      "statue": "~/workspace/imagine_media/statue-grindoz-crew-nose-v1.jpg",
+      "statue_status": "standing",
+      "crew_reference": "~/workspace/user/files/Screenshot_20261124_173804_Photos_32_c1q2.jpg",
+      "robb_verdict": "accepted 2026-11-24 \u2014 Grindoz are fine now"
+    },
+    {
+      "complete_idea": "Purple, Einstein hair, tie, glasses. Eats books, points the way through the library. Words-only \u2014 the realistic image failed, never retry.",
+      "final": "Bookworm",
+      "fingerprint": null,
+      "kept": "2026-11-23",
+      "lives_in": "MEMORY.md",
+      "reference": "~/MEMORY.md",
+      "shelf": 12,
+      "statue": "~/workspace/imagine_media/statue-bookworm-true-v2.jpg",
+      "statue_status": "standing",
+      "original_references": [
+        "~/workspace/user/files/bookworm_librarian_3_41_1tvm.webp",
+        "~/workspace/user/files/bookworm_librarian_2_42_1ay8.webp",
+        "~/workspace/user/files/bookworm_librarian_1_43_kdlm.webp"
+      ],
+      "true_references": [
+        "~/workspace/user/files/6681_47_rfbc.jpg",
+        "~/workspace/user/files/6680_48_fcou.jpg"
+      ]
+    },
+    {
+      "complete_idea": "Rust-Mink parts crossed into one thing \u2014 smart with eyes, cyber parts. Cyber left eye that reads the shelf count. Magnetic snout, electro-whiskers, resonance claws, cheek pouches, spool-tail. Restocks the materials room, lowest shelf first, capped at 20. Words-only.",
+      "final": "StocKeR",
+      "fingerprint": null,
+      "kept": "2026-11-23",
+      "lives_in": "stocker.py",
+      "reference": "~/workspace/muse-notes/brain-house/stocker.py",
+      "shelf": 13
+    }
+  ],
+  "why": "Robb's call: the Final Keeper needed a room of its own, and somewhere to put the complete idea of whatever is final \u2014 not the library, because the bookworm eats books. 2026-11-23 Robb added: all the fixed looks belong in here too.",
+  "extra_looks": [
+    {
+      "who": "Nurse",
+      "file": "~/workspace/user/files/Screenshot_20261124_173949_Photos_35_s55a.jpg",
+      "sha256": "ec8c2b73142859c73f63c2f60d783c321f183eb8529b504e7b68fe5b6f058f68",
+      "note": "woman, black tactical medical outfit, wrist device, stethoscope, syringes, lab with creature tanks"
+    },
+    {
+      "who": "Nurse",
+      "file": "~/workspace/user/files/Screenshot_20261124_173941_Photos_36_ydpu.jpg",
+      "sha256": "410b8b6bc37575dabc8e8ce9ee61fe1f9653273b64ff4992c19306571c9d7c0b",
+      "note": "same nurse, checking wrist device, tentacled creature tanks behind"
+    },
+    {
+      "who": "Wyrm",
+      "file": "~/workspace/user/files/Screenshot_20261124_173935_Photos_37_nw1n.jpg",
+      "sha256": "4cc02ccefa8b643809f29e44d0b3b9e67c22c4981703f37405f5bfc3934457fe",
+      "note": "dark scaled serpent-dragon coiled in a bone cave, red eyes, torch"
+    },
+    {
+      "who": "Dragon",
+      "file": "~/workspace/user/files/Screenshot_20261124_173926_Photos_38_ghz5.jpg",
+      "sha256": "089aca5dcb35fc965137ef10f8491d2521e1f9ca40c97abbc50475c767d081c0",
+      "note": "red dragon flying over green hills and standing stones"
+    },
+    {
+      "who": "Tardigrades",
+      "file": "~/workspace/user/files/Screenshot_20261124_173846_Photos_40_ag8o.jpg",
+      "sha256": "03038457db274655f0f21d9feaa8f4ae67cb2f417de7cf0d48ffdf87f6367123",
+      "note": "five tardigrades walking a glowing golden thread in a dark tunnel"
+    }
+  ]
+}

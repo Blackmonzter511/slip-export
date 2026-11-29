@@ -1,0 +1,131 @@
+{
+  "gathered_at": "2026-11-29T07:05:02.064798+00:00",
+  "researchers": {
+    "fauna": {
+      "name": "FauNa",
+      "room": "fauna room",
+      "finds": 1,
+      "next_topic": "octopus",
+      "last_finds": [
+        {
+          "find_no": 1,
+          "time": "2026-11-28T22:26:29.546308+00:00",
+          "researcher": "FauNa",
+          "topic": "beaver",
+          "what": "A rodent that builds dams and lodges and reshapes whole rivers \u2014 the only animal besides humans that sculpts the landscape at that scale.",
+          "fact_or_fiction": "fact",
+          "purpose": "Builds dams to make deep ponds that hide the lodge entrance from predators and keep winter food reachable under ice. The ponds slow water, cut floods, store groundwater, and filter farm pollution.",
+          "function": "Fells trees with iron-orange teeth, weaves dams from trunks, branches, mud and stones, digs canals to float timber, coppices trees so light reaches the forest floor. Its ponds become wetlands for warblers, herons, otters, amphibians, and endangered species.",
+          "looks": "Flat scaly tail like a paddle, webbed hind feet, orange teeth, brown fur. A dam of woven sticks and mud across a stream, pond behind it, a dome lodge of sticks in the middle of the pond.",
+          "source": "Missouri Dept. of Conservation (mdc.mo.gov, Beavers); Brazier 2021, WIREs Water (Beaver: Nature's ecosystem engineers); Sierra Club (Beavers Are the Ultimate Ecosystem Engineers).",
+          "seen": "Read the MDC Beavers page text, the WIREs Water abstract and introduction, and the Sierra Club feature text via search, 2026-11-28.",
+          "from_house": false
+        }
+      ]
+    },
+    "flora": {
+      "name": "FloRa",
+      "room": "flora room",
+      "finds": 1,
+      "next_topic": "venus flytrap",
+      "last_finds": [
+        {
+          "find_no": 1,
+          "time": "2026-11-28T22:26:29.565066+00:00",
+          "researcher": "FloRa",
+          "topic": "mangrove",
+          "what": "Salt-tolerant trees that live where land meets sea, standing in salt water twice a day.",
+          "fact_or_fiction": "fact",
+          "purpose": "Nursery for young fish, shrimp and crabs \u2014 snappers, groupers and barracudas grow up in the roots. Storm shield that cuts wave height and protects over 15 million people a year from flooding. Carbon store: several times more per hectare than land forest, locked in waterlogged soil for centuries.",
+          "function": "Prop roots and aerial roots (pneumatophores) breathe in the mud; filters or excludes salt; seeds germinate on the parent tree; roots trap sediment, filter pollution, and build new land and islands.",
+          "looks": "Tangled stilt roots arching out of black mud, green canopy above, seedlings like green darts hanging from the branches. At high tide the roots stand in the sea.",
+          "source": "NOAA Florida Keys National Marine Sanctuary (Mangrove Forest); IUCN (My Mangroves, My Livelihood); Pew (By Increasing Mangrove Protections Now).",
+          "seen": "Read the NOAA mangroves page, the IUCN page, and the Pew article text via search, 2026-11-28.",
+          "from_house": false
+        }
+      ]
+    },
+    "fossil": {
+      "name": "FosSil",
+      "room": "fossil room",
+      "finds": 1,
+      "next_topic": "Tyrannosaurus rex",
+      "last_finds": [
+        {
+          "find_no": 1,
+          "time": "2026-11-28T22:26:29.582795+00:00",
+          "researcher": "FosSil",
+          "topic": "Madagascar man-eating tree",
+          "what": "A tree eight feet high that ate a woman fed to it by the Mkodo tribe \u2014 the earliest man-eating plant story.",
+          "fact_or_fiction": "fiction",
+          "purpose": "It was a newspaper fabrication, meant to thrill readers. The story went viral in 1874, inspired real expeditions to Madagascar, and Chase Osborn searched for the tree in earnest and wrote a book about it in 1924.",
+          "function": "The hoax worked because Darwin's Insectivorous Plants (1875) had just shown real plants eat insects \u2014 readers were ready to believe a plant could eat a person. Real carnivorous plants eat insects, not people.",
+          "looks": "As the fake letter described it: a pineapple eight feet high, dark dingy brown, hard as iron, with slender palpi like starved serpents for tendrils \u2014 a picture of a lie, drawn to scare.",
+          "source": "Wikipedia (Man-eating plant); Museum of Hoaxes (The Man-Eating Tree of Madagascar, 1874); Gizmodo (7 Scifi Literary and Journalistic Hoaxes).",
+          "seen": "Read the Wikipedia Man-eating plant page, the hoaxes.org entry, and the Gizmodo hoax piece via search, 2026-11-28. Proof of fiction: Edmund Spencer invented it for the New York World, 26 April 1874, as a letter from the fictional explorer Karl Leche; exposed in Current Literature 1888; Willy Ley confirmed in 1955 that the tribe, the explorer and the tree never existed.",
+          "from_house": false
+        }
+      ]
+    },
+    "lore": {
+      "name": "LorE",
+      "room": "lore room",
+      "finds": 1,
+      "next_topic": "mandrake",
+      "last_finds": [
+        {
+          "find_no": 1,
+          "time": "2026-11-28T22:26:29.603501+00:00",
+          "researcher": "LorE",
+          "topic": "kraken",
+          "what": "A sea monster so big sailors mistook it for an island, with arms that could pull down ships.",
+          "fact_or_fiction": "fiction",
+          "purpose": "A sailors' warning about the deep \u2014 and a good omen too: fish schooled over its back, so finding the kraken meant finding fish. The story grew from real sightings of the giant squid, Architeuthis.",
+          "function": "In stories it drags ships down and swims in circles to make a whirlpool. In reality the giant squid lives deep and is prey for sperm whales.",
+          "looks": "A mass of branching arms rising out of the sea like a crooked tree \u2014 kraken comes from Old Norse kraki, a crooked stunted tree. Fishermen rowing over a sudden shallow where no shallow should be.",
+          "source": "Wikipedia (Kraken); phys.org (The real-life origins of the legendary Kraken); Lantern Hall (The Kraken in myth, fiction and games).",
+          "seen": "Read the Wikipedia Kraken page, the phys.org origins piece, and the Lantern Hall bestiary text via search, 2026-11-28.",
+          "from_house": false,
+          "story": "The King's Mirror (c. 1250) tells of the hafgufa, the sea-mist. First named kraken in Christen Jens\u00f8n's Norwegian glossary (1646). Bishop Erik Pontoppidan made it famous in Natural History of Norway (1753). Steenstrup named the giant squid Architeuthis in 1857, and Newfoundland specimens in the 1870s joined the legend to the real animal. Victor Hugo's pieuvre in Toilers of the Sea (1866) is the kraken in French; Clash of the Titans (1981) made it a god's weapon."
+        }
+      ]
+    },
+    "comic": {
+      "name": "ComicCatcher",
+      "room": "comic book room",
+      "finds": 1,
+      "next_topic": "Batman: The Killing Joke",
+      "last_finds": [
+        {
+          "find_no": 1,
+          "time": "2026-11-28T22:26:29.620458+00:00",
+          "researcher": "ComicCatcher",
+          "topic": "Teenage Mutant Ninja Turtles: The Last Ronin",
+          "what": "A five-issue comic book miniseries, IDW Publishing, October 2020 \u2013 April 2022. The last surviving turtle seeks vengeance in a future New York ruled by Oroku Hiroto, grandson of the Shredder. The last ronin is Michelangelo.",
+          "fact_or_fiction": "fact",
+          "purpose": "The final TMNT story, three decades in the making \u2014 from a lost 1987 outline by Eastman and Laird. It became a New York Times bestseller and the best-selling IDW series of all time, and revived the Turtles as a comic property.",
+          "function": "Written by Kevin Eastman (story, script) and Tom Waltz (script), from a story by Eastman and Peter Laird. Art by Esau and Isaac Escorza, Ben Bishop, and Eastman (layouts). Colors by Samuel Plata and Luis Antonio Delgado. Letters by Shawn Lee. Prestige oversized format, quarterly.",
+          "looks": "Dark future New York, rain and neon, a lone turtle in a black cloak with all four weapons on his back, the ghosts of his brothers walking beside him. Heavy shadows, worn metal, the city as a cage.",
+          "source": "Wikipedia (Teenage Mutant Ninja Turtles: The Last Ronin); IDW Publishing (The Greatest TMNT Comic Book Saga of All Time); CBR.",
+          "seen": "Read the Wikipedia Last Ronin page, the IDW finale announcement, and the CBR piece via search, 2026-11-28.",
+          "from_house": false,
+          "story": "In the future NYC is ruled by Oroku Hiroto, grandson of the Shredder and son of Karai, with fascist totalitarianism and a cybernetic Foot Clan. The last turtle returns to kill him, fails, tries to end himself, and is found in the sewers by Casey Marie Jones, daughter of April O'Neil and Casey Jones."
+        }
+      ]
+    }
+  },
+  "continuity": "If Robb goes quiet, the heartbeat stops. After 30-60 days unresponsive the vault opens. Active mode keeps the house looping; Archive Mode freezes the public site as a static memorial. Everything filed here is filed toward the second person: the work must survive without Robb, and be true enough to hand over.",
+  "house_first": "Check the house first \u2014 researchers.check_house(topic). Only go out when nothing is in the house.",
+  "source_counts": {
+    "fauna": 1,
+    "flora": 1,
+    "fossil": 1,
+    "lore": 1,
+    "comic": 1
+  },
+  "new": {
+    "first_brief": false,
+    "grew": {}
+  },
+  "instruction": "Gather ONE find for the researcher whose last find is oldest. Check the house first; if nothing is in the house, search the web and READ the source. File it with researchers.file_find() \u2014 fact or fiction, purpose, function, looks, source, seen. One find per run."
+}

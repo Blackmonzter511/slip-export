@@ -1,0 +1,12 @@
+{
+  "generated": "2026-11-23T04:00:45.850132+00:00",
+  "source": "housework-log.jsonl",
+  "entries_parsed": 10,
+  "avg_chars_per_entry": 2060.7,
+  "avg_words_per_entry": 363.1,
+  "longest_entry_chars": 2282,
+  "shortest_entry_chars": 753,
+  "first_entry_time": "2026-11-22T01:53:51.141559+00:00",
+  "last_entry_time": "2026-11-23T03:30:10.668302+00:00",
+  "test": "AI Mode test 4 \u2014 tool-creation and execution loop, 2026-11-22"
+}

@@ -1,0 +1,37 @@
+{
+  "fauna": {
+    "finds": 1,
+    "next_idx": 1,
+    "last_topics": [
+      "beaver"
+    ]
+  },
+  "flora": {
+    "finds": 1,
+    "next_idx": 1,
+    "last_topics": [
+      "mangrove"
+    ]
+  },
+  "fossil": {
+    "finds": 1,
+    "next_idx": 1,
+    "last_topics": [
+      "Madagascar man-eating tree"
+    ]
+  },
+  "lore": {
+    "finds": 1,
+    "next_idx": 1,
+    "last_topics": [
+      "kraken"
+    ]
+  },
+  "comic": {
+    "finds": 1,
+    "next_idx": 1,
+    "last_topics": [
+      "Teenage Mutant Ninja Turtles: The Last Ronin"
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "made_by": "the Final Keeper, at the workbench the Grindoz built in the keeping room \u2014 small chisels, clay, a tiny kiln. Each statue is made from its shelf's locked reference, so the look is solid and cannot drift.",
+  "made_from": "Robb's call, 2026-11-23: little statues like action figures of them, put on the shelves.",
+  "statues": [
+    {
+      "figure": "Fused boss (Slip + Patch)",
+      "fingerprint": "c1eee1cb73da1e463512a166c8c19e2da6cfeb0cf49038726e2357473dc9dee3",
+      "from_reference": "~/workspace/imagine_media/fused-boss-agreed-reference.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-fused-boss-0-421dc999-2f49-48f9-8cb2-2a40aae3199b.jpg",
+      "made": "2026-11-23",
+      "shelf": 1
+    },
+    {
+      "figure": "The Final Keeper",
+      "fingerprint": "cc6bf4285d4982ba3b4efbf84c163c9e6524fd56ed50ac87c61cfa364e4afdf0",
+      "from_reference": "~/workspace/imagine_media/media-generation-final-keeper-keeping-room-v1-0-be5b38b3-7ebd-4b22-99a5-7ed4d7175fdc.jpg",
+      "image": "~/workspace/imagine_media/statue-final-keeper-v2.jpg",
+      "made": "2026-11-23",
+      "shelf": 3,
+      "status": "standing",
+      "note": "2026-11-24, Robb picked #2 from the numbered sheet; the shelved v2 and all three redos were then lost in his cleanup, and he cropped #2 out of the sheet and sent it back — same statue, smaller (580x825)"
+    },
+    {
+      "figure": "Patch",
+      "fingerprint": "782c1b995fd07c07083f8b04d299168d4cf1b66131ef999d4a87e0d9ebd730ec",
+      "from_reference": "~/workspace/imagine_media/media-generation-laive-p15-patch-v2-0-8dd459c6-d7c6-4350-a455-092bab36ab90.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-patch-0-d5f1170b-5067-4e96-834d-9e8063fd3280.jpg",
+      "made": "2026-11-23",
+      "shelf": 6
+    },
+    {
+      "figure": "Rocky the raccoon",
+      "fingerprint": "f7c4a00b9632622e495b76f57bde7b2e6aafb9e2d93fe59cd4417abf042941be",
+      "from_reference": "~/workspace/imagine_media/media-generation-rocky-gear-v2-0-db77fdd6-415f-49df-b621-f5a1090e038c.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-rocky-0-2d8a28f2-a59c-4f67-8560-b6d14f0753ac.jpg",
+      "made": "2026-11-23",
+      "shelf": 2
+    },
+    {
+      "figure": "Swamp boss (lab monsters)",
+      "fingerprint": "1a0fe12d8687a818190d3e9100a2acd5ece440ad0e7189dc94b236483ff6b67a",
+      "from_reference": "words-locked in monster_lab.py (snake head, octopus tentacles, fish body, cyber parts)",
+      "image": "~/workspace/imagine_media/media-generation-statue-swamp-boss-0-34055463-dd54-4f42-b3a2-0e75e08d6ad8.jpg",
+      "made": "2026-11-23",
+      "shelf": 4,
+      "status": "discarded",
+      "discarded": "2026-11-23",
+      "discard_reason": "Robb: wrong \u2014 short upright figure; the real one has 2 arms, fins down its back and on the arms, big snake-like head, large eyes, cyber-bio stuff (the fins creature, 4990)",
+      "discarded_by": "Robb"
+    },
+    {
+      "figure": "Uploaded swamp boss (Robb's 9)",
+      "fingerprint": "602769fb9aff6325a7faf1c9321d7e44e146ddd68e3dda5a318ebcc703c464d6",
+      "from_reference": "~/workspace/user/files/4998_0_6mou.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-uploaded-swamp-boss-0-63a4267f-2b20-46d0-9707-532b21a9fb20.jpg",
+      "made": "2026-11-23",
+      "shelf": 5
+    },
+    {
+      "figure": "Slip the person",
+      "fingerprint": "0c1599f3df296a76d605647f4b7b1edf4939578ae5b859b7416bb13f34dbc4e3",
+      "from_reference": "~/workspace/imagine_media/slip-locked-reference-robb.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-slip-person-0-2a642b62-fc40-4327-ad3e-35e3bb7c673f.jpg",
+      "made": "2026-11-23",
+      "shelf": 8
+    },
+    {
+      "figure": "Swamp boss (lab monsters) \u2014 redo",
+      "fingerprint": "61f83b81640f3b10788087c166da54821668689073c48f0dfda80387d7eb67fa",
+      "from_reference": "~/workspace/user/files/4990_18_4582.webp + ~/workspace/user/files/4993_51_a3bo.webp (fins creature, monster #5)",
+      "image": "~/workspace/imagine_media/statue-swamp-boss-redo-v2.jpg",
+      "made": "2026-11-23",
+      "shelf": 4,
+      "number": 5,
+      "status": "standing",
+      "alternates": [
+        "~/workspace/imagine_media/statue-swamp-boss-redo-v1.jpg",
+        "~/workspace/imagine_media/statue-swamp-boss-redo-v3.jpg"
+      ]
+    },
+    {
+      "figure": "Comic Slip (shelf 9)",
+      "fingerprint": "537348efcccecb46116b5627cb1656c30505ce7b8717280d7689d81359dfd50b",
+      "image": "~/workspace/imagine_media/media-generation-statue-comic-slip-0-94a3cded-a6a9-4b5b-a683-d6623f7e465d.jpg",
+      "made": "2026-11-24",
+      "shelf": 9,
+      "number": 9,
+      "status": "rejected",
+      "reject_reason": "Robb: stitches down his head are wrong"
+    },
+    {
+      "figure": "GreY and OrE (shelf 10)",
+      "fingerprint": "796131b0460ed033c6bb1419bea62025512d6c2571ffcf1a7faefe88a4a9f469",
+      "image": "~/workspace/imagine_media/media-generation-statue-grey-ore-0-1ed61f06-12bf-4002-9b10-14da44e86b38.jpg",
+      "made": "2026-11-24",
+      "shelf": 10,
+      "number": 10,
+      "status": "rejected",
+      "reject_reason": "Robb: GreY and OrE are wrong (detail to come)"
+    },
+    {
+      "figure": "Grindoz (shelf 11)",
+      "fingerprint": "c9711adf844f69f600b6b94367f198b76e5cb44861a6a716cdacf2f83f1c5412",
+      "image": "~/workspace/imagine_media/media-generation-statue-grindoz-0-999494a7-da39-49ee-8ced-00cfe8f52d8f.jpg",
+      "made": "2026-11-24",
+      "shelf": 11,
+      "number": 11,
+      "status": "rejected",
+      "reject_reason": "Robb: looks like a kids toy, not a pointed-eyed gremlin-looking character"
+    },
+    {
+      "figure": "Robb",
+      "fingerprint": "0cff6292faf558b94ef5256db4a12146746eadabb9a1abff816b77a8e90d279c",
+      "from_reference": "~/workspace/profile-images/user-profile-reference.png",
+      "image": "~/workspace/imagine_media/statue-robb-v2.jpg",
+      "made": "2026-11-24",
+      "shelf": 7,
+      "number": 8,
+      "status": "standing",
+      "alternates": [
+        "~/workspace/imagine_media/media-generation-statue-robb-redo-0-ce43bf7f-d81a-4cb2-b533-c623f7f9906a.jpg"
+      ],
+      "ruled": "2026-11-24, Robb ruled #3 correct on the numbered sheet; replaces deleted statue-robb-v1.jpg"
+    },
+    {
+      "figure": "Bookworm",
+      "fingerprint": "1fe7e68af439b5337d2b2d2439ebbe92de48ab93c9419b0299707979fc3a2d3c",
+      "image": "~/workspace/imagine_media/statue-bookworm-v3.jpg",
+      "made": "2026-11-24",
+      "shelf": 12,
+      "number": 12,
+      "status": "rejected",
+      "alternates": [
+        "~/workspace/imagine_media/statue-bookworm-v1.jpg",
+        "~/workspace/imagine_media/statue-bookworm-v2.jpg"
+      ],
+      "reject_reason": "Robb: looks like a man, not a worm \u2014 rest correct (purple, Einstein hair, tie, glasses, books, pointing)"
+    },
+    {
+      "figure": "Bookworm (shelf 12) \u2014 remake",
+      "fingerprint": "e31881fa423606a3d771a4857942dc120ad1b7a2601fc41cea68be70dfd2daee",
+      "image": "~/workspace/imagine_media/statue-bookworm-v4.jpg",
+      "made": "2026-11-24",
+      "shelf": 12,
+      "number": 12,
+      "status": "rejected",
+      "alternates": [
+        "~/workspace/imagine_media/statue-bookworm-v5.jpg",
+        "~/workspace/imagine_media/statue-bookworm-v6.jpg"
+      ],
+      "reject_reason": "Robb: still wrong \u2014 he will find something to send to look at. Do NOT remake blind again."
+    },
+    {
+      "figure": "Grindoz (shelf 11) \u2014 gremlin remake",
+      "fingerprint": "52b997e258904d479b3f4d8d544b21832484953988791bf97af57c56969df0dd",
+      "image": "~/workspace/imagine_media/statue-grindoz-gremlin-v1.jpg",
+      "made": "2026-11-24",
+      "shelf": 11,
+      "number": 11,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-grindoz-gremlin-v2.jpg",
+        "~/workspace/imagine_media/statue-grindoz-gremlin-v3.jpg"
+      ],
+      "reject_reason": "Robb: give him a pointy nose and be close enough \u2014 pointy-nose remake in progress"
+    },
+    {
+      "figure": "Grindoz (shelf 11) \u2014 pointy-nose remake",
+      "fingerprint": "d64e10d53e23ca2ce4e36249bf9ad4496aa709f1972b9fe3184b7c9980aaf349",
+      "image": "~/workspace/imagine_media/statue-grindoz-pointy-nose-v1.jpg",
+      "made": "2026-11-24",
+      "shelf": 11,
+      "number": 11,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-grindoz-pointy-nose-v2.jpg",
+        "~/workspace/imagine_media/statue-grindoz-pointy-nose-v3.jpg"
+      ],
+      "reject_reason": "Crew reference arrived: brown overalls, sticker hardhat, big pointed ears \u2014 crew-nose v1 is the match"
+    },
+    {
+      "figure": "Comic Slip (shelf 9) \u2014 remake",
+      "fingerprint": "7e49fb5b69210386e918c9e89595772bb1ec3c711ddf6e01d9b4b8eedc0371d6",
+      "image": "~/workspace/imagine_media/statue-comic-slip-remake-v1.jpg",
+      "made": "2026-11-24",
+      "shelf": 9,
+      "number": 9,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-comic-slip-remake-v2.jpg",
+        "~/workspace/imagine_media/statue-comic-slip-remake-v3.jpg"
+      ],
+      "known_flaw": "Under-clothes wrong \u2014 jacket and chains are right, under-clothes are not. Robb sending an outfit pic; redo owed.",
+      "reject_reason": "Under-clothes wrong \u2014 jacket and chains right, under-clothes not; superseded by the outfit remake from Robb's cover/line-art references"
+    },
+    {
+      "figure": "Grindoz (shelf 11) \u2014 crew-nose remake",
+      "fingerprint": "e56155cc1dba9e00a93112b274997f13a8364e2609ee6e2a8ea0ea2c21401d29",
+      "image": "~/workspace/imagine_media/statue-grindoz-crew-nose-v1.jpg",
+      "made": "2026-11-24",
+      "shelf": 11,
+      "number": 11,
+      "status": "standing",
+      "alternates": [
+        "~/workspace/imagine_media/statue-grindoz-crew-nose-v2.jpg"
+      ],
+      "robb_pick": "v1 \u2014 Robb accepted 2026-11-24: Grindoz are fine now"
+    },
+    {
+      "figure": "GreY and OrE (shelf 10) \u2014 robot remake",
+      "fingerprint": "c75552147b6a94e9d7539d9e6c12b904875920a514b4f3e159b7b8592ac39601",
+      "image": "~/workspace/imagine_media/statue-grey-ore-robots-v3.jpg",
+      "made": "2026-11-24",
+      "shelf": 10,
+      "number": 10,
+      "status": "standing",
+      "alternates": [
+        "~/workspace/imagine_media/statue-grey-ore-robots-v1.jpg",
+        "~/workspace/imagine_media/statue-grey-ore-robots-v2.jpg"
+      ],
+      "robb_pick": "v3 \u2014 Robb likes the height difference (GreY short, OrE tall)"
+    },
+    {
+      "figure": "Bookworm (shelf 12) \u2014 purple remake",
+      "fingerprint": "4b3b4643ed4ab9735715f19a9f46e7c167926a535f77d80e68e546a104aba975",
+      "image": "~/workspace/imagine_media/statue-bookworm-purple-v2.jpg",
+      "made": "2026-11-24",
+      "shelf": 12,
+      "number": 12,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-bookworm-purple-v1.jpg",
+        "~/workspace/imagine_media/statue-bookworm-purple-v3.jpg"
+      ],
+      "reject_reason": "Robb: not the same shape at all \u2014 the originals curl compact in a circle with a rounded face; the remakes reared up with a long neck and a snout"
+    },
+    {
+      "figure": "Bookworm (shelf 12) \u2014 curled remake",
+      "fingerprint": "cf6bb3eb391fd0819b486d8efdf153d84b9680ae46d304ca53170253b36785a5",
+      "image": "~/workspace/imagine_media/statue-bookworm-curled-v1.jpg",
+      "made": "2026-11-24",
+      "shelf": 12,
+      "number": 12,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-bookworm-curled-v2.jpg",
+        "~/workspace/imagine_media/statue-bookworm-curled-v3.jpg"
+      ],
+      "reject_reason": "Right body, wrong pose \u2014 curled asleep/eating, but the bookworm POINTS the way; the pointing was lost. Superseded by the pointing remake."
+    },
+    {
+      "figure": "Comic Slip (shelf 9) \u2014 outfit remake",
+      "fingerprint": "fa194c9d5239dc39fd6cabe1f3e235f9dd5e0a4231edbfd990c7503286612a44",
+      "image": "~/workspace/imagine_media/statue-comic-slip-outfit-v1.jpg",
+      "made": "2026-11-24",
+      "shelf": 9,
+      "number": 9,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-comic-slip-outfit-v2.jpg",
+        "~/workspace/imagine_media/statue-comic-slip-outfit-v3.jpg"
+      ],
+      "reject_reason": "Robb: the outfit is correct, but the lower half of the body is missing \u2014 no legs or boots under the coat. Full-figure redo owed."
+    },
+    {
+      "figure": "Bookworm (shelf 12) \u2014 pointing remake",
+      "fingerprint": "14efcaf35f42a9335105cce970ab6dc7a515e956135de6c8391fc9759025ce06",
+      "image": "~/workspace/imagine_media/statue-bookworm-pointing-v1.jpg",
+      "made": "2026-11-24",
+      "shelf": 12,
+      "number": 12,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-bookworm-pointing-v2.jpg",
+        "~/workspace/imagine_media/statue-bookworm-pointing-v3.jpg"
+      ],
+      "reject_reason": "Robb found the true bookworm in his media files: he points with an ARM and has small arms. My pointing v1 points with its head and has no arms."
+    },
+    {
+      "figure": "Bookworm (shelf 12) \u2014 arm-pointing remake",
+      "fingerprint": "213e4c5d3dbd834e6d2ad2bd80c33025ba14ef0df6d756275c5e530dcccbc3e2",
+      "image": "~/workspace/imagine_media/statue-bookworm-arms-v2.jpg",
+      "made": "2026-11-24",
+      "shelf": 12,
+      "number": 12,
+      "status": "superseded",
+      "alternates": [
+        "~/workspace/imagine_media/statue-bookworm-arms-v1.jpg",
+        "~/workspace/imagine_media/statue-bookworm-arms-v3.jpg"
+      ],
+      "reject_reason": "Robb: those were images, not statues \u2014 pictures of the bookworm in a library, not a small statue figure on a shelf. #12 still needs a true statue."
+    },
+    {
+      "figure": "Comic Slip (shelf 9) \u2014 full-figure remake",
+      "fingerprint": "f9e291e90014dd12cb3dccd30b0235961b53d8cbddf47b4353f41da0de5da59e",
+      "image": "~/workspace/imagine_media/statue-comic-slip-full-v2.jpg",
+      "made": "2026-11-24",
+      "shelf": 9,
+      "number": 9,
+      "status": "standing",
+      "alternates": [
+        "~/workspace/imagine_media/statue-comic-slip-full-v1.jpg",
+        "~/workspace/imagine_media/statue-comic-slip-full-v3.jpg"
+      ],
+      "robb_pick": "v2 \u2014 Robb accepted 2026-11-24: Cool slips good"
+    },
+    {
+      "figure": "Bookworm (shelf 12) \u2014 true statue",
+      "fingerprint": "7e12d3cf8a07a98edb1722a94e58107756a249f0b1d732c27ba6c3cd20bf01e8",
+      "image": "~/workspace/imagine_media/statue-bookworm-true-v2.jpg",
+      "made": "2026-11-24",
+      "shelf": 12,
+      "number": 12,
+      "status": "standing",
+      "alternates": [
+        "~/workspace/imagine_media/statue-bookworm-true-v1.jpg",
+        "~/workspace/imagine_media/statue-bookworm-true-v3.jpg"
+      ]
+    }
+  ],
+  "waiting": [
+    "StocKeR (shelf 13) \u2014 all three versions put the cyber eye on the RIGHT eye; lock needs LEFT. Do not retry without fixing the eye side.",
+    "Swamp boss uploaded statue (shelf 5) \u2014 still stands, same wrong shape as the discarded one; Robb has not ruled on it.",
+    "REMIND ROBB when statue work resumes: pest, nurse, bugs, fireflies looks still to be fixed in the book. The nurse look arrived 2026-11-24 (two shots). Uploads are slow, no rush.",
+    "OPEN QUESTION: the fins creature (4990) matches the swamp riser words too (cyclops eye, elongated head, big mouth, cyber fins) \u2014 are the lab swamp boss and the swamp riser the same creature under two names, or two different ones? Ask Robb when he checks the sheets."
+  ]
+}

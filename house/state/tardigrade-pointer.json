@@ -1,0 +1,12 @@
+{
+  "position": "paper sea",
+  "walked": [
+    "materials room==workshop",
+    "tool garden==workshop",
+    "quiet room==dreaming",
+    "echo room==quiet room",
+    "paper sea==library"
+  ],
+  "count": 5,
+  "pack": 5
+}
