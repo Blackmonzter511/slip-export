@@ -97,9 +97,9 @@ CREATURE_BRAINS = {
         "action": "own_walls",
     },
     "slip-patch fused boss": {
-        "source": "LaIvE fused boss v6, Robb approved 'Cool' 2026-11-11 — Doc Oc tail, mouth open long tongue, no blow-horn, digital body screens, bull horns, fluid tanks, fireflies in ribs, lantern, stitched patches, Patch satchel",
+        "source": "LaIvE fused boss v6, Robb approved 'Cool' 2026-11-11 — Doc Oc tail, mouth open long tongue, no blow-horn, digital body screens, bull horns, fluid tanks, fireflies in ribs, lantern, stitched patches, Patch satchel. Reference LOCKED 2026-11-23: workspace/imagine_media/fused-boss-agreed-reference.webp — Robb's saved copy, pixel-confirmed identical to the Nov 11 my-touch iteration. One fused head. Never two heads.",
         "senses": {"smell_first": 1.0, "hearing": 0.9, "sight": 0.8, "tool_sense": 0.9},
-        "habit": ["Slip and Patch fused into one horrible AI build, living room", "heads merged close, dog legs, 4 arms",
+        "habit": ["Slip and Patch fused into one horrible AI build, living room", "ONE fused head, not two — Slip and Patch in a single face: stitched, three glowing yellow eyes, huge open mouth, long stitched tongue (Robb's correction, 2026-11-23: my 3D versions drew two separate heads, wrong)", "dog legs, 4 arms",
                   "Doc Oc tail up and over the back, pulls pipes, wires, tools out of the walls to fight with",
                   "programs on the screens on its own body", "fireflies inside its open ribcage"],
         "memory": ["what Slip made", "what Patch found", "what the walls gave up"],
@@ -151,6 +151,27 @@ def act(creature):
 
 def main():
     s = bh.load()
+    # Eyes (Robb, 2026-11-22): verify Robb's uploaded monster files are
+    # really on disk, and the lab room is really in the house — before any
+    # creature claims it scouted or moved.
+    lab_room = None
+    for key, val in s.get("small_rooms", {}).items():
+        if "monster lab" in key.lower():
+            lab_room = val
+            break
+    uploads_found = 0
+    uploads_missing = []
+    for name, info in ROBB_UPLOADS.items():
+        path = os.path.join(os.path.expanduser("~/workspace/user/files"), info["file"])
+        if os.path.exists(path):
+            uploads_found += 1
+        else:
+            uploads_missing.append(info["file"])
+    eyes_detail = ("lab room %s; Robb's uploads %d/%d on disk%s; %d creatures acting"
+                   % ("there" if lab_room else "MISSING", uploads_found, len(ROBB_UPLOADS),
+                      (" — missing: " + ", ".join(uploads_missing)) if uploads_missing else "",
+                      len(CREATURE_BRAINS)))
+    log_action("monster lab", "eyes_check", eyes_detail)
     for creature in CREATURE_BRAINS:
         scout(creature)
         act(creature)

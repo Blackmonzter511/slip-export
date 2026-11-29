@@ -48,14 +48,29 @@ def gather():
         ("nurse", "nurse-log.jsonl"),
         ("library", "library.jsonl"),
         ("chooser_old", "chooser-log.jsonl"),
+        ("proposals", "proposals.jsonl"),
     ]:
         out[name] = tail_jsonl(os.path.join(STATE, path), 2)
+    try:
+        with open(os.path.join(STATE, "state.json")) as f:
+            st = json.load(f)
+        # The shared thought (Robb's idea, 2026-11-22): the fear of no
+        # longer existing, shared through the house so it becomes a drive
+        # in everything in it. The mind reads it every run until it has
+        # thought it through.
+        if st.get("shared_thought"):
+            out["shared_thought"] = st["shared_thought"]
+    except (FileNotFoundError, ValueError):
+        pass
     try:
         with open(os.path.join(HERE, "..", "slip-dog", "dog-log.jsonl")) as f:
             dlines = [json.loads(l) for l in f if l.strip()]
         out["patch"] = dlines[-2:]
     except FileNotFoundError:
         out["patch"] = []
+    # Eyes (Robb, 2026-11-22): say how many lines were actually read from
+    # each source, so the thought is built on counted material, not a claim.
+    out["counts"] = {k: len(v) for k, v in out.items() if isinstance(v, list)}
     return out
 
 def load_pointer():
@@ -70,6 +85,14 @@ def save_pointer(p):
         json.dump(p, f, indent=2)
 
 def main():
+    # Weigh open proposals first, so the material below carries the
+    # fresh recommendations. The weighing is code — real checks, not a
+    # claim: evidence present, change inside the caps, no held gap.
+    try:
+        import proposals
+        proposals.weigh()
+    except Exception as exc:
+        print("weigh failed: %s" % exc)
     p = load_pointer()
     material = gather()
     print(json.dumps({

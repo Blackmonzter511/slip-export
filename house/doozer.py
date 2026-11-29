@@ -43,7 +43,10 @@ using it does. The Doozers build; the house uses.
 They never touch the held gaps, and they never rebuild a room's contents —
 only its shape.
 """
-import json, os, datetime
+import json, os, sys, datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import materials
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(BASE, "state", "state.json")
@@ -163,27 +166,39 @@ def main():
     if os.path.exists(SHAPES):
         shapes = json.load(open(SHAPES))
     prior_rooms = len(shapes)
+    # Rooms per run is a house rule now — the Grindoz can propose changing it.
+    rooms_per_run = int(st.get("house_rules", {}).get("doozer_rooms_per_run", 1))
 
     # Special job first: the gaming place has no shape yet. The game room
     # gets game stuff and tech — scorpion gamer chair, wraparound screens,
     # VR rig, Lawnmower Man style.
-    if "gaming" not in shapes:
-        room = "gaming"
-        info = {"district": "gaming", "filled_with": "games and tech"}
-        shape = GAME_SHAPE
-        idx = None
-    else:
-        idx = p["next_room"] % len(rooms)
-        room = rooms[idx]
-        info = st["small_rooms"][room]
-        shape = shape_room(room, info, p["runs"])
-
-    shapes[room] = {"shape": shape, "skill": skill, "shaped": now(),
-                    "district": info.get("district"),
-                    "filled_with": info.get("filled_with")}
+    shaped_rooms = []
+    for _ in range(max(1, rooms_per_run)):
+        if "gaming" not in shapes:
+            room = "gaming"
+            info = {"district": "gaming", "filled_with": "games and tech"}
+            shape = GAME_SHAPE
+        else:
+            idx = p["next_room"] % len(rooms)
+            room = rooms[idx]
+            info = st["small_rooms"][room]
+            shape = shape_room(room, info, p["runs"])
+            p["next_room"] = idx + 1
+        shapes[room] = {"shape": shape, "skill": skill, "shaped": now(),
+                        "district": info.get("district"),
+                        "filled_with": info.get("filled_with")}
+        shaped_rooms.append(room)
+    room = shaped_rooms[0]
+    shape = shapes[room]["shape"]
     json.dump(shapes, open(SHAPES, "w"), indent=2)
+    # Eyes (Robb, 2026-11-22): verify the shapes actually stuck — re-read
+    # the shapes file and confirm every room shaped this run is there.
+    check = json.load(open(SHAPES))
+    shape_verified = all(check.get(r, {}).get("shape") == shapes[r]["shape"]
+                         for r in shaped_rooms)
+    shaped_total = len(check)
 
-    # Build info from the manuals guy (the orange humanoid) and from the
+    # Build info from the manuals guy (OrE) and from the
     # crew's own knowledge (what they have already shaped).
     manual = None
     if os.path.exists(WORKSHOP_LOG):
@@ -210,18 +225,43 @@ def main():
                         or str(last)[:120])
     # The Doozers build the ideas, not us: one idea from an open graph gap.
     idea = build_idea(st, p["runs"])
+    # The materials test (Robb, 2026-11-22): a scaffold needs wood. The crew
+    # shapes by sight and builds the scaffold, so they go to the materials
+    # room and fetch the wood. The fetch is logged with the stock left.
+    wood_fetch = None
+    if scaffold:
+        wood_fetch = materials.fetch("the Grindoz", "scaffold for " + str(scaffold)[:80], "wood", 1)
     entry = {"at": now(), "crew": CREW, "skill": skill, "room": room,
              "shape": shape, "scaffold_for": scaffold,
              "fed_on": scaffold, "idea_built": idea,
              "manual_consulted": manual, "own_knowledge": own_knowledge,
+             "wood_fetch": wood_fetch,
+             "shape_verified": shape_verified, "rooms_shaped_total": shaped_total,
              "gear": GEAR}
     with open(LOG, "a") as f:
         f.write(json.dumps(entry) + "\n")
-    if idx is not None:
-        p["next_room"] = idx + 1
+    # Propose a rule change — only from what the crew's own eyes see.
+    # The pattern: most rooms still unshaped. One room a run takes as many
+    # runs as there are unshaped rooms to finish.
+    # Seconding: more roads walked means more rooms connected for us to
+    # shape — the pack's proposal gets our backing.
+    try:
+        import proposals
+        unshaped = len(rooms) - shaped_total
+        if unshaped > 30 and rooms_per_run == 1:
+            proposals.propose(
+                "the Grindoz", "doozer_rooms_per_run", {"doozer_rooms_per_run": 2},
+                "%d rooms still unshaped of %d — one room a run takes %d runs to finish"
+                % (unshaped, len(rooms), unshaped),
+                "%d rooms shaped, %d unshaped" % (shaped_total, unshaped))
+        for prop in proposals.open_proposals():
+            if prop["rule"] == "tardigrade_roads_per_loop":
+                proposals.second("the Grindoz", prop["id"])
+    except Exception as exc:
+        print("proposal check failed: %s" % exc)
     p["runs"] += 1
     json.dump(p, open(POINTER, "w"), indent=2)
-    print(f"shaped: {room} — {shape} (skill: {skill})")
+    print(f"shaped: {', '.join(shaped_rooms)} (skill: {skill})")
     print(f"manual consulted: {manual}" if manual else "no manual to consult yet")
     print(f"own knowledge: {own_knowledge}")
     print(f"idea built: {idea['gap']} — {idea['built']}" if idea else "no open gap left to build for")

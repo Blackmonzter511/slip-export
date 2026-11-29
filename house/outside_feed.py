@@ -56,14 +56,24 @@ FIREFLY_BRAIN = {
     "action": "flash, carry, drop discovery, fly on",
 }
 def firefly_act(item_title):
-    import random as _r
-    room = _r.choice(CARRIER_ROOMS)
+    import random as _r, json as _j, os as _o
+    # Eyes (Robb, 2026-11-22): only drop a discovery in a room that is
+    # really in the house.
+    rooms = []
+    try:
+        st = _j.load(open(_o.path.join(_o.path.dirname(__file__), "state", "state.json")))
+        rooms = list(st.get("small_rooms", {}).keys())
+    except Exception:
+        rooms = []
+    real_rooms = [r for r in CARRIER_ROOMS if any(k.lower().startswith(r) for k in rooms)] or CARRIER_ROOMS
+    room = _r.choice(real_rooms)
     entry = {
         "time": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "kind": "carrier-bug", "bug": "firefly",
         "brain": FIREFLY_BRAIN,
         "action": "flashed its own pattern at dusk, flew out, carried a discovery back, dropped it",
         "title": item_title, "left_in": room,
+        "rooms_in_house": len(rooms),
         "status": "discovery left, firefly on to the next room",
     }
     with open(PILE, "a") as f:
@@ -110,12 +120,17 @@ def librarian_read():
     if not books:
         return None
     book = _r.choice(books)
+    # Eyes (Robb, 2026-11-22): report the real library size and how many
+    # books it has already read, not just the one it picked.
+    read_count = sum(1 for b in books if b.get("shelf") == "read by librarian")
     entry = {
         "time": _d.datetime.now(_d.timezone.utc).isoformat(),
         "kind": "librarian", "who": "bookworm",
         "brain": LIBRARIAN_BRAIN,
         "book": book.get("book"),
         "learned": book.get("note"),
+        "library_books": len(books),
+        "already_read": read_count,
         "status": "read it for Slip, brought the learning back",
     }
     with open(_o.path.join(_o.path.dirname(__file__), "state", "library.jsonl"), "a") as f:

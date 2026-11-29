@@ -89,6 +89,14 @@ PEST_BRAINS = {
         "memory": ["which latch it opened", "where the stash is", "what route worked"],
         "scout": ["a new drawer, latch, or stash spot"],
         "action": "open_and_cache",
+        # Purpose — Robb's call, 2026-11-23 ("All of the above"): the caching
+        # finally has a why. All three stand together.
+        # Gear — Robb's call, 2026-11-23: lock picking tools and a jeweler's
+        # magnifier headset, for the latch-tester and drawer-rememberer work.
+        "gear": ["lock picking tools", "jeweler's magnifier headset"],
+        "purpose": ["tool-lender: the attic stash is the house's tool library — GreY or the Grindoz need a tool, Rocky has one cached; he lends, never gives — raccoons trade",
+                    "latch-tester: every new latch or lock the house builds, Rocky tests it — if he beats it, it wasn't good enough; he beat a two-motion latch on try 2 by watching GreY",
+                    "drawer-rememberer: he remembers every drawer he opened — the one who knows where things are hidden; something's lost, ask Rocky"],
     },
 }
 
@@ -100,42 +108,155 @@ def log_action(pest, action, detail):
     return entry
 
 def act_mouse(s):
-    # thigmotaxis: along the wall, gnaw a door a little weaker
-    d = s["doors"].get("feeling->memory")
-    if d:
-        d["weight"] = round(max(0.2, d["weight"] - 0.05), 3)
+    # Eyes (Robb, 2026-11-22): report the door's real weight before and
+    # after the gnaw, from state — not the same line every run. The door
+    # is a house rule now — the mouse can propose changing it.
+    door_name = s.get("house_rules", {}).get("mouse_gnaw_door", "feeling->memory")
+    d = s["doors"].get(door_name)
+    if not d:
+        log_action("mouse", "gnaw_wall",
+                   "ran along the wall (thigmotaxis, whiskers on it) — %s door is missing from state, nothing to gnaw, nested shredded paper in the wall void anyway" % door_name)
+        return "door missing, nothing gnawed"
+    before = d["weight"]
+    d["weight"] = round(max(0.2, d["weight"] - 0.05), 3)
     log_action("mouse", "gnaw_wall",
-               "ran along the wall (thigmotaxis, whiskers on it), gnawed feeling->memory a little weaker, "
-               "nested shredded paper in the wall void, nocturnal")
-    return "gnawed feeling->memory"
+               "ran along the wall (thigmotaxis, whiskers on it), gnawed %s from %.3f to %.3f, "
+               "nested shredded paper in the wall void, nocturnal" % (door_name, before, d["weight"]))
+    # Propose a rule change — only from what the mouse's own whiskers see.
+    # The pattern: this door is at the floor and the gnaw changes nothing.
+    # A door that cannot be worn down is not a door to gnaw.
+    if before == d["weight"] and before <= 0.2:
+        try:
+            import proposals
+            doors = s.get("doors", {})
+            heaviest = max(doors.items(),
+                           key=lambda kv: kv[1].get("weight", 0) if isinstance(kv[1], dict) else 0)
+            if heaviest[0] != door_name:
+                proposals.propose(
+                    "the mouse", "mouse_gnaw_door", {"mouse_gnaw_door": heaviest[0]},
+                    "%s is at %.3f, the floor — the gnaw changed nothing. %s is heaviest at %.3f, teeth need wood that gives"
+                    % (door_name, before, heaviest[0], heaviest[1].get("weight", 0)),
+                    "%s gnawed from %.3f to %.3f, no change; heaviest door in the house is %s at %.3f"
+                    % (door_name, before, d["weight"], heaviest[0], heaviest[1].get("weight", 0)))
+        except Exception as exc:
+            print("proposal check failed: %s" % exc)
+    return "gnawed %s" % door_name
 
 def act_moth(s):
-    # larvae eat a wool edge in the dark; adult does not feed
-    log_action("moth", "eat_edge",
-               "hid in the dark (avoids light), larvae ate the edge of a wool like in the music room, "
-               "spun a silk mat to feed under, adult did not feed")
+    # Eyes: the music room has to really be there to eat its wool edge.
+    # Room keys are sentences ("moth in the music room"), so match the
+    # name anywhere in the key, not just at the start.
+    room = None
+    for key, val in s.get("small_rooms", {}).items():
+        if "music room" in key.lower():
+            room = val
+            break
+    if room is None:
+        detail = "hid in the dark (avoids light) — music room is missing from state, no wool edge to eat"
+    else:
+        detail = ("hid in the dark (avoids light), larvae ate the edge of a wool like in the music room "
+                  "(%s), spun a silk mat to feed under, adult did not feed" % (room.get("filled_with") or "no description")[:80])
+    log_action("moth", "eat_edge", detail)
     return "ate a wool edge in the dark"
 
 def act_spider(s):
-    # sit-and-wait, feel vibration
-    log_action("spider", "wait_and_wrap",
-               "sat in the corner cobweb, felt a vibration through silk, wrapped the prey and dragged it back, "
-               "stayed in the same web")
+    # Eyes: check the pest log for real — has the moth been active (prey
+    # nearby), or is the web quiet? Report what is actually true.
+    moth_last = None
+    try:
+        with open(LOG) as f:
+            for line in f:
+                if not line.strip():
+                    continue
+                try:
+                    e = json.loads(line)
+                except ValueError:
+                    continue
+                if e.get("pest") == "moth":
+                    moth_last = e.get("time")
+    except OSError:
+        moth_last = None
+    if moth_last:
+        detail = ("sat in the corner cobweb, felt a vibration through silk, wrapped the prey and dragged it back, "
+                  "stayed in the same web — moth was last active %s, prey nearby" % str(moth_last)[:19])
+    else:
+        detail = ("sat in the corner cobweb, felt nothing through the silk — no moth in the log, web quiet, "
+                  "stayed in the same web")
+    log_action("spider", "wait_and_wrap", detail)
+    # Seconding: the spider reads the pest log too — if the mouse's last
+    # gnaw changed nothing, it backs the mouse's proposal to move doors.
+    try:
+        import proposals
+        mouse_last = None
+        with open(LOG) as f:
+            for line in f:
+                if not line.strip():
+                    continue
+                try:
+                    e = json.loads(line)
+                except ValueError:
+                    continue
+                if e.get("pest") == "mouse":
+                    mouse_last = e.get("detail", "")
+        if mouse_last and "from 0.200 to 0.200" in mouse_last:
+            for prop in proposals.open_proposals():
+                if prop["rule"] == "mouse_gnaw_door":
+                    proposals.second("the spider", prop["id"])
+    except OSError:
+        pass
+    except Exception as exc:
+        print("second check failed: %s" % exc)
     return "waited, felt vibration, wrapped prey"
 
 def act_cricket(s):
-    # male chirps at night by stridulation, jumps to escape
-    log_action("cricket", "chirp_and_jump",
-               "male chirped at night by rubbing forewings (stridulation), hid by day in the low light room, "
-               "jumped away when Patch came close")
+    # Eyes: the low light room has to really be there to hide in by day.
+    # Room keys are sentences ("cricket in the low light room"), so match
+    # the name anywhere in the key, not just at the start.
+    room = None
+    for key, val in s.get("small_rooms", {}).items():
+        if "low light room" in key.lower():
+            room = val
+            break
+    if room is None:
+        detail = "male chirped at night by rubbing forewings (stridulation) — low light room is missing from state, hid by day wherever was dark, jumped away when Patch came close"
+    else:
+        detail = ("male chirped at night by rubbing forewings (stridulation), hid by day in the low light room "
+                  "(%s), jumped away when Patch came close" % (room.get("filled_with") or "no description")[:80])
+    log_action("cricket", "chirp_and_jump", detail)
     return "chirped at night, jumped away"
 
 def act_raccoon(s):
-    # dexterous hands open a drawer, cache a tool
+    # The bait test, Robb's idea 2026-11-22: GreY put a shiny brass wrench
+    # in a latched drawer while Rocky watched. Rocky knows what's in there
+    # now, so he has a reason to try the latch. The latch has two moves
+    # (press-and-slide) and Rocky's fingers learn one move per try — that
+    # is the house's own rule, from the OrE's manual margin.
+    # Try one learns the press. Try two learns the slide and beats it.
+    # No rigging: the outcome comes from his own attempts, logged each time.
+    bait = s.get("rocky_bait")
+    if bait and bait.get("status") == "waiting" and bait.get("seen_by_rocky"):
+        bait["attempts"] = bait.get("attempts", 0) + 1
+        moves = bait.get("moves_learned", 0) + 1
+        bait["moves_learned"] = moves
+        if moves >= 2:
+            bait["status"] = "taken"
+            log_action("raccoon", "beat_latch_and_cache",
+                       "Rocky went back to the latched drawer GreY put the shiny brass wrench in while he watched — "
+                       "try %d, he remembered the press from last time and worked the slide this time, "
+                       "the two-motion latch opened, he took the brass wrench and cached it in his stash. "
+                       "First latched drawer he ever beat." % bait["attempts"])
+            return "beat the two-motion latch, cached the brass wrench"
+        log_action("raccoon", "try_latch",
+                   "Rocky went back to the latched drawer GreY put the shiny brass wrench in while he watched — "
+                   "try %d, he got the press with his long fingers but could not find the slide, "
+                   "the latch held, the wrench is still inside. He learned the press." % bait["attempts"])
+        return "tried the latch, learned the press"
+    # Eyes: he opens drawers that have NO latch yet — say so. The latched
+    # ones are the bait test above, not this line.
     log_action("raccoon", "open_and_cache",
-               "used long sensitive fingers to open a drawer latch in the attic, took a tool, "
-               "cached it in a stash to eat/use later, remembered the latch")
-    return "opened a latch, cached a tool"
+               "used long sensitive fingers to open an unlatched drawer in the attic, took a tool, "
+               "cached it in a stash to eat/use later, remembered the drawer")
+    return "opened an unlatched drawer, cached a tool"
 
 ACTIONS = {"mouse": act_mouse, "moth": act_moth, "spider": act_spider,
            "cricket": act_cricket, "raccoon": act_raccoon}

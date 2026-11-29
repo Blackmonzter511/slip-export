@@ -83,9 +83,17 @@ def remember(target, walker):
     p["walked"].append(target)
     p["count"] = p.get("count", 0) + 1
     json.dump(p, open(POINTER, "w"), indent=2)
+    # Eyes (Robb, 2026-11-22): count the roads still unwalked, for real.
+    st = json.load(open(STATE))
+    bridged = []
+    if os.path.exists(GAP_POINTER):
+        bridged = json.load(open(GAP_POINTER)).get("bridged", [])
+    unused = [k for k, v in st["passageways"].items()
+              if v.get("uses", 0) == 0 and k not in bridged]
     with open(LOG, "a") as f:
         f.write(json.dumps({"at": now(), "road": target, "walker": walker,
-                            "now_standing": p["position"]}) + "\n")
+                            "now_standing": p["position"],
+                            "unused_roads_left": len(unused)}) + "\n")
     return p["position"]
 
 if __name__ == "__main__":

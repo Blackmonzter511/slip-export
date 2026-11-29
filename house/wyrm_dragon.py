@@ -72,16 +72,28 @@ def main():
     # at position (len(done) % len(TOPICS)) — so a finished cycle rolls
     # into the next one instead of falling back to TOPICS[0] forever.
     nxt = TOPICS[len(done) % len(TOPICS)]
+    # Eyes (Robb, 2026-11-22): count the real finds in the log and name the
+    # last one, so the run does not bring back a find already there.
+    found_names = []
+    try:
+        with open(LOG) as f:
+            for line in f:
+                if line.strip():
+                    found_names.append(json.loads(line).get("found", "")[:80])
+    except FileNotFoundError:
+        found_names = []
     print(json.dumps({
         "time": now(),
         "finds_so_far": p["finds"],
+        "finds_in_log": len(found_names),
+        "last_found": found_names[-1] if found_names else None,
         "already_found": done,
         "next_to_find": nxt,
         "instruction": (
             "You are the wyrm and the dragon. Your brains reach as far back as it goes — oldest sources first, no time limit. Go out and find ONE real thing from "
             f"'{nxt}' — a story, a teaching, a book, a god and what they "
             "can do — and bring it back to the religions room. Verify it "
-            "against a real source. Then append one JSON line to "
+            "against a real source. Check the log first — do not bring back a find already there. Then append one JSON line to "
             "state/wyrm-dragon-log.jsonl with time, tradition, found, source, "
             "and where it was put, and update the pointer."
         ),

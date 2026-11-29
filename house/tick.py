@@ -5,7 +5,10 @@ Built 2026-11-17, with the silence contract. Robb: "build whats needed."
 
 What this is: ONE light tick of house work at a time, driven by events
 or by the house's own chosen delay — never by a fixed 3-hour clock.
-The 3-hour house loops are untouched; this runs ALONGSIDE them.
+PRIMARY since 2026-11-23 (Robb: "Do it"): the tick leads the house now.
+The 3-hour house loops are the backstop — they still run and catch
+what the tick cannot do on its own (chooser thinking, wyrm/dragon
+gathers, AI Mode, the firefly carry, the daily log line).
 
 What it is NOT: it does not make the model wake itself. The model is a
 stateless function. This is a host loop (a bash hook poll + a cron
@@ -75,7 +78,11 @@ WATCHED_DIRS = [
 
 # Tick steps: script-driven, local-only, no web, no agent thinking.
 # (chooser_mind and wyrm_dragon print instructions for the agent, so
-# they keep their 3-hour loops and are NOT tick steps.)
+# they keep their 3-hour loops and are NOT tick steps. final_keeper
+# joined the rotation 2026-11-23 when the tick went primary: it is
+# local file + hash checks only, so it fits the tick's rules. briefs
+# joined the same night, Robb: "just do it" — it gathers the prep for
+# the thinking parts so the backstop runs just decide.)
 STEPS = [
     ("gap_bridge", os.path.join(BASE, "gap_bridge.py"), []),
     ("doozer", os.path.join(BASE, "doozer.py"), []),
@@ -83,8 +90,11 @@ STEPS = [
     ("monster_lab", os.path.join(BASE, "monster_lab.py"), []),
     ("nurse", os.path.join(BASE, "nurse.py"), []),
     ("workshop_humanoid", os.path.join(BASE, "workshop_humanoid.py"), []),
+    ("stocker", os.path.join(BASE, "stocker.py"), []),
     ("dog", os.path.join(HOME, "workspace", "muse-notes", "slip-dog", "dog.py"), []),
     ("test_room_auto", os.path.join(BASE, "test_room_auto.py"), []),
+    ("final_keeper", os.path.join(BASE, "final_keeper.py"), []),
+    ("briefs", os.path.join(BASE, "briefs.py"), []),
 ]
 
 # Stdout markers that mean "this step had nothing to do."

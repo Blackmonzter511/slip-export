@@ -1,21 +1,26 @@
 #!/usr/bin/env python3
-"""The nurse — Robb's idea, 2026-11-13.
+"""The nurse — Robb's idea, 2026-11-13. Rebuilt with real eyes, 2026-11-22.
 
 Watches over Robb's health room: Viking muscles, workout info, tasks,
 goals, weight, workout list. And watches over Slip, Patch, the monsters,
 the bugs, the pests, everything in the house.
 
-If something breaks in one of them, she catches it and fixes it, while
-Slip takes care of everything else going on.
+2026-11-22: Robb tested her. The old version never looked at anything —
+it printed "nothing broken" no matter what. Slip broke the health room
+on purpose (weight missing, workout list gone, goals deleted) and she
+still said "all in place." So she was rebuilt to actually check, and to
+say what she really saw, with numbers. A clean report now means she
+looked. A broken report names what broke and where.
 
 Brain is Patch-shaped, like pest_brains.py and monster_lab.py:
 senses first, then habit, memory, scout, action.
 """
-import json, os, sys
+import json, os, sys, time
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOG = os.path.join(HERE, "state", "nurse-log.jsonl")
+STATE_DIR = os.path.join(HERE, "state")
+LOG = os.path.join(STATE_DIR, "nurse-log.jsonl")
 sys.path.insert(0, HERE)
 import brain_house as bh
 
@@ -26,19 +31,35 @@ NURSE_BRAIN = {
     "name": "the nurse",
     "look": "Asian, Robb's pick 2026-11-13 — number 3, outfit fits the work: tight dark tech outfit, no long sleeves, glowing screen strapped to her forearm like a Pip-Boy in Fallout, tools on her belt, lab coat gone — she works on monsters and AI in the lab and the health room.",
     "senses": {"watching": 1.0, "hearing": 0.9, "smell": 0.8, "touch": 0.9},
-    "habit": ["watches the health room first: Robb's weight, workouts, goals, tasks, lists",
-              "watches Slip, Patch, the monsters, the bugs, the pests — all of them, every run",
+    "habit": ["checks the health room for real: the entry exists, the weight, the workout list, and the goals are all still written in it — names what's missing, never says 'all in place' without looking",
+              "checks the house shape: 102 rooms, 71 passageways, 9 doors, 2000 nooks — flags any count that drops",
+              "checks the gap bridge pointer and the three held gaps (chooser-Gambler, planted cord, Victor room)",
+              "checks the house logs are fresh and the chooser and wyrm/dragon pointers match their logs",
               "catches what breaks: a weak door, a tired creature, a missed workout, a cord that won't grow",
               "fixes it herself where she can, tells Slip where she can't, so Slip keeps taking care of everything else",
               "keeps the health list plain and true: weight 315 lbs (2026-11-12), 6'6\", down 4 1/2\" stomach in 30 days, no bread, protein each meal",
               "workout list: Day 1 chest and arms, Day 2 legs and tire, Day 3 shoulders and back, walk every day, pushups every day, one rest day a week"],
     "memory": ["Robb's baseline 2026-11-12: 315 lbs, can't do pullups yet — hang and lower slow 5 seconds",
+               "2026-11-22: Robb tested her and she failed — 74 checks, all 'nothing broken', and she said it while the health room was broken on purpose. Rebuilt with real eyes the same night. Never again a report without looking.",
                "what broke last, and how she fixed it",
                "who is tired, who is hurt, who needs a rest day"],
     "scout": ["health and workout info that helps Robb, free only",
               "anything in the house that looks wrong, before it breaks"],
     "action": "watch_and_fix",
 }
+
+# What the house should look like. A count below the expected number is a
+# break; a count above it is growth, not a problem.
+EXPECTED = {"rooms": 102, "passageways": 71, "doors": 9, "nooks": 2000}
+HELD_GAPS = {"chooser-gambler (Robb's watch)",
+             "planted cord (never invent growth)",
+             "Victor room (unclarified)"}
+LOGS_TO_WATCH = ["chooser-mind-log.jsonl", "wyrm-dragon-log.jsonl",
+                 "pest-log.jsonl", "monster-lab-log.jsonl", "doozer-log.jsonl",
+                 "workshop-humanoid-log.jsonl", "tick-log.jsonl",
+                 "test-room-auto.jsonl", "materials-room-log.jsonl",
+                 "stocker-log.jsonl", "proposals.jsonl"]
+LOG_FRESH_HOURS = 12
 
 def log_action(action, detail):
     entry = {"time": now(), "nurse": "the nurse", "action": action, "detail": detail}
@@ -47,20 +68,157 @@ def log_action(action, detail):
     print(json.dumps(entry))
     return entry
 
+def _last_jsonl_number(path, key):
+    """Highest value of `key` in a .jsonl log, or None if unreadable/empty."""
+    try:
+        best = None
+        with open(path) as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    n = json.loads(line).get(key)
+                except json.JSONDecodeError:
+                    continue
+                if isinstance(n, (int, float)) and (best is None or n > best):
+                    best = n
+        return best
+    except OSError:
+        return None
+
+def _read_pointer(path):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (OSError, json.JSONDecodeError):
+        return None
+
 def watch_and_fix(s):
-    # Check the house the way Patch sniffs it, then fix one thing if needed.
-    log_action("watch_and_fix",
-               "watched the health room (weight, workouts, goals, lists — all in place), "
-               "watched Slip, Patch, the monsters, the bugs, the pests — nothing broken this run, "
-               "all of them still doing their own thing, Slip free to take care of everything else")
-    bh.patch_sniff(s, "the nurse watched the whole house and found nothing broken")
-    return "watched, nothing broken"
+    broken = []
+    seen = []
+
+    # --- 1. Health room: the entry exists and still carries weight, workouts, goals.
+    health = None
+    for key, val in s.get("small_rooms", {}).items():
+        if "health room" in key.lower():
+            health = val
+            break
+    if health is None:
+        broken.append("health room entry missing from state")
+    else:
+        text = str(health.get("filled_with", "")).lower()
+        # Exact healthy phrases — not bare words, so "goals deleted" or
+        # "workout list gone" can't pass as the real thing.
+        required = ("weight 315 lbs", "workout list", "no bread",
+                    "protein each meal", "tasks, goals")
+        missing = [w for w in required if w not in text]
+        if missing:
+            broken.append("health room is missing: " + ", ".join(missing))
+        else:
+            seen.append("health room present (weight 315, workout list, goals, no bread, protein)")
+
+    # --- 2. House shape: counts must not drop.
+    counts = {
+        "rooms": len(s.get("small_rooms", {})),
+        "passageways": len(s.get("passageways", {})),
+        "doors": len(s.get("doors", {})),
+        "nooks": len(s.get("nooks", [])),
+    }
+    for name, expected in EXPECTED.items():
+        actual = counts[name]
+        if actual < expected:
+            broken.append("house shrank: %s %d (expected %d)" % (name, actual, expected))
+    seen.append("%d rooms, %d passageways, %d doors, %d nooks" % (
+        counts["rooms"], counts["passageways"], counts["doors"], counts["nooks"]))
+
+    # --- 3. Doors: every one used at least once (open).
+    doors = s.get("doors", {})
+    shut = [d for d, v in doors.items()
+            if not (isinstance(v, dict) and v.get("uses", 0) >= 1)]
+    if shut:
+        broken.append("doors never opened: " + ", ".join(shut))
+    else:
+        seen.append("all %d doors opened" % len(doors))
+
+    # --- 4. Gap bridge pointer: file exists, count holds, held gaps intact.
+    gb = _read_pointer(os.path.join(STATE_DIR, "gap-bridge-pointer.json"))
+    if gb is None:
+        broken.append("gap-bridge pointer unreadable")
+    else:
+        bridged = gb.get("count", 0)
+        if bridged < 70:
+            broken.append("gap bridge fell to %d bridged (expected 70+)" % bridged)
+        held = set(gb.get("held", []))
+        if held != HELD_GAPS:
+            broken.append("held gaps changed: " + ", ".join(sorted(held ^ HELD_GAPS)))
+        seen.append("gap bridge %d bridged, held gaps intact" % bridged)
+
+    # --- 5. Logs fresh: every watched log written within the last 12 hours.
+    stale = []
+    fresh = 0
+    now_ts = time.time()
+    for name in LOGS_TO_WATCH:
+        path = os.path.join(STATE_DIR, name)
+        try:
+            age_h = (now_ts - os.path.getmtime(path)) / 3600.0
+            if age_h > LOG_FRESH_HOURS:
+                stale.append("%s (%.1fh old)" % (name, age_h))
+            else:
+                fresh += 1
+        except OSError:
+            stale.append("%s (missing)" % name)
+    if stale:
+        broken.append("stale logs: " + "; ".join(stale))
+    seen.append("%d/%d logs fresh" % (fresh, len(LOGS_TO_WATCH)))
+
+    # --- 6. Pointers match their logs.
+    chooser_ptr = _read_pointer(os.path.join(STATE_DIR, "chooser-mind-pointer.json"))
+    chooser_last = _last_jsonl_number(
+        os.path.join(STATE_DIR, "chooser-mind-log.jsonl"), "thought_no")
+    if chooser_ptr is None or chooser_last is None:
+        broken.append("chooser pointer or log unreadable")
+    elif chooser_ptr.get("thought_count") != chooser_last:
+        broken.append("chooser pointer %s but log ends at thought %s" % (
+            chooser_ptr.get("thought_count"), chooser_last))
+    else:
+        seen.append("chooser at thought %d" % chooser_last)
+
+    wyrm_ptr = _read_pointer(os.path.join(STATE_DIR, "wyrm-dragon-pointer.json"))
+    wyrm_last = _last_jsonl_number(
+        os.path.join(STATE_DIR, "wyrm-dragon-log.jsonl"), "find_no")
+    if wyrm_ptr is None or wyrm_last is None:
+        broken.append("wyrm/dragon pointer or log unreadable")
+    elif wyrm_ptr.get("finds") != wyrm_last:
+        broken.append("wyrm/dragon pointer %s but log ends at find %s" % (
+            wyrm_ptr.get("finds"), wyrm_last))
+    else:
+        seen.append("wyrm/dragon at find %d" % wyrm_last)
+
+    # --- 7. Patch trail: report the length, nothing to fix.
+    trail = s.get("patch_trail", [])
+    seen.append("Patch trail %d long" % len(trail))
+
+    if broken:
+        detail = ("BROKEN: " + "; ".join(broken)
+                  + " — checked: " + "; ".join(seen))
+    else:
+        detail = "checked: " + "; ".join(seen) + " — nothing broken"
+    log_action("watch_and_fix", detail)
+    bh.patch_sniff(s, "the nurse checked the house: " + detail)
+    return detail
 
 def main():
-    s = bh.load()
+    try:
+        s = bh.load()
+    except Exception as exc:
+        log_action("watch_and_fix",
+                   "BROKEN: state.json unreadable (%s) — could not check anything" % exc)
+        print("nurse: state unreadable, could not check")
+        return
     watch_and_fix(s)
     bh.save(s)
-    print("nurse: watching the health room and the whole house")
+    print("nurse: checked the health room and the whole house for real")
 
 if __name__ == "__main__":
     main()

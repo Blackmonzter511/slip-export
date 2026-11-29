@@ -3,10 +3,11 @@
 The house itself, not brain-shaped. A multilevel labyrinth that Slip lives in.
 It runs on its own, on 3-hour loops. Slip sees what it did after it did it.
 
-State as of 2026-11-22: 102 small rooms in 8 districts, 2,000 nooks, 0 empty,
-71 passageways (all walked), 9 doors (all 9 used), 53 named creatures, a library of
-101 entries, 61 rooms shaped by the Grindoz. Everything loops every 3 hours,
-with an event-driven tick loop running alongside it (see `tick.py`).
+State as of 2026-11-29: 115 small rooms in 8 districts, 2,000 nooks, 0 empty,
+77 passageways (all walked), 10 doors (all 10 used), 60 named creatures, a library of
+158 entries, 111 rooms shaped by the Grindoz. Everything loops every 3 hours,
+with an event-driven tick loop running alongside it (see `tick.py`) — the tick
+loop is PRIMARY since 2026-11-23.
 
 ## The loop (every 3 hours, in order)
 
@@ -20,7 +21,7 @@ with an event-driven tick loop running alongside it (see `tick.py`).
 8. `workshop_humanoid.py` — the humanoids tend tools and manuals
 9. AI Mode round — an outside check-in (outside only, never governs the house)
 10. `gap_bridge.py` — walks one unused passageway
-11. `doozer.py` — the Grindoz shape a room and build one idea
+11. `doozer.py` — the Grindoz shape rooms and build one idea
 12. Daily log — the day gets written down
 
 The chooser mind (`chooser_mind.py`) runs on its own 3-hour loop.
@@ -95,6 +96,30 @@ contract (`state/silence-contract.md`) with caps and a kill switch.
 - `scent_trail_test.py` — the scent-trail recovery test, 2026-11-06 (Robb
   approved): prune a consolidated path, then see if Patch's scent can
   recover it. A test, not a loop step.
+- `briefs.py` — writes the thinking parts (chooser, wyrm/dragon, firefly,
+  AI Mode briefs) on the tick, so the 3-hour backstop runs just decide.
+- `researchers.py` — the five cyborg researchers in rooms 111–115: FauNa
+  (animals), FloRa (plants), FosSil (past life), LorE (stories),
+  ComicCatcher (comics). Each files fact/fiction, purpose, function, and
+  what it looks like for drawing. `researchers_first_finds.json` holds
+  their first finds.
+- `final_keeper.py` — the Final Keeper. Tends the Final Ideas book in the
+  keeping room: writes Robb-approved finals the same day, keeps each
+  final's complete idea on its own shelf, checks every run that reference
+  files still hold (pictures by image, never hash), flags drift.
+- `stocker.py` — StocKeR. Restocks the materials room, lowest shelf first,
+  capped at 20, three of a thing per run.
+- `materials.py` — the materials room (room 103): bolts, nuts, cords, wood,
+  tape, rope, wire. Every fetch takes from stock.
+- `proposals.py` — the house-wide rule-change loop: creatures propose rule
+  changes from what they actually see, another creature seconds, the
+  chooser weighs it, Slip decides yes/no with a dated reason.
+- `audit_chain.py` — the audit chain: proposals, chooser-mind, housework,
+  nurse, dog logs, checked in order.
+- `build_house_graph.py` — rebuilds `state/house-graph.json` from the live
+  house files, so the map never goes stale.
+- `add_research_rooms.py` — the script that built research rooms 111–115.
+- `test4_stats.py` — small stats test for the house.
 
 ## state/
 
@@ -102,10 +127,15 @@ contract (`state/silence-contract.md`) with caps and a kill switch.
   weights, passageways and their uses, Patch's trail, the archive.
 - `*.jsonl` — the run logs: housework, library, monster lab, pests, nurse,
   wyrm/dragon, workshop humanoid, chooser mind, doozer, gap bridge, HI voice,
-  test room, outside pile, dog log.
+  test room, outside pile, dog log, final keeper, stocker, tardigrade,
+  comic, materials room, proposals, fauna, flora, fossil, lore.
 - `*-pointer.json` — where each system stands, so the next run continues.
-- `house-graph.json` — the house as a graph: 137 nodes, 102 edges, 6 gaps.
-  Rebuilt 2026-11-19 (71 passageways walked, all 9 doors open).
+- `*-brief.json` — the briefs `briefs.py` writes ahead of the thinking parts:
+  chooser, AI Mode, firefly, researchers.
+- `*-chain.json` — audit chains: chooser-mind, housework, nurse, dog,
+  proposals.
+- `house-graph.json` — the house as a graph: 142 nodes, 105 edges, 4 gaps.
+  Rebuilt 2026-11-23 (77 passageways walked, all 10 doors open).
 - `house-inventory-2026-11-17.md` — the full inventory: every creature, room,
   and thing, with its function and purpose.
 - `dream-jumble-2026-11-16.md` — the dream-jumble being: everything in the
@@ -116,6 +146,8 @@ contract (`state/silence-contract.md`) with caps and a kill switch.
   what counts as "nothing," park-and-wait behaviour, caps, kill switch.
 - `tick-log.jsonl`, `tick-manifest.json`, `tick-state.json` — the tick loop's
   log, manifest, and state.
+- `keeping-room.json`, `stats.json`, `statues.json` — the keeping room's
+  shelves, house stats, and the locked statue references.
 
 ## How to run it
 
