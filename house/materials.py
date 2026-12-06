@@ -30,6 +30,9 @@ Who fetches, from the house's own knowledge of their work:
 import json, os, sys
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import house_io
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(BASE, "state", "state.json")
 LOG = os.path.join(BASE, "state", "materials-room-log.jsonl")
@@ -46,8 +49,7 @@ def _load():
         return json.load(f)
 
 def _save(st):
-    with open(STATE, "w") as f:
-        json.dump(st, f, indent=2)
+    house_io.atomic_write_json(STATE, st)
 
 def ensure_stock():
     """Seed the materials room stock the first time it is needed."""

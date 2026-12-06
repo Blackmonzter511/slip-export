@@ -14,6 +14,7 @@ import json, os, sys, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tardigrade
+import house_io
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(BASE, "state", "state.json")
@@ -75,7 +76,7 @@ def main():
         a, b = target.split("==")
         st["passageways"][target]["uses"] = 1
         st["passageways"][target]["last_used"] = now()
-        json.dump(st, open(STATE, "w"), indent=2)
+        house_io.atomic_write_json(STATE, st)
         tardigrade.remember(target, walker)
         defense = tardigrade.defend(target)
 

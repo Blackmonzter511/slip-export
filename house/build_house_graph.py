@@ -62,6 +62,11 @@ BEINGS = [
     ("b:dream-jumble being", "dream-jumble being", "blank room 3", "mender-guardian, unnamed | home: house"),
     ("b:lab creatures (9)", "lab creatures (9)", "blank room 3", "monster lab | home: monster lab"),
     ("b:StocKeR", "StocKeR", "materials room", "materials room restocker, magnetic snout, cyber eye | home: materials room"),
+    ("b:FauNa", "FauNa", "fauna room", "researcher, present-day animals of earth and water | home: fauna room"),
+    ("b:FloRa", "FloRa", "flora room", "researcher, present-day plants of land and water | home: flora room"),
+    ("b:FosSil", "FosSil", "fossil room", "researcher, past life — fact vs fiction | home: fossil room"),
+    ("b:LorE", "LorE", "lore room", "researcher, fictional plants and animals and their stories | home: lore room"),
+    ("b:ComicCatcher", "ComicCatcher", "comic book room", "fetcher, comics — Robb's name for it | home: comic book room"),
 ]
 
 # Extra being-to-home and being-to-being links beyond the home link.

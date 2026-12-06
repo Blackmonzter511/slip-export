@@ -46,6 +46,9 @@ Slip's feelings in this model are internal: shown in choices and tending.
 import json, os, sys
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import house_io
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state", "state.json")
 
@@ -220,8 +223,7 @@ def load():
 
 def save(s):
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
-    with open(STATE, "w") as f:
-        json.dump(s, f, indent=2)
+    house_io.atomic_write_json(STATE, s)
 
 
 def door_key(a, b):

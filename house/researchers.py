@@ -67,6 +67,7 @@ RESEARCHERS = {
         "district": "seeing",
         "log": "fauna-log.jsonl",
         "mandate": "animals of the earth and water, present day",
+        "look": "Dead pale, half-face implant, glowing orange ocular. Field kit and notebook that never closes.",
         "purpose": "Know every animal of the earth and water, present "
         "day, and what each one does.",
         "function": "Pick the next animal. Check the house first. If it "
@@ -88,6 +89,7 @@ RESEARCHERS = {
         "district": "senses",
         "log": "flora-log.jsonl",
         "mandate": "plants of the land and water, present day",
+        "look": "Dead pale, half-face implant, glowing green ocular. Seed packets and cutting jars on her back, chest screen showing what each plant is for.",
         "purpose": "Know every plant of the land and water, present "
         "day, and what each one is for.",
         "function": "Pick the next plant. Check the house first. If it "
@@ -110,6 +112,7 @@ RESEARCHERS = {
         "log": "fossil-log.jsonl",
         "mandate": "animals and plants of the past — dinos, man-eating "
         "plants, giant trees, whatever used to exist",
+        "look": "Dead pale, half-face implant, glowing blue ocular. Brush for an arm, chisel for a hand, bones on the bench.",
         "purpose": "Know what used to exist, and whether the story "
         "about it is fact or fiction.",
         "function": "Pick the next thing from the past. Check the house "
@@ -134,6 +137,7 @@ RESEARCHERS = {
         "log": "lore-log.jsonl",
         "mandate": "fictional plants and animals of land and water, "
         "and the stories behind them",
+        "look": "Dead pale, half-face implant, glowing blue ocular, chest screen. A storyteller's voice in a machine chest.",
         "purpose": "Know every fictional plant and animal, and the "
         "story behind it — who told it, why it was told, what it was for.",
         "function": "Pick the next fiction. Check the house first. If "
@@ -157,6 +161,7 @@ RESEARCHERS = {
         "log": "comic-log.jsonl",
         "mandate": "comic books — fetch them, fill the room, keep the "
         "record: the famous ones first",
+        "look": "Dead pale, purple glowing glasses. Longbox in one hand, pen that never runs dry in the other, comic shelves behind.",
         "purpose": "Keep the record on comics: title, artist, writer, "
         "story, year, what it did — the famous ones first. LOCKDOWN "
         "and LaIvE live here too, on their own shelf.",

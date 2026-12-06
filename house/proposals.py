@@ -11,6 +11,9 @@ change a rule or rules." So this is the loop:
 - ONE open proposal per creature. If everything proposes at once the
   house drowns in its own noise, so a creature with an open proposal
   waits until it is decided.
+- A proposal identical to one already decided refused is refused again
+  with the decided reason in it — one answer with the reason, then the
+  asking stops (chooser thought 135, 2026-12-02).
 - A SECOND: one proposes, another has to back it before it is weighed.
   That makes it a house decision, not a single voice.
 - The CHOOSER weighs open proposals on its run, against the shared
@@ -32,8 +35,11 @@ The first rules that can change live in state.json "house_rules":
   stocker_amount — how many StocKeR brings per run (was 2, hardcoded)
   shelf_max      — how many of each material the room holds (was 20)
 """
-import json, os
+import json, os, sys
 from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import house_io
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_DIR = os.path.join(HERE, "state")
@@ -90,12 +96,31 @@ def propose(who, rule, change, reason, evidence):
                         "decision": {"verdict": "refused", "by": "the house rule",
                                      "reason": "held gap — not the house's to change",
                                      "time": now()}})
-    if any(e.get("who") == who and e.get("status") == "open" for e in entries):
+    # Chooser thought 135 (2026-12-02): a repeat question deserves an
+    # answer with a reason, not a stamp. A proposal identical to one
+    # already decided refused is refused again — with the decided
+    # reason in it, so the asking stops after one answer.
+    for e in entries:
+        if (e.get("who") == who and e.get("rule") == rule
+                and e.get("change") == change
+                and e.get("status") == "decided"
+                and e.get("decision", {}).get("verdict") == "refused"):
+            return _append({"id": pid, "time": now(), "who": who, "rule": rule,
+                            "change": change, "reason": reason, "evidence": evidence,
+                            "status": "refused", "seconds": [], "recommendation": None,
+                            "decision": {"verdict": "refused", "by": "the house rule",
+                                         "reason": "already decided in " + e["id"] + " — " +
+                                                   e["decision"].get("reason", ""),
+                                         "time": now()}})
+    open_one = next((e for e in entries
+                     if e.get("who") == who and e.get("status") == "open"), None)
+    if open_one is not None:
         return _append({"id": pid, "time": now(), "who": who, "rule": rule,
                         "change": change, "reason": reason, "evidence": evidence,
                         "status": "refused", "seconds": [], "recommendation": None,
                         "decision": {"verdict": "refused", "by": "the house rule",
-                                     "reason": who + " already has an open proposal",
+                                     "reason": who + " already has an open proposal (" +
+                                               open_one["id"] + ")",
                                      "time": now()}})
     if not evidence:
         return _append({"id": pid, "time": now(), "who": who, "rule": rule,
@@ -218,8 +243,7 @@ def decide(proposal_id, verdict, reason, decided_by="Slip"):
                 e["decision"]["old_rules"] = dict(rules)
                 rules.update(e["change"])
                 st["house_rules"] = rules
-                with open(STATE, "w") as f:
-                    json.dump(st, f, indent=2)
+                house_io.atomic_write_json(STATE, st)
                 e["decision"]["new_rules"] = dict(rules)
             _save_entry(e)
             return e

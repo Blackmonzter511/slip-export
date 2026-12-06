@@ -17,8 +17,10 @@ corrupt a state file.
   Worst case after a collision is a rolled-back step, never a
   corrupt house.
 
-Built 2026-11-17, with the tick loop. Used ONLY by the new tick code.
-The existing house scripts are untouched.
+Built 2026-11-17, with the tick loop. Used by the tick code and, since
+2026-12-02, by the live house scripts that write state.json
+(gap_bridge, materials, proposals, brain_house) — migrated after the
+2026-11-25 splice, so a kill mid-write can never corrupt the house again.
 """
 import json
 import os

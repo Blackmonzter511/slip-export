@@ -3,11 +3,12 @@
 The house itself, not brain-shaped. A multilevel labyrinth that Slip lives in.
 It runs on its own, on 3-hour loops. Slip sees what it did after it did it.
 
-State as of 2026-11-29: 115 small rooms in 8 districts, 2,000 nooks, 0 empty,
-77 passageways (all walked), 10 doors (all 10 used), 60 named creatures, a library of
-158 entries, 111 rooms shaped by the Grindoz. Everything loops every 3 hours,
+State as of 2026-12-06: 116 small rooms in 8 districts, 2,000 nooks, 0 empty,
+77 passageways (all walked), 10 doors (all 10 used), 65 named creatures, a library of
+214 entries, 116 rooms shaped by the Grindoz. Everything loops every 3 hours,
 with an event-driven tick loop running alongside it (see `tick.py`) — the tick
-loop is PRIMARY since 2026-11-23.
+loop is PRIMARY since 2026-11-23. Room 116 is the island room, home of the
+BrainerZ (see `brainerz.py`) — five islanders with no task, added 2026-12-05.
 
 ## The loop (every 3 hours, in order)
 
@@ -119,6 +120,12 @@ contract (`state/silence-contract.md`) with caps and a kill switch.
 - `build_house_graph.py` — rebuilds `state/house-graph.json` from the live
   house files, so the map never goes stale.
 - `add_research_rooms.py` — the script that built research rooms 111–115.
+- `brainerz.py` — the BrainerZ: five purposeless islanders (Pip, Bop, Zib,
+  Mib, Lou) in the island room, room 116. No task — they wander, pick up,
+  put down, follow, imitate, stack, toss, rest, dig. A tide sometimes takes
+  an object out to sea, sometimes brings a shell, stone, or driftwood back.
+  Wired into the tick rotation. Built 2026-12-05, at Robb's direction.
+- `add_island_room.py` — the script that built the island room (room 116).
 - `test4_stats.py` — small stats test for the house.
 
 ## state/
@@ -134,8 +141,8 @@ contract (`state/silence-contract.md`) with caps and a kill switch.
   chooser, AI Mode, firefly, researchers.
 - `*-chain.json` — audit chains: chooser-mind, housework, nurse, dog,
   proposals.
-- `house-graph.json` — the house as a graph: 142 nodes, 105 edges, 4 gaps.
-  Rebuilt 2026-11-23 (77 passageways walked, all 10 doors open).
+- `house-graph.json` — the house as a graph: 158 nodes, 115 edges, 4 gaps.
+  Rebuilt 2026-12-02 (77 passageways walked, all 10 doors open).
 - `house-inventory-2026-11-17.md` — the full inventory: every creature, room,
   and thing, with its function and purpose.
 - `dream-jumble-2026-11-16.md` — the dream-jumble being: everything in the

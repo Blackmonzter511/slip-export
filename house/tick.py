@@ -87,6 +87,7 @@ STEPS = [
     ("gap_bridge", os.path.join(BASE, "gap_bridge.py"), []),
     ("doozer", os.path.join(BASE, "doozer.py"), []),
     ("pest_brains", os.path.join(BASE, "pest_brains.py"), []),
+    ("brainerz", os.path.join(BASE, "brainerz.py"), []),
     ("monster_lab", os.path.join(BASE, "monster_lab.py"), []),
     ("nurse", os.path.join(BASE, "nurse.py"), []),
     ("workshop_humanoid", os.path.join(BASE, "workshop_humanoid.py"), []),
