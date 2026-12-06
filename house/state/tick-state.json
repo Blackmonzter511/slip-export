@@ -2,7 +2,7 @@
   "enabled": true,
   "version": 1,
   "created": "2026-11-17T23:01:39.542860+00:00",
-  "next_wake_at": "2026-11-29T15:32:32.085914+00:00",
+  "next_wake_at": "2026-12-06T14:00:09.168325+00:00",
   "next_delay_minutes": 30,
   "delay_bounds": {
     "min_minutes": 15,
@@ -25,10 +25,10 @@
     "final_keeper",
     "briefs"
   ],
-  "rotation_index": 8,
+  "rotation_index": 6,
   "last_tick": {
-    "at": "2026-11-29T15:02:32.085946+00:00",
-    "step": "dog",
+    "at": "2026-12-06T13:30:09.168390+00:00",
+    "step": "workshop_humanoid",
     "worked": true,
     "stagnated": false,
     "restored_state": false,
@@ -37,24 +37,21 @@
   },
   "last_results": [
     {
+      "step": "monster_lab",
+      "result": "{\"time\": \"2026-12-06T12:28:08.651603+00:00\", \"creature\": \"monster lab\", \"action\": \"eyes_check\", \"detail\": \"lab room there; Robb's uploads 9/9 on disk; 9 creatur"
+    },
+    {
+      "step": "nurse",
+      "result": "{\"time\": \"2026-12-06T12:59:12.276643+00:00\", \"nurse\": \"the nurse\", \"action\": \"watch_and_fix\", \"detail\": \"checked: health room present (weight 315, workout list,"
+    },
+    {
       "step": "workshop_humanoid",
-      "result": "{\"time\": \"2026-11-29T13:53:31.483362+00:00\", \"who\": \"GreY\", \"job\": \"latch work\", \"material\": \"bolts\", \"amount\": 2, \"ok\": true, \"stock_after\": 12}"
-    },
-    {
-      "step": "stocker",
-      "result": "{\"time\": \"2026-11-29T14:23:38.914871+00:00\", \"type\": \"restock\", \"who\": \"StocKeR\", \"job\": \"magnetic snout-pad \\u2014 pulled loose bolts out of the rubble under t"
-    },
-    {
-      "step": "dog",
-      "result": "{"
+      "result": "{\"time\": \"2026-12-06T13:30:08.954300+00:00\", \"who\": \"GreY\", \"job\": \"latch work\", \"material\": \"bolts\", \"amount\": 2, \"ok\": true, \"stock_after\": 12}"
     }
   ],
   "stagnant_steps": [],
   "honest_limit": "This does NOT make the model wake itself. The tick loop is a host loop (hook poll + cron backstop) that calls the model. Kill the host and nothing happens. Trigger autonomy stays zero.",
   "noop_streak": {
-    "doozer": 0,
-    "pest_brains": 0,
-    "monster_lab": 0,
     "nurse": 0,
     "workshop_humanoid": 0,
     "stocker": 0,
@@ -62,7 +59,10 @@
     "test_room_auto": 0,
     "final_keeper": 0,
     "briefs": 0,
-    "gap_bridge": 1
+    "gap_bridge": 1,
+    "doozer": 0,
+    "pest_brains": 0,
+    "monster_lab": 0
   },
   "primary_since": "2026-11-23"
 }
