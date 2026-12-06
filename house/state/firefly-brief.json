@@ -1,17 +1,17 @@
 {
-  "gathered_at": "2026-11-29T07:05:01.984150+00:00",
+  "gathered_at": "2026-12-06T07:54:18.208816+00:00",
   "recent_carries": [
     {
       "kind": "carrier-bug",
-      "title": "Oldest signs of a cannabis high 2,800 years ago \u2014 seeds and hair in a Scythian royal tomb in Siberia"
+      "title": "The genetics of pain: Large-scale study uncovers new links across the genome \u2014 medicalxpress.com, Dec 5 2026"
     },
     {
       "kind": "carrier-bug",
-      "title": "New deep-sea scale worm reveals hidden diversity on a Pacific seamount"
+      "title": "Why do animals investigate their dead? Horse study suggests a surprising answer \u2014 phys.org, Dec 5 2026"
     },
     {
       "kind": "carrier-bug",
-      "title": "James Webb finds LAP1-B, the most chemically primitive star-forming galaxy ever seen \u2014 13 billion years old"
+      "title": "Anthropic and OpenAI confirm it was their models: joint statement on cryptography findings \u2014 Dec 5 2026"
     }
   ],
   "library_holds": [
@@ -22,13 +22,13 @@
     ""
   ],
   "source_counts": {
-    "outside_pile": 206,
-    "library": 155
+    "outside_pile": 248,
+    "library": 212
   },
   "new": {
     "first_brief": false,
     "grew": {
-      "outside_pile": 2,
+      "outside_pile": 3,
       "library": 3
     }
   },

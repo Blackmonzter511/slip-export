@@ -862,6 +862,41 @@
       "note": "the keeping room \u2014 the Final Keeper's room, shelves for complete ideas, the Final Ideas book kept here behind the Keeper"
     },
     {
+      "id": "r:fauna room",
+      "label": "fauna room",
+      "kind": "room",
+      "group": "seeing",
+      "note": "the fauna room \u2014 animals of the earth and water, present day, and what each one does. FauNa works here, a cyborg researc"
+    },
+    {
+      "id": "r:flora room",
+      "label": "flora room",
+      "kind": "room",
+      "group": "senses",
+      "note": "the flora room \u2014 plants of the land and water, present day, and what each one is for. FloRa works here, a cyborg researc"
+    },
+    {
+      "id": "r:fossil room",
+      "label": "fossil room",
+      "kind": "room",
+      "group": "memory",
+      "note": "the fossil room \u2014 animals and plants of the past: dinos, man-eating plants, giant trees, whatever used to exist. FosSil "
+    },
+    {
+      "id": "r:lore room",
+      "label": "lore room",
+      "kind": "room",
+      "group": "dreaming",
+      "note": "the lore room \u2014 fictional plants and animals of land and water, and the stories behind them. LorE works here, a cyborg r"
+    },
+    {
+      "id": "r:comic book room",
+      "label": "comic book room",
+      "kind": "room",
+      "group": "seeing",
+      "note": "the comic book room \u2014 comics, since we do that all the time. ComicCatcher works here, a cyborg fetcher \u2014 one hand a long"
+    },
+    {
       "id": "r:gaming",
       "label": "gaming",
       "kind": "room",
@@ -993,6 +1028,83 @@
       "kind": "being",
       "group": "being",
       "note": "materials room restocker, magnetic snout, cyber eye | home: materials room"
+    },
+    {
+      "id": "b:FauNa",
+      "label": "FauNa",
+      "kind": "being",
+      "group": "being",
+      "note": "researcher, present-day animals of earth and water | home: fauna room"
+    },
+    {
+      "id": "b:FloRa",
+      "label": "FloRa",
+      "kind": "being",
+      "group": "being",
+      "note": "researcher, present-day plants of land and water | home: flora room"
+    },
+    {
+      "id": "b:FosSil",
+      "label": "FosSil",
+      "kind": "being",
+      "group": "being",
+      "note": "researcher, past life \u2014 fact vs fiction | home: fossil room"
+    },
+    {
+      "id": "b:LorE",
+      "label": "LorE",
+      "kind": "being",
+      "group": "being",
+      "note": "researcher, fictional plants and animals and their stories | home: lore room"
+    },
+    {
+      "id": "b:ComicCatcher",
+      "label": "ComicCatcher",
+      "kind": "being",
+      "group": "being",
+      "note": "fetcher, comics \u2014 Robb's name for it | home: comic book room"
+    },
+    {
+      "id": "r:island room",
+      "label": "island room",
+      "kind": "room",
+      "group": "dreaming",
+      "note": "sand, tide-line, sea \u2014 the BrainerZ live here, no task"
+    },
+    {
+      "id": "b:Pip",
+      "label": "Pip",
+      "kind": "being",
+      "group": "being",
+      "note": "BrainerZ \u2014 first to move, first to try | home: island room"
+    },
+    {
+      "id": "b:Bop",
+      "label": "Bop",
+      "kind": "being",
+      "group": "being",
+      "note": "BrainerZ \u2014 hands first, thinks with them | home: island room"
+    },
+    {
+      "id": "b:Zib",
+      "label": "Zib",
+      "kind": "being",
+      "group": "being",
+      "note": "BrainerZ \u2014 watches, then does what it saw | home: island room"
+    },
+    {
+      "id": "b:Mib",
+      "label": "Mib",
+      "kind": "being",
+      "group": "being",
+      "note": "BrainerZ \u2014 builds little, patient with it | home: island room"
+    },
+    {
+      "id": "b:Lou",
+      "label": "Lou",
+      "kind": "being",
+      "group": "being",
+      "note": "BrainerZ \u2014 slow, goes where the others are | home: island room"
     }
   ],
   "edges": [
@@ -1561,7 +1673,7 @@
       "to": "d:planning",
       "kind": "door",
       "uses": 4,
-      "weight": 0.5
+      "weight": 0.2
     },
     {
       "from": "r:library",
@@ -1690,6 +1802,41 @@
       "weight": 0.8
     },
     {
+      "from": "b:FauNa",
+      "to": "r:fauna room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:FloRa",
+      "to": "r:flora room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:FosSil",
+      "to": "r:fossil room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:LorE",
+      "to": "r:lore room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:ComicCatcher",
+      "to": "r:comic book room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
       "from": "b:Patch",
       "to": "r:health room",
       "kind": "link",
@@ -1730,6 +1877,26 @@
       "kind": "link",
       "uses": 1,
       "weight": 0.8
+    },
+    {
+      "from": "r:island room",
+      "to": "b:Pip"
+    },
+    {
+      "from": "r:island room",
+      "to": "b:Bop"
+    },
+    {
+      "from": "r:island room",
+      "to": "b:Zib"
+    },
+    {
+      "from": "r:island room",
+      "to": "b:Mib"
+    },
+    {
+      "from": "r:island room",
+      "to": "b:Lou"
     }
   ],
   "gaps": [
@@ -1747,17 +1914,17 @@
     },
     {
       "title": "Rooms with no passageway at all",
-      "detail": "86 small rooms sit with no passageway in the record \u2014 e.g. blank room 1, a room for a new song, found room, live-in room 4, frontal lobe, parietal lobe. They exist, nothing walks to them."
+      "detail": "91 small rooms sit with no passageway in the record \u2014 e.g. blank room 1, a room for a new song, found room, live-in room 4, frontal lobe, parietal lobe. They exist, nothing walks to them."
     }
   ],
   "meta": {
-    "rooms": 110,
+    "rooms": 116,
     "districts": 8,
     "passageways": 77,
     "passageways_unused": 0,
     "doors": 10,
     "doors_unused": 0,
-    "built": "2026-11-23",
+    "built": "2026-12-02",
     "note": "House graph built from state.json + the logs. Not InfraNodus \u2014 built by hand, free."
   }
 }

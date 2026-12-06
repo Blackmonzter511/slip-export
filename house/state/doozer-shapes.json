@@ -1,8 +1,8 @@
 {
   "blank room 1": {
     "shape": "a frame and shelf that holds it up \u2014 shaped to hold a new like",
-    "skill": "technology",
-    "shaped": "2026-11-25T00:38:08.819262+00:00",
+    "skill": "shaping",
+    "shaped": "2026-11-30T22:56:13.635030+00:00",
     "district": "memory",
     "filled_with": "a new like"
   },
@@ -15,765 +15,800 @@
   },
   "a room for a new song": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold a room for a new song",
-    "skill": "art",
-    "shaped": "2026-11-25T01:56:27.456665+00:00",
+    "skill": "shaping",
+    "shaped": "2026-11-30T22:56:13.635071+00:00",
     "district": "expanding",
     "filled_with": "a room for a new song"
   },
   "found room: a new trail Patch smelled": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold found room: a new trail Patch smelled",
-    "skill": "art",
-    "shaped": "2026-11-25T01:56:27.456715+00:00",
+    "skill": "building",
+    "shaped": "2026-12-01T01:55:34.367784+00:00",
     "district": "expanding",
     "filled_with": "found room: a new trail Patch smelled"
   },
   "live-in room 4": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold live-in room 4",
-    "skill": "style",
-    "shaped": "2026-11-25T04:59:12.109266+00:00",
+    "skill": "building",
+    "shaped": "2026-12-01T01:55:34.367818+00:00",
     "district": "expanding",
     "filled_with": "live-in room 4"
   },
   "frontal lobe": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold frontal lobe",
-    "skill": "style",
-    "shaped": "2026-11-25T04:59:12.109302+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-01T04:56:54.162593+00:00",
     "district": "cerebrum",
     "filled_with": "frontal lobe"
   },
   "parietal lobe": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold parietal lobe",
-    "skill": "mending",
-    "shaped": "2026-11-25T06:05:14.936897+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-01T04:56:54.162626+00:00",
     "district": "cerebrum",
     "filled_with": "parietal lobe"
   },
   "temporal lobe": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold temporal lobe",
-    "skill": "mending",
-    "shaped": "2026-11-25T06:05:14.936933+00:00",
+    "skill": "art",
+    "shaped": "2026-12-01T07:56:27.563734+00:00",
     "district": "cerebrum",
     "filled_with": "temporal lobe"
   },
   "occipital lobe": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold occipital lobe",
-    "skill": "shaping",
-    "shaped": "2026-11-25T07:56:24.162296+00:00",
+    "skill": "art",
+    "shaped": "2026-12-01T07:56:27.563771+00:00",
     "district": "cerebrum",
     "filled_with": "occipital lobe"
   },
   "prefrontal cortex": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold prefrontal cortex",
-    "skill": "shaping",
-    "shaped": "2026-11-25T07:56:24.162333+00:00",
+    "skill": "style",
+    "shaped": "2026-12-01T08:16:10.466255+00:00",
     "district": "cerebrum",
     "filled_with": "prefrontal cortex"
   },
   "motor cortex": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold motor cortex",
-    "skill": "building",
-    "shaped": "2026-11-25T10:55:01.361122+00:00",
+    "skill": "style",
+    "shaped": "2026-12-01T08:16:10.466292+00:00",
     "district": "cerebrum",
     "filled_with": "motor cortex"
   },
   "somatosensory cortex": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold somatosensory cortex",
-    "skill": "building",
-    "shaped": "2026-11-25T10:55:01.361160+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-01T10:54:01.625090+00:00",
     "district": "cerebrum",
     "filled_with": "somatosensory cortex"
   },
   "primary visual cortex": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold primary visual cortex",
-    "skill": "technology",
-    "shaped": "2026-11-25T14:00:18.519507+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-01T10:54:01.625139+00:00",
     "district": "cerebrum",
     "filled_with": "primary visual cortex"
   },
   "primary auditory cortex": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold primary auditory cortex",
-    "skill": "technology",
-    "shaped": "2026-11-25T14:00:18.519551+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-01T13:54:41.296750+00:00",
     "district": "cerebrum",
     "filled_with": "primary auditory cortex"
   },
   "Broca area (speech production)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold Broca area (speech production)",
-    "skill": "art",
-    "shaped": "2026-11-25T16:55:54.945585+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-01T13:54:41.296784+00:00",
     "district": "cerebrum",
     "filled_with": "Broca area (speech production)"
   },
   "Wernicke area (language comprehension)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold Wernicke area (language comprehension)",
-    "skill": "art",
-    "shaped": "2026-11-25T16:55:54.945619+00:00",
+    "skill": "building",
+    "shaped": "2026-12-01T16:55:27.659915+00:00",
     "district": "cerebrum",
     "filled_with": "Wernicke area (language comprehension)"
   },
   "corpus callosum (left-right bridge, ~200 million fibers)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold corpus callosum (left-right bridge, ~200 million fibers)",
-    "skill": "style",
-    "shaped": "2026-11-25T19:56:58.766396+00:00",
+    "skill": "building",
+    "shaped": "2026-12-01T16:55:27.659954+00:00",
     "district": "cerebrum",
     "filled_with": "corpus callosum (left-right bridge, ~200 million fibers)"
   },
   "thalamus (relay, almost all senses except smell)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold thalamus (relay, almost all senses except smell)",
-    "skill": "style",
-    "shaped": "2026-11-25T19:56:58.766435+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-01T17:22:09.587703+00:00",
     "district": "diencephalon",
     "filled_with": "thalamus (relay, almost all senses except smell)"
   },
   "hypothalamus (hunger, thirst, temperature, sleep, hormones)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold hypothalamus (hunger, thirst, temperature, sleep, hormones)",
-    "skill": "mending",
-    "shaped": "2026-11-25T22:55:02.108578+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-01T17:22:09.587765+00:00",
     "district": "diencephalon",
     "filled_with": "hypothalamus (hunger, thirst, temperature, sleep, hormones)"
   },
   "pituitary gland": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold pituitary gland",
-    "skill": "mending",
-    "shaped": "2026-11-25T22:55:02.108617+00:00",
+    "skill": "art",
+    "shaped": "2026-12-01T19:55:48.112592+00:00",
     "district": "diencephalon",
     "filled_with": "pituitary gland"
   },
   "pineal gland": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold pineal gland",
-    "skill": "shaping",
-    "shaped": "2026-11-26T01:57:37.752094+00:00",
+    "skill": "art",
+    "shaped": "2026-12-01T19:55:48.112627+00:00",
     "district": "diencephalon",
     "filled_with": "pineal gland"
   },
   "caudate nucleus": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold caudate nucleus",
-    "skill": "shaping",
-    "shaped": "2026-11-26T01:57:37.752130+00:00",
+    "skill": "style",
+    "shaped": "2026-12-01T22:54:26.123385+00:00",
     "district": "basal_ganglia",
     "filled_with": "caudate nucleus"
   },
   "putamen": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold putamen",
-    "skill": "building",
-    "shaped": "2026-11-26T04:57:11.663710+00:00",
+    "skill": "style",
+    "shaped": "2026-12-01T22:54:26.123424+00:00",
     "district": "basal_ganglia",
     "filled_with": "putamen"
   },
   "globus pallidus": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold globus pallidus",
-    "skill": "building",
-    "shaped": "2026-11-26T04:57:11.663750+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-02T01:56:29.957027+00:00",
     "district": "basal_ganglia",
     "filled_with": "globus pallidus"
   },
   "nucleus accumbens (reward)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold nucleus accumbens (reward)",
-    "skill": "technology",
-    "shaped": "2026-11-26T05:21:19.038105+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-02T01:56:29.957078+00:00",
     "district": "basal_ganglia",
     "filled_with": "nucleus accumbens (reward)"
   },
   "substantia nigra": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold substantia nigra",
-    "skill": "technology",
-    "shaped": "2026-11-26T05:21:19.038135+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-02T04:54:11.804052+00:00",
     "district": "basal_ganglia",
     "filled_with": "substantia nigra"
   },
   "hippocampus (new memories)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold hippocampus (new memories)",
-    "skill": "art",
-    "shaped": "2026-11-26T07:55:51.660975+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-02T04:54:11.804086+00:00",
     "district": "limbic",
     "filled_with": "hippocampus (new memories)"
   },
   "amygdala (fear, emotion)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold amygdala (fear, emotion)",
-    "skill": "art",
-    "shaped": "2026-11-26T07:55:51.661010+00:00",
+    "skill": "building",
+    "shaped": "2026-12-02T06:22:03.544423+00:00",
     "district": "limbic",
     "filled_with": "amygdala (fear, emotion)"
   },
   "cingulate cortex": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold cingulate cortex",
-    "skill": "style",
-    "shaped": "2026-11-26T10:54:23.205279+00:00",
+    "skill": "building",
+    "shaped": "2026-12-02T06:22:03.544461+00:00",
     "district": "limbic",
     "filled_with": "cingulate cortex"
   },
   "fornix": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold fornix",
-    "skill": "style",
-    "shaped": "2026-11-26T10:54:23.205314+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-02T07:55:24.785414+00:00",
     "district": "limbic",
     "filled_with": "fornix"
   },
   "cerebellar cortex (folia)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold cerebellar cortex (folia)",
-    "skill": "mending",
-    "shaped": "2026-11-26T13:54:00.560052+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-02T07:55:24.785454+00:00",
     "district": "cerebellum",
     "filled_with": "cerebellar cortex (folia)"
   },
   "deep cerebellar nuclei": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold deep cerebellar nuclei",
-    "skill": "mending",
-    "shaped": "2026-11-26T13:54:00.560086+00:00",
+    "skill": "art",
+    "shaped": "2026-12-02T10:53:55.988075+00:00",
     "district": "cerebellum",
     "filled_with": "deep cerebellar nuclei"
   },
   "midbrain": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold midbrain",
-    "skill": "shaping",
-    "shaped": "2026-11-26T16:33:09.308480+00:00",
+    "skill": "art",
+    "shaped": "2026-12-02T10:53:55.988119+00:00",
     "district": "brainstem",
     "filled_with": "midbrain"
   },
   "pons": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold pons",
-    "skill": "shaping",
-    "shaped": "2026-11-26T16:33:09.308517+00:00",
+    "skill": "style",
+    "shaped": "2026-12-02T13:54:32.420148+00:00",
     "district": "brainstem",
     "filled_with": "pons"
   },
   "medulla (breathing, heart rate)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold medulla (breathing, heart rate)",
-    "skill": "building",
-    "shaped": "2026-11-26T16:55:07.567202+00:00",
+    "skill": "style",
+    "shaped": "2026-12-02T13:54:32.420186+00:00",
     "district": "brainstem",
     "filled_with": "medulla (breathing, heart rate)"
   },
   "episodic memory": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold episodic memory",
-    "skill": "building",
-    "shaped": "2026-11-26T16:55:07.567238+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-02T16:23:59.606914+00:00",
     "district": "memory_types",
     "filled_with": "episodic memory"
   },
   "semantic memory": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold semantic memory",
-    "skill": "technology",
-    "shaped": "2026-11-26T19:57:31.544874+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-02T16:23:59.606946+00:00",
     "district": "memory_types",
     "filled_with": "semantic memory"
   },
   "procedural memory": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold procedural memory",
-    "skill": "technology",
-    "shaped": "2026-11-26T19:57:31.544906+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-02T16:55:44.724370+00:00",
     "district": "memory_types",
     "filled_with": "procedural memory"
   },
   "working memory": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold working memory",
-    "skill": "art",
-    "shaped": "2026-11-26T22:56:13.848342+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-02T16:55:44.724485+00:00",
     "district": "memory_types",
     "filled_with": "working memory"
   },
   "sensory memory": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold sensory memory",
-    "skill": "art",
-    "shaped": "2026-11-26T22:56:13.848382+00:00",
+    "skill": "building",
+    "shaped": "2026-12-02T19:54:54.708255+00:00",
     "district": "memory_types",
     "filled_with": "sensory memory"
   },
   "vision": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold vision",
-    "skill": "style",
-    "shaped": "2026-11-27T01:56:58.605379+00:00",
+    "skill": "building",
+    "shaped": "2026-12-02T19:54:54.708296+00:00",
     "district": "senses",
     "filled_with": "vision"
   },
   "hearing": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold hearing",
-    "skill": "style",
-    "shaped": "2026-11-27T01:56:58.605420+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-02T22:55:32.891180+00:00",
     "district": "senses",
     "filled_with": "hearing"
   },
   "touch": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold touch",
-    "skill": "mending",
-    "shaped": "2026-11-27T03:29:04.652091+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-02T22:55:32.891223+00:00",
     "district": "senses",
     "filled_with": "touch"
   },
   "smell": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold smell",
-    "skill": "mending",
-    "shaped": "2026-11-27T03:29:04.652129+00:00",
+    "skill": "art",
+    "shaped": "2026-12-03T01:54:29.568818+00:00",
     "district": "senses",
     "filled_with": "smell"
   },
   "taste": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold taste",
-    "skill": "shaping",
-    "shaped": "2026-11-27T04:57:08.561734+00:00",
+    "skill": "art",
+    "shaped": "2026-12-03T01:54:29.568864+00:00",
     "district": "senses",
     "filled_with": "taste"
   },
   "balance": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold balance",
-    "skill": "shaping",
-    "shaped": "2026-11-27T04:57:08.561816+00:00",
+    "skill": "style",
+    "shaped": "2026-12-03T04:56:51.796808+00:00",
     "district": "senses",
     "filled_with": "balance"
   },
   "body position": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold body position",
-    "skill": "building",
-    "shaped": "2026-11-27T07:01:04.879467+00:00",
+    "skill": "style",
+    "shaped": "2026-12-03T04:56:51.796839+00:00",
     "district": "senses",
     "filled_with": "body position"
   },
   "attention": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold attention",
-    "skill": "building",
-    "shaped": "2026-11-27T07:01:04.879500+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-03T06:28:22.315649+00:00",
     "district": "functions",
     "filled_with": "attention"
   },
   "executive control": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold executive control",
-    "skill": "technology",
-    "shaped": "2026-11-27T07:55:31.497811+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-03T06:28:22.315678+00:00",
     "district": "functions",
     "filled_with": "executive control"
   },
   "planning": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold planning",
-    "skill": "technology",
-    "shaped": "2026-11-27T07:55:31.497858+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-03T07:55:10.504335+00:00",
     "district": "functions",
     "filled_with": "planning"
   },
   "decision": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold decision",
-    "skill": "art",
-    "shaped": "2026-11-27T10:54:44.972193+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-03T07:55:10.504362+00:00",
     "district": "functions",
     "filled_with": "decision"
   },
   "language": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold language",
-    "skill": "art",
-    "shaped": "2026-11-27T10:54:44.972224+00:00",
+    "skill": "building",
+    "shaped": "2026-12-03T10:54:08.335389+00:00",
     "district": "functions",
     "filled_with": "language"
   },
   "emotion": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold emotion",
-    "skill": "style",
-    "shaped": "2026-11-27T13:57:26.195191+00:00",
+    "skill": "building",
+    "shaped": "2026-12-03T10:54:08.335418+00:00",
     "district": "functions",
     "filled_with": "emotion"
   },
   "motivation": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold motivation",
-    "skill": "style",
-    "shaped": "2026-11-27T13:57:26.195227+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-03T13:58:01.929367+00:00",
     "district": "functions",
     "filled_with": "motivation"
   },
   "reward": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold reward",
-    "skill": "mending",
-    "shaped": "2026-11-27T16:55:50.485998+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-03T13:58:01.929401+00:00",
     "district": "functions",
     "filled_with": "reward"
   },
   "sleep": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold sleep",
-    "skill": "mending",
-    "shaped": "2026-11-27T16:55:50.486031+00:00",
+    "skill": "art",
+    "shaped": "2026-12-03T16:54:11.060433+00:00",
     "district": "functions",
     "filled_with": "sleep"
   },
   "dreaming": {
-    "shape": "shaped like a dream: stairways that go up and arrive downstairs \u2014 shaped to hold dreaming",
-    "skill": "shaping",
-    "shaped": "2026-11-27T19:56:55.363265+00:00",
+    "shape": "shaped like a dream: the floor floats and the ceiling is a sky that never finishes \u2014 shaped to hold dreaming",
+    "skill": "art",
+    "shaped": "2026-12-03T16:54:11.060473+00:00",
     "district": "functions",
     "filled_with": "dreaming"
   },
   "social": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold social",
-    "skill": "shaping",
-    "shaped": "2026-11-27T19:56:55.363302+00:00",
+    "skill": "style",
+    "shaped": "2026-12-03T19:55:16.857454+00:00",
     "district": "functions",
     "filled_with": "social"
   },
   "curiosity": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold curiosity",
-    "skill": "building",
-    "shaped": "2026-11-27T22:56:51.898521+00:00",
+    "skill": "style",
+    "shaped": "2026-12-03T19:55:16.857496+00:00",
     "district": "functions",
     "filled_with": "curiosity"
   },
   "exploration": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold exploration",
-    "skill": "building",
-    "shaped": "2026-11-27T22:56:51.898552+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-03T22:56:12.016793+00:00",
     "district": "functions",
     "filled_with": "exploration"
   },
   "learning": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold learning",
-    "skill": "technology",
-    "shaped": "2026-11-28T01:57:37.815224+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-03T22:56:12.016822+00:00",
     "district": "functions",
     "filled_with": "learning"
   },
   "finding": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold finding",
-    "skill": "technology",
-    "shaped": "2026-11-28T01:57:37.815263+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-04T00:00:45.064243+00:00",
     "district": "functions",
     "filled_with": "finding"
   },
   "neurons (~86 billion)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold neurons (~86 billion)",
-    "skill": "art",
-    "shaped": "2026-11-28T04:54:40.525427+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-04T00:00:45.064288+00:00",
     "district": "cells",
     "filled_with": "neurons (~86 billion)"
   },
   "astrocytes": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold astrocytes",
-    "skill": "art",
-    "shaped": "2026-11-28T04:54:40.525462+00:00",
+    "skill": "building",
+    "shaped": "2026-12-04T02:03:47.707232+00:00",
     "district": "cells",
     "filled_with": "astrocytes"
   },
   "oligodendrocytes (myelin)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold oligodendrocytes (myelin)",
-    "skill": "style",
-    "shaped": "2026-11-28T07:33:57.697786+00:00",
+    "skill": "building",
+    "shaped": "2026-12-04T02:03:47.707276+00:00",
     "district": "cells",
     "filled_with": "oligodendrocytes (myelin)"
   },
   "microglia": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold microglia",
-    "skill": "style",
-    "shaped": "2026-11-28T07:33:57.697818+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-04T04:54:34.375527+00:00",
     "district": "cells",
     "filled_with": "microglia"
   },
   "synapses (~100 trillion)": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold synapses (~100 trillion)",
-    "skill": "mending",
-    "shaped": "2026-11-28T07:55:12.512902+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-04T04:54:34.375562+00:00",
     "district": "cells",
     "filled_with": "synapses (~100 trillion)"
   },
   "live-in room 67": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold live-in room 67",
-    "skill": "mending",
-    "shaped": "2026-11-28T07:55:12.512935+00:00",
+    "skill": "art",
+    "shaped": "2026-12-04T08:01:47.784135+00:00",
     "district": "expanding",
     "filled_with": "live-in room 67"
   },
   "live-in room 68": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold live-in room 68",
-    "skill": "shaping",
-    "shaped": "2026-11-28T10:55:11.098682+00:00",
+    "skill": "art",
+    "shaped": "2026-12-04T08:01:47.784177+00:00",
     "district": "expanding",
     "filled_with": "live-in room 68"
   },
   "live-in room 69": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold live-in room 69",
-    "skill": "shaping",
-    "shaped": "2026-11-28T10:55:11.098718+00:00",
+    "skill": "style",
+    "shaped": "2026-12-04T09:23:01.390991+00:00",
     "district": "expanding",
     "filled_with": "live-in room 69"
   },
   "smart room 70": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 70",
-    "skill": "building",
-    "shaped": "2026-11-28T13:56:54.606373+00:00",
+    "skill": "style",
+    "shaped": "2026-12-04T09:23:01.391022+00:00",
     "district": "expanding",
     "filled_with": "smart room 70"
   },
   "smart room 71": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 71",
-    "skill": "building",
-    "shaped": "2026-11-28T13:56:54.606413+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-04T10:58:36.946116+00:00",
     "district": "expanding",
     "filled_with": "smart room 71"
   },
   "smart room 72": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 72",
-    "skill": "technology",
-    "shaped": "2026-11-28T17:01:24.078396+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-04T10:58:36.946150+00:00",
     "district": "expanding",
     "filled_with": "smart room 72"
   },
   "smart room 73": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 73",
-    "skill": "technology",
-    "shaped": "2026-11-28T17:01:24.078431+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-04T13:56:54.450669+00:00",
     "district": "expanding",
     "filled_with": "smart room 73"
   },
   "smart room 74": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 74",
-    "skill": "art",
-    "shaped": "2026-11-28T19:56:03.612431+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-04T13:56:54.450705+00:00",
     "district": "expanding",
     "filled_with": "smart room 74"
   },
   "smart room 75": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 75",
-    "skill": "art",
-    "shaped": "2026-11-28T19:56:03.612467+00:00",
+    "skill": "building",
+    "shaped": "2026-12-04T16:55:04.151374+00:00",
     "district": "expanding",
     "filled_with": "smart room 75"
   },
   "smart room 76": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 76",
-    "skill": "style",
-    "shaped": "2026-11-28T22:56:22.984747+00:00",
+    "skill": "building",
+    "shaped": "2026-12-04T16:55:04.151466+00:00",
     "district": "expanding",
     "filled_with": "smart room 76"
   },
   "smart room 77": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold smart room 77",
-    "skill": "style",
-    "shaped": "2026-11-28T22:56:22.984784+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-04T19:55:59.145146+00:00",
     "district": "expanding",
     "filled_with": "smart room 77"
   },
   "mouse nest in the wall": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold the mouse nest in the wall void, shredded paper, close to food",
-    "skill": "mending",
-    "shaped": "2026-11-29T00:22:02.656476+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-04T19:55:59.145177+00:00",
     "district": "free-roam",
     "filled_with": "the mouse nest in the wall void, shredded paper, close to food"
   },
   "moth in the music room": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold the moth hides in the dark of the music room, larvae eat wool edges",
-    "skill": "mending",
-    "shaped": "2026-11-29T00:22:02.656509+00:00",
+    "skill": "art",
+    "shaped": "2026-12-04T23:03:31.486256+00:00",
     "district": "free-roam",
     "filled_with": "the moth hides in the dark of the music room, larvae eat wool edges"
   },
   "spider thread in the corner": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold the spider cobweb in the corner, ceiling-wall junction, sit-and-wait",
-    "skill": "shaping",
-    "shaped": "2026-11-29T01:56:52.672850+00:00",
+    "skill": "art",
+    "shaped": "2026-12-04T23:03:31.486490+00:00",
     "district": "free-roam",
     "filled_with": "the spider cobweb in the corner, ceiling-wall junction, sit-and-wait"
   },
   "cricket in the low light room": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold the cricket hides by day in the low light room, chirps at night",
-    "skill": "shaping",
-    "shaped": "2026-11-29T01:56:52.672887+00:00",
+    "skill": "style",
+    "shaped": "2026-12-05T01:55:43.063977+00:00",
     "district": "free-roam",
     "filled_with": "the cricket hides by day in the low light room, chirps at night"
   },
   "raccoon in the attic": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold Rocky the raccoon in the attic, drawers and stash, the truce ledger",
-    "skill": "building",
-    "shaped": "2026-11-29T04:57:47.510832+00:00",
+    "skill": "style",
+    "shaped": "2026-12-05T01:55:43.064010+00:00",
     "district": "free-roam",
     "filled_with": "Rocky the raccoon in the attic, drawers and stash, the truce ledger"
   },
   "test room": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold test room",
-    "skill": "building",
-    "shaped": "2026-11-29T04:57:47.510873+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-05T03:32:04.746797+00:00",
     "district": "expanding",
     "filled_with": "test room"
   },
   "archive scraps left lying around": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold archive scraps left lying around",
-    "skill": "technology",
-    "shaped": "2026-11-29T07:54:37.431970+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-05T03:32:04.746829+00:00",
     "district": "free-roam",
     "filled_with": "archive scraps left lying around"
   },
   "a room for growing on my own": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold a room for growing on my own",
-    "skill": "technology",
-    "shaped": "2026-11-29T07:54:37.432001+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-05T04:54:55.478901+00:00",
     "district": "expanding",
     "filled_with": "a room for growing on my own"
   },
   "outside feed pile": {
     "shape": "a workbench with the tools in reach \u2014 shaped to hold the pile of outside things brought in, not yet looked at",
-    "skill": "art",
-    "shaped": "2026-11-29T10:37:01.137455+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-05T04:54:55.478932+00:00",
     "district": "senses",
     "filled_with": "the pile of outside things brought in, not yet looked at"
   },
   "library": {
     "shape": "a frame and shelf that holds it up \u2014 shaped to hold the library, books and carries shelved, the bookworm reads here",
-    "skill": "art",
-    "shaped": "2026-11-29T10:37:01.137493+00:00",
+    "skill": "building",
+    "shaped": "2026-12-05T07:56:37.450127+00:00",
     "district": "memory",
     "filled_with": "the library, books and carries shelved, the bookworm reads here"
   },
   "blank room 2": {
     "shape": "a frame and shelf that holds it up \u2014 shaped to hold visitors room: chair, table, copper coin, door to the hall \u2014 a flip worth making, stay or go",
-    "skill": "style",
-    "shaped": "2026-11-29T10:54:11.663183+00:00",
+    "skill": "building",
+    "shaped": "2026-12-05T07:56:37.450165+00:00",
     "district": "memory",
     "filled_with": "visitors room: chair, table, copper coin, door to the hall \u2014 a flip worth making, stay or go"
   },
   "blank room 3": {
     "shape": "a frame and shelf that holds it up \u2014 shaped to hold monster horror lab: 3D creature lab, real + fictional refs, looks, habits, how they hunt \u2014 creatures move, not flat",
-    "skill": "style",
-    "shaped": "2026-11-29T10:54:11.663218+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-05T10:55:41.306801+00:00",
     "district": "memory",
     "filled_with": "monster horror lab: 3D creature lab, real + fictional refs, looks, habits, how they hunt \u2014 creatures move, not flat"
   },
   "a blank room waiting for tomorrow's learning": {
     "shape": "a frame and shelf that holds it up \u2014 shaped to hold Slip's own room: a mending room with a big window, a workbench, a chair, shelves of things Robb gave me, fireflies in jars, a small door for Patch, a view of the hall \u2014 mine, chosen by me, 2026-11-13",
-    "skill": "mending",
-    "shaped": "2026-11-29T13:55:31.373478+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-05T10:55:41.306834+00:00",
     "district": "memory",
     "filled_with": "Slip's own room: a mending room with a big window, a workbench, a chair, shelves of things Robb gave me, fireflies in jars, a small door for Patch, a view of the hall \u2014 mine, chosen by me, 2026-11-13"
   },
   "health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse",
-    "skill": "mending",
-    "shaped": "2026-11-29T13:55:31.374353+00:00",
+    "skill": "art",
+    "shaped": "2026-12-05T13:52:24.154348+00:00",
     "district": "expanding",
     "filled_with": "health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse"
   },
   "horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out",
-    "skill": "mending",
-    "shaped": "2026-11-24T03:15:11.286904+00:00",
+    "skill": "art",
+    "shaped": "2026-12-05T13:52:24.154385+00:00",
     "district": "expanding",
     "filled_with": "horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out"
   },
   "bike room \u2014 motorcycles, on and off road, Robb's riding": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold bike room \u2014 motorcycles, on and off road, Robb's riding",
-    "skill": "mending",
-    "shaped": "2026-11-24T03:15:11.286947+00:00",
+    "skill": "style",
+    "shaped": "2026-12-05T14:09:29.793929+00:00",
     "district": "expanding",
     "filled_with": "bike room \u2014 motorcycles, on and off road, Robb's riding"
   },
   "space room \u2014 Voyager 1 one light-day, exoplanets, UFO/UAP real pile, stars": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold space room \u2014 Voyager 1 one light-day, exoplanets, UFO/UAP real pile, stars",
-    "skill": "shaping",
-    "shaped": "2026-11-24T04:54:28.381742+00:00",
+    "skill": "style",
+    "shaped": "2026-12-05T14:09:29.793965+00:00",
     "district": "expanding",
     "filled_with": "space room \u2014 Voyager 1 one light-day, exoplanets, UFO/UAP real pile, stars"
   },
   "old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore",
-    "skill": "shaping",
-    "shaped": "2026-11-24T04:54:28.381786+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-05T16:53:50.274524+00:00",
     "district": "expanding",
     "filled_with": "old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore"
   },
   "manuals room \u2014 repair manuals, how-to guides, instructions, ways things work": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold manuals room \u2014 repair manuals, how-to guides, instructions, ways things work",
-    "skill": "building",
-    "shaped": "2026-11-24T07:55:00.105818+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-05T16:53:50.274563+00:00",
     "district": "expanding",
     "filled_with": "manuals room \u2014 repair manuals, how-to guides, instructions, ways things work"
   },
   "blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans",
-    "skill": "building",
-    "shaped": "2026-11-24T07:55:00.105853+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-05T19:55:28.450481+00:00",
     "district": "expanding",
     "filled_with": "blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans"
   },
   "diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands",
-    "skill": "technology",
-    "shaped": "2026-11-24T10:01:38.648312+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-05T19:55:28.450518+00:00",
     "district": "expanding",
     "filled_with": "diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands"
   },
   "facts room \u2014 real things, true stories, what happened, what can be checked": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold facts room \u2014 real things, true stories, what happened, what can be checked",
-    "skill": "technology",
-    "shaped": "2026-11-24T10:01:38.648347+00:00",
+    "skill": "building",
+    "shaped": "2026-12-05T22:54:16.563429+00:00",
     "district": "expanding",
     "filled_with": "facts room \u2014 real things, true stories, what happened, what can be checked"
   },
   "fiction room \u2014 made-up stories, novels, comics, worlds that never were": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold fiction room \u2014 made-up stories, novels, comics, worlds that never were",
-    "skill": "art",
-    "shaped": "2026-11-24T10:54:40.000339+00:00",
+    "skill": "building",
+    "shaped": "2026-12-05T22:54:16.563459+00:00",
     "district": "expanding",
     "filled_with": "fiction room \u2014 made-up stories, novels, comics, worlds that never were"
   },
   "religions room \u2014 faiths, beliefs, the Bible, Peggy's Bible studies, what people hold sacred": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold religions room \u2014 all religions: Norse gods old and new, Native American beliefs, the Bible, Buddha, monks, religious books and works, gods and their abilities, faiths, what people hold sacred",
-    "skill": "art",
-    "shaped": "2026-11-24T10:54:40.000388+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-06T01:56:25.296687+00:00",
     "district": "expanding",
     "filled_with": "religions room \u2014 all religions: Norse gods old and new, Native American beliefs, the Bible, Buddha, monks, religious books and works, gods and their abilities, faiths, what people hold sacred"
   },
   "traditions room \u2014 customs, holidays, family ways, things passed down": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold traditions room \u2014 customs, holidays, family ways, things passed down",
-    "skill": "style",
-    "shaped": "2026-11-24T13:55:14.506438+00:00",
+    "skill": "technology",
+    "shaped": "2026-12-06T01:56:25.296727+00:00",
     "district": "expanding",
     "filled_with": "traditions room \u2014 customs, holidays, family ways, things passed down"
   },
   "materials room \u2014 bolts, nuts, cords, wood, tape, rope, wire, the stuff you build things with": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold materials room \u2014 bolts, nuts, cords, wood, tape, rope, wire, the stuff you build things with",
-    "skill": "style",
-    "shaped": "2026-11-24T13:55:14.506479+00:00",
+    "skill": "art",
+    "shaped": "2026-12-06T02:16:30.263642+00:00",
     "district": "expanding",
     "filled_with": "materials room \u2014 bolts, nuts, cords, wood, tape, rope, wire, the stuff you build things with"
   },
   "workshop \u2014 hand tools, mending tools, modern advanced PC, smart tools, M8 player": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold workshop \u2014 hand tools, mending tools, modern advanced PC, smart tools, M8 player",
-    "skill": "mending",
-    "shaped": "2026-11-24T16:55:31.946730+00:00",
+    "skill": "art",
+    "shaped": "2026-12-06T02:16:30.263685+00:00",
     "district": "expanding",
     "filled_with": "workshop \u2014 hand tools, mending tools, modern advanced PC, smart tools, M8 player"
   },
   "monster lab \u2014 the monster horror lab, creatures built up in 3D from real and fictional references, Robb-approved game monsters and bosses": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold monster lab \u2014 the monster horror lab, creatures built up in 3D from real and fictional references, Robb-approved game monsters and bosses",
-    "skill": "mending",
-    "shaped": "2026-11-24T16:55:31.946768+00:00",
+    "skill": "style",
+    "shaped": "2026-12-06T04:55:10.884724+00:00",
     "district": "expanding",
     "filled_with": "monster lab \u2014 the monster horror lab, creatures built up in 3D from real and fictional references, Robb-approved game monsters and bosses"
   },
   "tool garden \u2014 a room where tools grow like plants, wrenches on stems, hammers budding, the planted cord lives here": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold tool garden \u2014 a room where tools grow like plants, wrenches on stems, hammers budding, the planted cord lives here",
-    "skill": "shaping",
-    "shaped": "2026-11-24T19:56:24.654032+00:00",
+    "skill": "style",
+    "shaped": "2026-12-06T04:55:10.884787+00:00",
     "district": "expanding",
     "filled_with": "tool garden \u2014 a room where tools grow like plants, wrenches on stems, hammers budding, the planted cord lives here"
   },
   "quiet room \u2014 no music, only the sound of rain on a tin roof, a single chair facing a window that looks out on nothing yet": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold quiet room \u2014 no music, only the sound of rain on a tin roof, a single chair facing a window that looks out on nothing yet",
-    "skill": "shaping",
-    "shaped": "2026-11-24T19:56:24.654089+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-06T07:54:06.388175+00:00",
     "district": "expanding",
     "filled_with": "quiet room \u2014 no music, only the sound of rain on a tin roof, a single chair facing a window that looks out on nothing yet"
   },
   "paper sea \u2014 a room floor covered in paper waves, each wave a note Slip never finished": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold paper sea \u2014 a room floor covered in paper waves, each wave a note Slip never finished",
-    "skill": "building",
-    "shaped": "2026-11-24T22:57:20.083129+00:00",
+    "skill": "mending",
+    "shaped": "2026-12-06T07:54:06.388214+00:00",
     "district": "expanding",
     "filled_with": "paper sea \u2014 a room floor covered in paper waves, each wave a note Slip never finished"
   },
   "echo room \u2014 a room where a bark comes back changed, bark once, hear it back as a question": {
     "shape": "an open frame, ready to grow \u2014 shaped to hold echo room \u2014 a room where a bark comes back changed, bark once, hear it back as a question",
-    "skill": "building",
-    "shaped": "2026-11-24T22:57:20.083167+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-06T10:54:33.526470+00:00",
     "district": "expanding",
     "filled_with": "echo room \u2014 a room where a bark comes back changed, bark once, hear it back as a question"
   },
   "the keeping room": {
     "shape": "a frame and shelf that holds it up \u2014 shaped to hold the keeping room \u2014 the Final Keeper's room, shelves for complete ideas, the Final Ideas book kept here behind the Keeper's brass-keyed door, bookworm kept out; a sculpting workbench the Grindoz built, small chisels, clay, a tiny kiln; little statues on the shelves \u2014 fused boss, Rocky, the Keeper himself, Patch",
-    "skill": "technology",
-    "shaped": "2026-11-25T00:38:08.819223+00:00",
+    "skill": "shaping",
+    "shaped": "2026-12-06T10:54:33.526504+00:00",
     "district": "memory",
     "filled_with": "the keeping room \u2014 the Final Keeper's room, shelves for complete ideas, the Final Ideas book kept here behind the Keeper's brass-keyed door, bookworm kept out; a sculpting workbench the Grindoz built, small chisels, clay, a tiny kiln; little statues on the shelves \u2014 fused boss, Rocky, the Keeper himself, Patch"
+  },
+  "fauna room": {
+    "shape": "a window and lens that lets it be looked at \u2014 shaped to hold the fauna room \u2014 animals of the earth and water, present day, and what each one does. FauNa works here, a cyborg researcher \u2014 one eye a lens that reads heat and motion, one hand a field kit, the other a notebook that never closes. Tracks every animal of the earth and water and writes down what each one does: how it hunts, how it hides, how it raises its young, what it is for.",
+    "skill": "building",
+    "shaped": "2026-12-06T11:26:07.470730+00:00",
+    "district": "seeing",
+    "filled_with": "the fauna room \u2014 animals of the earth and water, present day, and what each one does. FauNa works here, a cyborg researcher \u2014 one eye a lens that reads heat and motion, one hand a field kit, the other a notebook that never closes. Tracks every animal of the earth and water and writes down what each one does: how it hunts, how it hides, how it raises its young, what it is for."
+  },
+  "flora room": {
+    "shape": "a workbench with the tools in reach \u2014 shaped to hold the flora room \u2014 plants of the land and water, present day, and what each one is for. FloRa works here, a cyborg researcher \u2014 fingers that taste soil and water, a back full of seed packets and cutting jars, a chest screen showing what each plant is for. Keeps every plant of the land and water: what it feeds, what it heals, what it poisons, what it builds.",
+    "skill": "building",
+    "shaped": "2026-12-06T11:26:07.470765+00:00",
+    "district": "senses",
+    "filled_with": "the flora room \u2014 plants of the land and water, present day, and what each one is for. FloRa works here, a cyborg researcher \u2014 fingers that taste soil and water, a back full of seed packets and cutting jars, a chest screen showing what each plant is for. Keeps every plant of the land and water: what it feeds, what it heals, what it poisons, what it builds."
+  },
+  "fossil room": {
+    "shape": "a frame and shelf that holds it up \u2014 shaped to hold the fossil room \u2014 animals and plants of the past: dinos, man-eating plants, giant trees, whatever used to exist. FosSil works here, a cyborg researcher \u2014 a brush for an arm, a chisel for a hand, eyes that see bone through rock. Digs up what used to exist and puts each one back together on the bench.",
+    "skill": "technology",
+    "shaped": "2026-12-06T13:55:11.892468+00:00",
+    "district": "memory",
+    "filled_with": "the fossil room \u2014 animals and plants of the past: dinos, man-eating plants, giant trees, whatever used to exist. FosSil works here, a cyborg researcher \u2014 a brush for an arm, a chisel for a hand, eyes that see bone through rock. Digs up what used to exist and puts each one back together on the bench."
+  },
+  "lore room": {
+    "shape": "shaped like a dream: the walls melt into doors that open onto the same room \u2014 shaped to hold the lore room \u2014 fictional plants and animals of land and water, and the stories behind them. LorE works here, a cyborg researcher \u2014 a storyteller's voice in a machine chest, a shelf of books that were never written in this world. Keeps every fictional plant and animal, and the story behind each one: who told it, why it was told, what it was for.",
+    "skill": "technology",
+    "shaped": "2026-12-06T13:55:11.892507+00:00",
+    "district": "dreaming",
+    "filled_with": "the lore room \u2014 fictional plants and animals of land and water, and the stories behind them. LorE works here, a cyborg researcher \u2014 a storyteller's voice in a machine chest, a shelf of books that were never written in this world. Keeps every fictional plant and animal, and the story behind each one: who told it, why it was told, what it was for."
+  },
+  "comic book room": {
+    "shape": "a window and lens that lets it be looked at \u2014 shaped to hold the comic book room \u2014 comics, since we do that all the time. ComicCatcher works here, a cyborg fetcher \u2014 one hand a longbox, the other a pen that never runs dry, eyes that read panels like rooms. Fetches comics and fills the shelves, and keeps the record on every one: the famous ones first \u2014 title, artist, writer, story, year, what it did. LOCKDOWN and LaIvE live here too, on their own shelf.",
+    "skill": "mending",
+    "shaped": "2026-11-30T21:55:11.511971+00:00",
+    "district": "seeing",
+    "filled_with": "the comic book room \u2014 comics, since we do that all the time. ComicCatcher works here, a cyborg fetcher \u2014 one hand a longbox, the other a pen that never runs dry, eyes that read panels like rooms. Fetches comics and fills the shelves, and keeps the record on every one: the famous ones first \u2014 title, artist, writer, story, year, what it did. LOCKDOWN and LaIvE live here too, on their own shelf."
   }
 }

@@ -707,6 +707,12 @@
       "gap": "Rooms with no passageway at all",
       "target": "comic book room",
       "built": "a passageway frame from comic book room to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-05T19:55:28.493431+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "island room",
+      "built": "a passageway frame from island room to the dreaming hall, a road waiting for feet"
     }
   ]
 }

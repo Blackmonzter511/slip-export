@@ -1,0 +1,18 @@
+{
+  "created": "2026-12-05",
+  "room": "island room",
+  "objects": {
+    "ball": "sand",
+    "block A": "sand",
+    "block B": "sand",
+    "block C": "sand",
+    "block D": "sand",
+    "block E": "in Pip's hands",
+    "ring": "tide-line",
+    "stick": "sand",
+    "driftwood piece": "sand"
+  },
+  "sea": [],
+  "tides": 2,
+  "runs": 2
+}
