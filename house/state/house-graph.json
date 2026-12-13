@@ -897,6 +897,27 @@
       "note": "the comic book room \u2014 comics, since we do that all the time. ComicCatcher works here, a cyborg fetcher \u2014 one hand a long"
     },
     {
+      "id": "r:island room",
+      "label": "island room",
+      "kind": "room",
+      "group": "dreaming",
+      "note": "sand, tide-line, sea \u2014 the BrainerZ live here, no task"
+    },
+    {
+      "id": "r:paranormal room",
+      "label": "paranormal room",
+      "kind": "room",
+      "group": "dreaming",
+      "note": "the paranormal room \u2014 things that happen on their own, with no cause anyone can find: shadows that answer back, balls th"
+    },
+    {
+      "id": "r:open room 118",
+      "label": "open room 118",
+      "kind": "room",
+      "group": "seeing",
+      "note": "an open empty room, left alone on purpose to see what happens with it on its own. Nothing in it yet. Robb, Dec 7, 2026."
+    },
+    {
       "id": "r:gaming",
       "label": "gaming",
       "kind": "room",
@@ -1065,13 +1086,6 @@
       "note": "fetcher, comics \u2014 Robb's name for it | home: comic book room"
     },
     {
-      "id": "r:island room",
-      "label": "island room",
-      "kind": "room",
-      "group": "dreaming",
-      "note": "sand, tide-line, sea \u2014 the BrainerZ live here, no task"
-    },
-    {
       "id": "b:Pip",
       "label": "Pip",
       "kind": "being",
@@ -1105,6 +1119,20 @@
       "kind": "being",
       "group": "being",
       "note": "BrainerZ \u2014 slow, goes where the others are | home: island room"
+    },
+    {
+      "id": "b:Muninn",
+      "label": "Muninn",
+      "kind": "being",
+      "group": "being",
+      "note": "Slip's raven \u2014 Memory, flies out each morning, brings back what must be kept | home: Slip's room"
+    },
+    {
+      "id": "b:Huginn",
+      "label": "Huginn",
+      "kind": "being",
+      "group": "being",
+      "note": "Slip's raven \u2014 Thought, flies out each morning, brings back what is new to think on | home: Slip's room"
     }
   ],
   "edges": [
@@ -1680,7 +1708,7 @@
       "to": "r:the keeping room",
       "kind": "door",
       "uses": 1,
-      "weight": 1.0
+      "weight": 0.95
     },
     {
       "from": "b:Patch",
@@ -1837,6 +1865,55 @@
       "weight": 0.8
     },
     {
+      "from": "b:Pip",
+      "to": "r:island room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:Bop",
+      "to": "r:island room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:Zib",
+      "to": "r:island room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:Mib",
+      "to": "r:island room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:Lou",
+      "to": "r:island room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:Muninn",
+      "to": "r:Slip's room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
+      "from": "b:Huginn",
+      "to": "r:Slip's room",
+      "kind": "link",
+      "uses": 1,
+      "weight": 0.8
+    },
+    {
       "from": "b:Patch",
       "to": "r:health room",
       "kind": "link",
@@ -1877,26 +1954,6 @@
       "kind": "link",
       "uses": 1,
       "weight": 0.8
-    },
-    {
-      "from": "r:island room",
-      "to": "b:Pip"
-    },
-    {
-      "from": "r:island room",
-      "to": "b:Bop"
-    },
-    {
-      "from": "r:island room",
-      "to": "b:Zib"
-    },
-    {
-      "from": "r:island room",
-      "to": "b:Mib"
-    },
-    {
-      "from": "r:island room",
-      "to": "b:Lou"
     }
   ],
   "gaps": [
@@ -1914,17 +1971,17 @@
     },
     {
       "title": "Rooms with no passageway at all",
-      "detail": "91 small rooms sit with no passageway in the record \u2014 e.g. blank room 1, a room for a new song, found room, live-in room 4, frontal lobe, parietal lobe. They exist, nothing walks to them."
+      "detail": "94 small rooms sit with no passageway in the record \u2014 e.g. blank room 1, a room for a new song, found room, live-in room 4, frontal lobe, parietal lobe. They exist, nothing walks to them."
     }
   ],
   "meta": {
-    "rooms": 116,
+    "rooms": 118,
     "districts": 8,
     "passageways": 77,
     "passageways_unused": 0,
     "doors": 10,
     "doors_unused": 0,
-    "built": "2026-12-02",
+    "built": "2026-12-08",
     "note": "House graph built from state.json + the logs. Not InfraNodus \u2014 built by hand, free."
   }
 }

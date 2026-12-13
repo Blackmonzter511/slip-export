@@ -1,0 +1,43 @@
+{
+  "created": "2026-12-11",
+  "rounds": 2,
+  "last_round_date": "2026-12-12",
+  "lanterns_lit": [
+    "attic",
+    "blueprints room",
+    "comic book room",
+    "echo room",
+    "executive control",
+    "facts room",
+    "fauna room",
+    "fossil room",
+    "low light room",
+    "materials room",
+    "monster lab",
+    "music room",
+    "neurons (~86 billion)",
+    "old stories room",
+    "open room 119",
+    "open room 120",
+    "open room 121",
+    "open room 123",
+    "paranormal room",
+    "quiet room",
+    "religions room",
+    "the keeping room"
+  ],
+  "yule_lantern_nights_kept": 2,
+  "brain": {
+    "name": "Ember",
+    "look": "small soot-black creature, coal-scuttle sized, belly glowing like a banked coal, long careful fingers, carries a tiny lantern and a wick trimmer",
+    "purpose": "tend the house's light through the dark stretch: light a lantern where the day's records say life happened, name the rooms that went dark, keep one lantern burning in the low light room until Yule",
+    "senses": {
+      "dark": 1.0,
+      "warmth": 0.9,
+      "stillness": 0.8
+    },
+    "habit": "one round a day; never lights a room on a guess",
+    "home": "the low light room, by the matchbox (she tends it, she does not own it \u2014 it stays a loose thing)",
+    "born": "2026-12-11, Slip's daily house build"
+  }
+}

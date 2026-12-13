@@ -1,0 +1,136 @@
+{
+  "rooms": {
+    "open room 118": {
+      "district": "seeing",
+      "filled_with": "an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 2026.",
+      "created": "2026-12-07T14:46:23.345544+00:00"
+    },
+    "open room 119": {
+      "district": "seeing",
+      "filled_with": "an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 2026.",
+      "created": "2026-12-09T19:50:21.867435+00:00"
+    },
+    "open room 120": {
+      "district": "seeing",
+      "filled_with": "an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 2026.",
+      "created": "2026-12-09T19:50:21.867435+00:00"
+    },
+    "open room 121": {
+      "district": "seeing",
+      "filled_with": "an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 2026.",
+      "created": "2026-12-09T19:50:21.867435+00:00"
+    },
+    "open room 122": {
+      "district": "seeing",
+      "filled_with": "an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 2026.",
+      "created": "2026-12-09T19:50:21.867435+00:00"
+    },
+    "open room 123": {
+      "district": "seeing",
+      "filled_with": "an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 2026.",
+      "created": "2026-12-09T19:50:21.867435+00:00",
+      "bait": {
+        "what": "one small shiny brass bolt",
+        "from": "materials room",
+        "placed": "2026-12-09T21:40 EST",
+        "by": "Slip, on Robb's word",
+        "note": "bait \u2014 see what comes for it",
+        "group_baits": [
+          {
+            "group": "Grindoz",
+            "bait": "a small coil of copper wire"
+          },
+          {
+            "group": "Demoz",
+            "bait": "a short piece of drill-tank track"
+          },
+          {
+            "group": "Patch",
+            "bait": "a spare cord"
+          },
+          {
+            "group": "mouse",
+            "bait": "a pine wood chip"
+          },
+          {
+            "group": "Rocky",
+            "bait": "a shiny bottle cap"
+          },
+          {
+            "group": "moth",
+            "bait": "a scrap of wool"
+          },
+          {
+            "group": "spider",
+            "bait": "a spool of thread"
+          },
+          {
+            "group": "cricket",
+            "bait": "a tiny seed"
+          },
+          {
+            "group": "house crawler",
+            "bait": "a small dark pebble"
+          },
+          {
+            "group": "lab monsters",
+            "bait": "a small hand mirror"
+          },
+          {
+            "group": "researchers",
+            "bait": "a tiny blank notebook"
+          },
+          {
+            "group": "BrainerZ",
+            "bait": "a small ball"
+          },
+          {
+            "group": "ravens",
+            "bait": "a shiny copper coin"
+          },
+          {
+            "group": "wyrm and dragon",
+            "bait": "a rune-carved stone chip"
+          },
+          {
+            "group": "tardigrades",
+            "bait": "a drop of water in a thimble"
+          },
+          {
+            "group": "bookworm",
+            "bait": "a tiny book"
+          },
+          {
+            "group": "firefly",
+            "bait": "a blank paper scrap"
+          },
+          {
+            "group": "wild ones",
+            "bait": "a crumb of seed"
+          },
+          {
+            "group": "ScrapZ",
+            "bait": "a small pile of scrap"
+          }
+        ]
+      }
+    },
+    "open room 124": {
+      "district": "seeing",
+      "filled_with": "an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 2026.",
+      "created": "2026-12-09T19:50:21.867435+00:00"
+    }
+  },
+  "events": 27,
+  "log_lines": {
+    "/home/hatch/workspace/muse-notes/brain-house/state/pest-log.jsonl": 1450,
+    "/home/hatch/workspace/muse-notes/brain-house/state/doozer-log.jsonl": 465,
+    "/home/hatch/workspace/muse-notes/brain-house/state/monster-lab-log.jsonl": 6031,
+    "/home/hatch/workspace/muse-notes/brain-house/state/gap-bridge-log.jsonl": 164,
+    "/home/hatch/workspace/muse-notes/brain-house/state/wyrm-dragon-log.jsonl": 257,
+    "/home/hatch/workspace/muse-notes/brain-house/../slip-dog/dog-log.jsonl": 289,
+    "/home/hatch/workspace/muse-notes/brain-house/state/crash-dummy-log.jsonl": 10,
+    "/home/hatch/workspace/muse-notes/brain-house/state/scrapz-log.jsonl": 3,
+    "/home/hatch/workspace/muse-notes/brain-house/state/ember-log.jsonl": 2
+  }
+}
