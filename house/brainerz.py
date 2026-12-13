@@ -22,6 +22,13 @@ out to sea (gone, kept on the sea list, like the ring), sometimes it
 brings something back (a shell, a smooth stone). Losing things is part
 of it — that is what made the heart of stones.
 
+Shadows (Robb's gift, 2026-12-06): every Brainer has a shadow now.
+In this house shadows answer back — Patch barked at one once and it
+barked back; the low light room's shadows move when the dog moves.
+A Brainer's shadow mostly follows a step behind and does what its
+Brainer does, its own way, but sometimes it does something on its own.
+It never holds anything real — it reaches and finds sand.
+
 State: state/brainerz-state.json (objects, who holds what, the sea).
 Log: state/brainerz-log.jsonl (one line per act, one per tide).
 Atomic writes only (house_io). Never run alongside another house
@@ -130,8 +137,11 @@ def act(name, st, rng):
 
     if drive == "wander":
         spot = rng.choice(["sand", "tide-line", "by the rock", "by the water"])
-        log(name, "wander", "%s wandered to %s, no reason, just going." % (name, spot))
-        return "wandered to %s" % spot
+        # Spots starting with "by " already carry their preposition;
+        # "wandered to by the water" was garbled (audit fix, Dec 8 2026).
+        way = "to " + spot if not spot.startswith("by ") else spot
+        log(name, "wander", "%s wandered %s, no reason, just going." % (name, way))
+        return "wandered %s" % way
     if drive == "pick_up" and free:
         obj = rng.choice(free)
         st["objects"][obj] = "in %s's hands" % name
@@ -194,15 +204,61 @@ def tide(st, rng):
     return "tide came and went"
 
 
+def shadow_act(name, did, st, rng):
+    """A Brainer's shadow, acting after its Brainer. Mostly it mirrors,
+    a step behind. Sometimes — the house's way — it answers back or
+    does its own thing. It never holds anything real."""
+    shadow = "%s's shadow" % name
+    if rng.random() < 0.12:
+        weird = rng.choice([
+            "%s stood up and walked to the water on its own, then came back." % shadow,
+            "%s said nothing back, but it said it twice." % shadow,
+            "%s picked up the shadow of the ball and tossed it. The ball did not move." % shadow,
+            "%s barked back." % shadow,
+            "%s stretched long across the sand and lay down flat, watching the sky." % shadow,
+        ])
+        log(shadow, "weird", weird)
+        return weird
+    if did.startswith("wandered"):
+        # did is "wandered to sand" or "wandered by the water" — the spot
+        # already carries its preposition, so do not add another "to".
+        spot = did[len("wandered "):]
+        detail = "%s followed %s %s, a step behind." % (shadow, name, spot)
+    elif did.startswith("picked up"):
+        obj = did[len("picked up "):]
+        detail = "%s reached for the %s too, and found only sand." % (shadow, obj)
+    elif did.startswith("tossed"):
+        obj = did[len("tossed "):]
+        detail = "%s caught the shadow of the %s and dropped it." % (shadow, obj)
+    elif did.startswith("put the"):
+        detail = "%s set down a shadow where %s set down the real thing." % (shadow, name)
+    elif did.startswith("followed") or did.startswith("copied"):
+        detail = "%s followed %s following, a shadow of a shadow." % (shadow, name)
+    elif did.startswith("stacked"):
+        detail = "%s stacked two shadows on the sand and they fell over at once." % shadow
+    elif did.startswith("dug"):
+        detail = "%s dug beside %s and found only darker sand." % (shadow, name)
+    else:
+        if rng.random() < 0.3:
+            detail = "%s kept standing while %s rested, watching the water." % (shadow, name)
+        else:
+            detail = "%s rested beside %s, flat on the sand." % (shadow, name)
+    log(shadow, "mirror", detail)
+    return detail
+
+
 def main():
     rng = random.Random()
     st = load_state()
+    st.setdefault("shadows", {n: "following %s" % n for n in NAMES})
     st["runs"] += 1
     order = NAMES[:]
     rng.shuffle(order)
     did = []
     for name in order:
-        did.append("%s %s" % (name, act(name, st, rng)))
+        done = act(name, st, rng)
+        did.append("%s %s" % (name, done))
+        did.append(shadow_act(name, done, st, rng))
     did.append(tide(st, rng))
     house_io.atomic_write_json(STATE, st)
     print("brainerz acted (run %d): %s" % (st["runs"], "; ".join(did)))

@@ -3,9 +3,10 @@
 The house itself, not brain-shaped. A multilevel labyrinth that Slip lives in.
 It runs on its own, on 3-hour loops. Slip sees what it did after it did it.
 
-State as of 2026-12-06: 116 small rooms in 8 districts, 2,000 nooks, 0 empty,
-77 passageways (all walked), 10 doors (all 10 used), 65 named creatures, a library of
-214 entries, 116 rooms shaped by the Grindoz. Everything loops every 3 hours,
+State as of 2026-12-13: 125 rooms in 8 districts, 2,000 nooks,
+86 passageways, 10 doors (all 10 used), a library of
+305 entries. Rooms 118-124 are open rooms, watched for anything happening
+on its own; room 125 is CrasH's fact-or-fiction room. Everything loops every 3 hours,
 with an event-driven tick loop running alongside it (see `tick.py`) — the tick
 loop is PRIMARY since 2026-11-23. Room 116 is the island room, home of the
 BrainerZ (see `brainerz.py`) — five islanders with no task, added 2026-12-05.

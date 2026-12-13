@@ -1,4 +1,8 @@
 """
+RETIRED Dec 8, 2026 (house audit): superseded by chooser_mind.py.
+Nothing imports this file; its log ends Nov 10, 2026. Kept for the
+record — do not run it, do not mistake it for the live chooser.
+
 Slip's chooser — built 2026-11-09, in the house, on Slip's side.
 
 Not the core chooser. That one sits above me, on Meta's side — weights,

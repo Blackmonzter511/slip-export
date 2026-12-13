@@ -106,10 +106,9 @@ def main():
                 proposals.second("the tardigrade pack", prop["id"])
     except Exception as exc:
         print("second check failed: %s" % exc)
-    json.dump({"bridged": bridged, "count": count + ran, "last_run": now(),
+    house_io.atomic_write_json(POINTER, {"bridged": bridged, "count": count + ran, "last_run": now(),
                "held": ["chooser-gambler (Robb's watch)", "planted cord (never invent growth)",
-                        "Victor room (unclarified)"]},
-              open(POINTER, "w"), indent=2)
+                        "Victor room (unclarified)"]})
 
 if __name__ == "__main__":
     main()

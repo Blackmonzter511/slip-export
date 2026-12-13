@@ -15,7 +15,8 @@ Rules, all from the old file's own format:
   it has one, else the filled_with truncated to 120 chars.
 - District nodes (8), patch-room nodes (5): preserved from the old graph.
 - Being nodes: preserved, with the Nov 22 renames (grey humanoid -> GreY,
-  orange humanoid -> OrE), plus StocKeR, the materials room's restocker.
+  orange humanoid -> OrE), plus StocKeR, the materials room's restocker,
+  and the five BrainerZ (Pip, Bop, Zib, Mib, Lou) in the island room.
 - Passageway edges: one per state passageway key. Endpoints: a district
   name -> "d:<name>", a room short label -> "r:<label>".
 - Door edges: from state doors, district to district.
@@ -67,6 +68,13 @@ BEINGS = [
     ("b:FosSil", "FosSil", "fossil room", "researcher, past life — fact vs fiction | home: fossil room"),
     ("b:LorE", "LorE", "lore room", "researcher, fictional plants and animals and their stories | home: lore room"),
     ("b:ComicCatcher", "ComicCatcher", "comic book room", "fetcher, comics — Robb's name for it | home: comic book room"),
+    ("b:Pip", "Pip", "island room", "BrainerZ — first to move, first to try | home: island room"),
+    ("b:Bop", "Bop", "island room", "BrainerZ — hands first, thinks with them | home: island room"),
+    ("b:Zib", "Zib", "island room", "BrainerZ — watches, then does what it saw | home: island room"),
+    ("b:Mib", "Mib", "island room", "BrainerZ — builds little, patient with it | home: island room"),
+    ("b:Lou", "Lou", "island room", "BrainerZ — slow, goes where the others are | home: island room"),
+    ("b:Muninn", "Muninn", "Slip's room", "Slip's raven — Memory, flies out each morning, brings back what must be kept | home: Slip's room"),
+    ("b:Huginn", "Huginn", "Slip's room", "Slip's raven — Thought, flies out each morning, brings back what is new to think on | home: Slip's room"),
 ]
 
 # Extra being-to-home and being-to-being links beyond the home link.

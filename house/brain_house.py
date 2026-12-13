@@ -545,6 +545,9 @@ def patch_sniff(s, trail):
     entry = {"trail": trail, "sense": "smell", "strength": strength,
              "barked_across_private_line": True, "at": now()}
     s["patch_trail"].append(entry)
+    # Cap (audit fix, Dec 8 2026): the trail was 3,598 entries and growing
+    # ~15 per house cycle, state.json past 1 MB. Keep the last 500.
+    del s["patch_trail"][:-500]
     print(f"Patch sniffed '{trail}' (smell first, strength {strength}), barked across the private line into Slip's brain (line weight now {s['private_line']['weight']})")
     return entry
 

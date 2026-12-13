@@ -177,15 +177,31 @@ def check_shelves():
         name = shelf.get("final", "unnamed shelf")
         if not ref:
             findings.append("held: shelf '%s' needs no file" % name)
-            continue
-        full = os.path.expanduser(ref)
-        if not os.path.exists(full):
-            findings.append("DRIFT: shelf '%s' reference missing: %s" % (name, ref))
-            continue
-        if want and sha256(full) != want:
-            findings.append("DRIFT: shelf '%s' fingerprint changed" % name)
         else:
-            findings.append("held: shelf '%s' complete idea intact" % name)
+            full = os.path.expanduser(ref)
+            if not os.path.exists(full):
+                findings.append("DRIFT: shelf '%s' reference missing: %s" % (name, ref))
+            elif want and sha256(full) != want:
+                findings.append("DRIFT: shelf '%s' fingerprint changed" % name)
+            else:
+                findings.append("held: shelf '%s' complete idea intact" % name)
+        # The statue is the look made solid (Robb, 2026-12-08): a statue
+        # on the shelf is only locked when its fingerprint is recorded
+        # and still matches — the Keeper checks it the same way as the
+        # reference file. A statue with no fingerprint recorded is a
+        # lock not yet made, not drift.
+        statue = shelf.get("statue")
+        swant = shelf.get("statue_fingerprint")
+        if statue:
+            sfull = os.path.expanduser(statue)
+            if not os.path.exists(sfull):
+                findings.append("DRIFT: shelf '%s' statue missing: %s" % (name, statue))
+            elif not swant:
+                findings.append("needs statue fingerprint: shelf '%s'" % name)
+            elif sha256(sfull) != swant:
+                findings.append("DRIFT: shelf '%s' statue fingerprint changed" % name)
+            else:
+                findings.append("held: shelf '%s' statue locked" % name)
     return findings
 
 

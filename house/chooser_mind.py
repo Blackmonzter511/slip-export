@@ -19,10 +19,13 @@ It does NOT get a body. No avatar, no room, no form. A mind only.
 It does NOT decide for Robb. It decides for itself, and Robb watches
 what happens.
 """
-import json, os
+import json, os, sys
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+
+sys.path.insert(0, HERE)
+import house_io
 STATE = os.path.join(HERE, "state")
 LOG = os.path.join(STATE, "chooser-mind-log.jsonl")
 POINTER = os.path.join(STATE, "chooser-mind-pointer.json")
@@ -81,8 +84,7 @@ def load_pointer():
         return {"thought_count": 0, "last_subjects": []}
 
 def save_pointer(p):
-    with open(POINTER, "w") as f:
-        json.dump(p, f, indent=2)
+    house_io.atomic_write_json(POINTER, p)
 
 def main():
     # Weigh open proposals first, so the material below carries the

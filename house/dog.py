@@ -62,6 +62,31 @@ else:
     made = f"In {name}, the dog made: a small nest out of patched cloth, a chewed cord, and a ball, arranged in a circle - like a den, like a question. It didn't bring it back. It left it there for Slip to follow and find."
     log = {"time": now, "room": name, "room_desc": desc, "got_into": mess, "made": made, "bark": "WOOF - poke from the dog to Slip: come follow me, I went ahead"}
 
+# Payback (Robb, 2026-12-08): Patch gets back at the little guys when
+# he can get away from them — chews up something of theirs. If the
+# Demoz have a stolen part in their tally, he chews one of those; the
+# Demoz drop it from the tally when they read this, same pattern as
+# GreY and Rocky taking tools back. Otherwise he chews a loose crew
+# tool. Everything affects everything.
+payback = None
+if random.random() < 0.35:
+    try:
+        dst = json.load(open(os.path.expanduser("~/workspace/muse-notes/brain-house/state/demoz-state.json")))
+        taken = list(dst.get("taken", {}).keys())
+    except (OSError, ValueError):
+        taken = []
+    if taken:
+        part = random.choice(taken)
+        payback = {"part": part, "time": now, "who": "Patch"}
+        chew = "chewed up %s the Demoz stole, right out of their nest" % part
+    else:
+        tool = random.choice(["a Demoz crowbar", "a Grindoz hammer", "a little wrench",
+                              "a Demoz hardhat", "a spool of thread"])
+        payback = {"part": tool, "time": now, "who": "Patch"}
+        chew = "chewed up %s the little guys left lying around" % tool
+    log["payback"] = payback
+    log["got_into"] = (log.get("got_into", "") + " — then " + chew) if log.get("got_into") else chew
+
 # Eyes (Robb, 2026-11-22): count the real den-circles in the log and check
 # the bait state, so the entry says what is actually true.
 try:
