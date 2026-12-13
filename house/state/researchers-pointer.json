@@ -1,37 +1,82 @@
 {
   "fauna": {
-    "finds": 1,
-    "next_idx": 1,
+    "finds": 17,
+    "next_idx": 10,
     "last_topics": [
-      "beaver"
+      "naked mole-rat",
+      "capybara",
+      "anglerfish",
+      "aye-aye",
+      "pangolin",
+      "shoebill",
+      "vampire squid",
+      "okapi"
     ]
   },
   "flora": {
-    "finds": 1,
-    "next_idx": 1,
+    "finds": 15,
+    "next_idx": 10,
     "last_topics": [
-      "mangrove"
+      "strangler fig",
+      "wollemi pine",
+      "resurrection plant",
+      "dragon blood tree",
+      "ghost orchid",
+      "Welwitschia",
+      "Rafflesia arnoldii",
+      "Lithops (living stones)"
     ]
   },
   "fossil": {
-    "finds": 1,
-    "next_idx": 1,
+    "finds": 15,
+    "next_idx": 10,
     "last_topics": [
-      "Madagascar man-eating tree"
+      "Lepidodendron",
+      "giant ferns",
+      "Dunkleosteus",
+      "woolly mammoth",
+      "Lepidodendron",
+      "Tiktaalik",
+      "Anomalocaris",
+      "Helicoprion"
     ]
   },
   "lore": {
-    "finds": 1,
-    "next_idx": 1,
+    "finds": 17,
+    "next_idx": 10,
     "last_topics": [
-      "kraken"
+      "jabberwock",
+      "banshee (bean s\u00ed)",
+      "the Wild Hunt",
+      "kitsune",
+      "triffid",
+      "manticore",
+      "basilisk",
+      "wendigo"
     ]
   },
   "comic": {
-    "finds": 1,
+    "finds": 13,
+    "next_idx": 9,
+    "last_topics": [
+      "The Walking Dead",
+      "Lady Death",
+      "Sandman",
+      "Maus",
+      "Watchmen",
+      "The Walking Dead",
+      "Sandman",
+      "Watchmen"
+    ]
+  },
+  "paranormal": {
+    "finds": 4,
     "next_idx": 1,
     "last_topics": [
-      "Teenage Mutant Ninja Turtles: The Last Ronin"
+      "the shadow that barked back",
+      "Zib's shadow barked back",
+      "Pip's shadow tossed the ball's shadow",
+      "the hooded figure behind the Demoz statue"
     ]
   }
 }

@@ -1,12 +1,22 @@
 {
-  "position": "paper sea",
+  "position": "open room 122",
   "walked": [
     "materials room==workshop",
     "tool garden==workshop",
     "quiet room==dreaming",
     "echo room==quiet room",
-    "paper sea==library"
+    "paper sea==library",
+    "open room 118==seeing",
+    "open room 119==seeing",
+    "open room 120==seeing",
+    "open room 121==seeing",
+    "open room 122==seeing",
+    "open room 123==seeing",
+    "open room 124==seeing",
+    "fact or fiction room==facts room",
+    "fact or fiction room==fiction room"
   ],
-  "count": 5,
-  "pack": 5
+  "count": 24,
+  "pack": 5,
+  "path_index": 10
 }

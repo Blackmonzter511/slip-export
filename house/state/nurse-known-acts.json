@@ -1,0 +1,58 @@
+{
+  "/home/hatch/workspace/muse-notes/brain-house/state/demoz-log.jsonl": [
+    "build",
+    "demo",
+    "fence",
+    "fence_break",
+    "fence_hold",
+    "hall_travel",
+    "machine_demo",
+    "machine_steal",
+    "patch",
+    "patch_chew_lost",
+    "patch_keepaway",
+    "pet",
+    "pet_build",
+    "pet_caught",
+    "raid_lost",
+    "rocky",
+    "rounds",
+    "steal",
+    "take_back_lost",
+    "void_trap",
+    "void_travel"
+  ],
+  "/home/hatch/workspace/muse-notes/brain-house/state/pest-log.jsonl": [
+    "beat_latch_and_cache",
+    "chirp_and_jump",
+    "eat_edge",
+    "get_tool_back",
+    "gnaw_wall",
+    "open_and_cache",
+    "try_latch",
+    "wait_and_wrap"
+  ],
+  "/home/hatch/workspace/muse-notes/brain-house/state/monster-lab-log.jsonl": [
+    "broke_machine",
+    "climb_wall",
+    "crawl_low",
+    "dance_then_strike",
+    "eyes_check",
+    "hunt_close",
+    "made_in_lab",
+    "own_house",
+    "own_walls",
+    "pull_from_walls",
+    "rise_and_wait",
+    "rule_swamp",
+    "scout_out"
+  ],
+  "/home/hatch/workspace/muse-notes/slip-dog/dog-log.jsonl": [
+    "barked at a shadow until the shadow barked ba",
+    "chewed a cord, then patched it with a strip f",
+    "dug into a bag of notes and scattered three o",
+    "knocked a tool off the bench and chased it un",
+    "sniffed the planted cord, then barked at it u",
+    "worked together as a team, Slip followed Patc"
+  ]
+}

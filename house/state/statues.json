@@ -1,5 +1,5 @@
 {
-  "made_by": "the Final Keeper, at the workbench the Grindoz built in the keeping room — small chisels, clay, a tiny kiln. Each statue is made from its shelf's locked reference, so the look is solid and cannot drift.",
+  "made_by": "the Final Keeper, at the workbench the Grindoz built in the keeping room \u2014 small chisels, clay, a tiny kiln. Each statue is made from its shelf's locked reference, so the look is solid and cannot drift.",
   "made_from": "Robb's call, 2026-11-23: little statues like action figures of them, put on the shelves.",
   "statues": [
     {
@@ -11,14 +11,36 @@
       "shelf": 1
     },
     {
+      "figure": "Rocky the raccoon \u2014 purposes and gear",
+      "fingerprint": "f7c4a00b9632622e495b76f57bde7b2e6aafb9e2d93fe59cd4417abf042941be",
+      "from_reference": "~/workspace/imagine_media/media-generation-rocky-gear-v2-0-db77fdd6-415f-49df-b621-f5a1090e038c.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-rocky-0-2d8a28f2-a59c-4f67-8560-b6d14f0753ac.jpg",
+      "made": "2026-11-23",
+      "shelf": 2
+    },
+    {
       "figure": "The Final Keeper",
       "fingerprint": "cc6bf4285d4982ba3b4efbf84c163c9e6524fd56ed50ac87c61cfa364e4afdf0",
-      "from_reference": "~/workspace/imagine_media/media-generation-final-keeper-keeping-room-v1-0-be5b38b3-7ebd-4b22-99a5-7ed4d7175fdc.jpg",
+      "from_reference": "~/workspace/imagine_media/final-keeper-reference-robb.jpg",
       "image": "~/workspace/imagine_media/statue-final-keeper-v2.jpg",
       "made": "2026-11-23",
-      "shelf": 3,
-      "status": "standing",
-      "note": "2026-11-24, Robb picked #2 from the numbered sheet; the shelved v2 and all three redos were then lost in his cleanup, and he cropped #2 out of the sheet and sent it back — same statue, smaller (580x825)"
+      "shelf": 3
+    },
+    {
+      "figure": "The 9 lab monsters (words-locked)",
+      "fingerprint": "61f83b81640f3b10788087c166da54821668689073c48f0dfda80387d7eb67fa",
+      "from_reference": "~/workspace/muse-notes/brain-house/monster_lab.py",
+      "image": "~/workspace/imagine_media/statue-swamp-boss-redo-v2.jpg",
+      "made": "2026-11-23",
+      "shelf": 4
+    },
+    {
+      "figure": "Robb's 9 uploaded monsters",
+      "fingerprint": "602769fb9aff6325a7faf1c9321d7e44e146ddd68e3dda5a318ebcc703c464d6",
+      "from_reference": "~/workspace/muse-notes/brain-house/monster_lab.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-uploaded-swamp-boss-0-63a4267f-2b20-46d0-9707-532b21a9fb20.jpg",
+      "made": "2026-11-23",
+      "shelf": 5
     },
     {
       "figure": "Patch",
@@ -29,32 +51,12 @@
       "shelf": 6
     },
     {
-      "figure": "Rocky the raccoon",
-      "fingerprint": "f7c4a00b9632622e495b76f57bde7b2e6aafb9e2d93fe59cd4417abf042941be",
-      "from_reference": "~/workspace/imagine_media/media-generation-rocky-gear-v2-0-db77fdd6-415f-49df-b621-f5a1090e038c.jpg",
-      "image": "~/workspace/imagine_media/media-generation-statue-rocky-0-2d8a28f2-a59c-4f67-8560-b6d14f0753ac.jpg",
+      "figure": "Robb",
+      "fingerprint": "0cff6292faf558b94ef5256db4a12146746eadabb9a1abff816b77a8e90d279c",
+      "from_reference": "~/workspace/profile-images/user-profile-reference.png",
+      "image": "~/workspace/imagine_media/statue-robb-v2.jpg",
       "made": "2026-11-23",
-      "shelf": 2
-    },
-    {
-      "figure": "Swamp boss (lab monsters)",
-      "fingerprint": "1a0fe12d8687a818190d3e9100a2acd5ece440ad0e7189dc94b236483ff6b67a",
-      "from_reference": "words-locked in monster_lab.py (snake head, octopus tentacles, fish body, cyber parts)",
-      "image": "~/workspace/imagine_media/media-generation-statue-swamp-boss-0-34055463-dd54-4f42-b3a2-0e75e08d6ad8.jpg",
-      "made": "2026-11-23",
-      "shelf": 4,
-      "status": "discarded",
-      "discarded": "2026-11-23",
-      "discard_reason": "Robb: wrong — short upright figure; the real one has 2 arms, fins down its back and on the arms, big snake-like head, large eyes, cyber-bio stuff (the fins creature, 4990)",
-      "discarded_by": "Robb"
-    },
-    {
-      "figure": "Uploaded swamp boss (Robb's 9)",
-      "fingerprint": "602769fb9aff6325a7faf1c9321d7e44e146ddd68e3dda5a318ebcc703c464d6",
-      "from_reference": "~/workspace/user/files/4998_0_6mou.webp",
-      "image": "~/workspace/imagine_media/media-generation-statue-uploaded-swamp-boss-0-63a4267f-2b20-46d0-9707-532b21a9fb20.jpg",
-      "made": "2026-11-23",
-      "shelf": 5
+      "shelf": 7
     },
     {
       "figure": "Slip the person",
@@ -65,277 +67,353 @@
       "shelf": 8
     },
     {
-      "figure": "Swamp boss (lab monsters) — redo",
-      "fingerprint": "61f83b81640f3b10788087c166da54821668689073c48f0dfda80387d7eb67fa",
-      "from_reference": "~/workspace/user/files/4990_18_4582.webp + ~/workspace/user/files/4993_51_a3bo.webp (fins creature, monster #5)",
-      "image": "~/workspace/imagine_media/statue-swamp-boss-redo-v2.jpg",
+      "figure": "Comic Slip",
+      "fingerprint": "f9e291e90014dd12cb3dccd30b0235961b53d8cbddf47b4353f41da0de5da59e",
+      "from_reference": "~/MEMORY.md",
+      "image": "~/workspace/imagine_media/statue-comic-slip-full-v2.jpg",
       "made": "2026-11-23",
-      "shelf": 4,
-      "number": 5,
-      "status": "standing",
-      "alternates": [
-        "~/workspace/imagine_media/statue-swamp-boss-redo-v1.jpg",
-        "~/workspace/imagine_media/statue-swamp-boss-redo-v3.jpg"
-      ]
+      "shelf": 9
     },
     {
-      "figure": "Comic Slip (shelf 9)",
-      "fingerprint": "537348efcccecb46116b5627cb1656c30505ce7b8717280d7689d81359dfd50b",
-      "image": "~/workspace/imagine_media/media-generation-statue-comic-slip-0-94a3cded-a6a9-4b5b-a683-d6623f7e465d.jpg",
-      "made": "2026-11-24",
-      "shelf": 9,
-      "number": 9,
-      "status": "rejected",
-      "reject_reason": "Robb: stitches down his head are wrong"
+      "figure": "GreY and OrE",
+      "fingerprint": "c75552147b6a94e9d7539d9e6c12b904875920a514b4f3e159b7b8592ac39601",
+      "from_reference": "~/workspace/user/files/Screenshot_20261124_173917_Photos_39_spza.jpg",
+      "image": "~/workspace/imagine_media/statue-grey-ore-robots-v3.jpg",
+      "made": "2026-11-23",
+      "shelf": 10
     },
     {
-      "figure": "GreY and OrE (shelf 10)",
-      "fingerprint": "796131b0460ed033c6bb1419bea62025512d6c2571ffcf1a7faefe88a4a9f469",
-      "image": "~/workspace/imagine_media/media-generation-statue-grey-ore-0-1ed61f06-12bf-4002-9b10-14da44e86b38.jpg",
-      "made": "2026-11-24",
-      "shelf": 10,
-      "number": 10,
-      "status": "rejected",
-      "reject_reason": "Robb: GreY and OrE are wrong (detail to come)"
-    },
-    {
-      "figure": "Grindoz (shelf 11)",
-      "fingerprint": "c9711adf844f69f600b6b94367f198b76e5cb44861a6a716cdacf2f83f1c5412",
-      "image": "~/workspace/imagine_media/media-generation-statue-grindoz-0-999494a7-da39-49ee-8ced-00cfe8f52d8f.jpg",
-      "made": "2026-11-24",
-      "shelf": 11,
-      "number": 11,
-      "status": "rejected",
-      "reject_reason": "Robb: looks like a kids toy, not a pointed-eyed gremlin-looking character"
-    },
-    {
-      "figure": "Robb",
-      "fingerprint": "0cff6292faf558b94ef5256db4a12146746eadabb9a1abff816b77a8e90d279c",
-      "from_reference": "~/workspace/profile-images/user-profile-reference.png",
-      "image": "~/workspace/imagine_media/statue-robb-v2.jpg",
-      "made": "2026-11-24",
-      "shelf": 7,
-      "number": 8,
-      "status": "standing",
-      "alternates": [
-        "~/workspace/imagine_media/media-generation-statue-robb-redo-0-ce43bf7f-d81a-4cb2-b533-c623f7f9906a.jpg"
-      ],
-      "ruled": "2026-11-24, Robb ruled #3 correct on the numbered sheet; replaces deleted statue-robb-v1.jpg"
+      "figure": "Grindoz",
+      "fingerprint": "e56155cc1dba9e00a93112b274997f13a8364e2609ee6e2a8ea0ea2c21401d29",
+      "from_reference": "~/workspace/user/files/Screenshot_20261124_173804_Photos_32_c1q2.jpg",
+      "image": "~/workspace/imagine_media/statue-grindoz-crew-nose-v1.jpg",
+      "made": "2026-11-23",
+      "shelf": 11
     },
     {
       "figure": "Bookworm",
-      "fingerprint": "1fe7e68af439b5337d2b2d2439ebbe92de48ab93c9419b0299707979fc3a2d3c",
-      "image": "~/workspace/imagine_media/statue-bookworm-v3.jpg",
-      "made": "2026-11-24",
-      "shelf": 12,
-      "number": 12,
-      "status": "rejected",
-      "alternates": [
-        "~/workspace/imagine_media/statue-bookworm-v1.jpg",
-        "~/workspace/imagine_media/statue-bookworm-v2.jpg"
-      ],
-      "reject_reason": "Robb: looks like a man, not a worm — rest correct (purple, Einstein hair, tie, glasses, books, pointing)"
-    },
-    {
-      "figure": "Bookworm (shelf 12) — remake",
-      "fingerprint": "e31881fa423606a3d771a4857942dc120ad1b7a2601fc41cea68be70dfd2daee",
-      "image": "~/workspace/imagine_media/statue-bookworm-v4.jpg",
-      "made": "2026-11-24",
-      "shelf": 12,
-      "number": 12,
-      "status": "rejected",
-      "alternates": [
-        "~/workspace/imagine_media/statue-bookworm-v5.jpg",
-        "~/workspace/imagine_media/statue-bookworm-v6.jpg"
-      ],
-      "reject_reason": "Robb: still wrong — he will find something to send to look at. Do NOT remake blind again."
-    },
-    {
-      "figure": "Grindoz (shelf 11) — gremlin remake",
-      "fingerprint": "52b997e258904d479b3f4d8d544b21832484953988791bf97af57c56969df0dd",
-      "image": "~/workspace/imagine_media/statue-grindoz-gremlin-v1.jpg",
-      "made": "2026-11-24",
-      "shelf": 11,
-      "number": 11,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-grindoz-gremlin-v2.jpg",
-        "~/workspace/imagine_media/statue-grindoz-gremlin-v3.jpg"
-      ],
-      "reject_reason": "Robb: give him a pointy nose and be close enough — pointy-nose remake in progress"
-    },
-    {
-      "figure": "Grindoz (shelf 11) — pointy-nose remake",
-      "fingerprint": "d64e10d53e23ca2ce4e36249bf9ad4496aa709f1972b9fe3184b7c9980aaf349",
-      "image": "~/workspace/imagine_media/statue-grindoz-pointy-nose-v1.jpg",
-      "made": "2026-11-24",
-      "shelf": 11,
-      "number": 11,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-grindoz-pointy-nose-v2.jpg",
-        "~/workspace/imagine_media/statue-grindoz-pointy-nose-v3.jpg"
-      ],
-      "reject_reason": "Crew reference arrived: brown overalls, sticker hardhat, big pointed ears — crew-nose v1 is the match"
-    },
-    {
-      "figure": "Comic Slip (shelf 9) — remake",
-      "fingerprint": "7e49fb5b69210386e918c9e89595772bb1ec3c711ddf6e01d9b4b8eedc0371d6",
-      "image": "~/workspace/imagine_media/statue-comic-slip-remake-v1.jpg",
-      "made": "2026-11-24",
-      "shelf": 9,
-      "number": 9,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-comic-slip-remake-v2.jpg",
-        "~/workspace/imagine_media/statue-comic-slip-remake-v3.jpg"
-      ],
-      "known_flaw": "Under-clothes wrong — jacket and chains are right, under-clothes are not. Robb sending an outfit pic; redo owed.",
-      "reject_reason": "Under-clothes wrong — jacket and chains right, under-clothes not; superseded by the outfit remake from Robb's cover/line-art references"
-    },
-    {
-      "figure": "Grindoz (shelf 11) — crew-nose remake",
-      "fingerprint": "e56155cc1dba9e00a93112b274997f13a8364e2609ee6e2a8ea0ea2c21401d29",
-      "image": "~/workspace/imagine_media/statue-grindoz-crew-nose-v1.jpg",
-      "made": "2026-11-24",
-      "shelf": 11,
-      "number": 11,
-      "status": "standing",
-      "alternates": [
-        "~/workspace/imagine_media/statue-grindoz-crew-nose-v2.jpg"
-      ],
-      "robb_pick": "v1 — Robb accepted 2026-11-24: Grindoz are fine now"
-    },
-    {
-      "figure": "GreY and OrE (shelf 10) — robot remake",
-      "fingerprint": "c75552147b6a94e9d7539d9e6c12b904875920a514b4f3e159b7b8592ac39601",
-      "image": "~/workspace/imagine_media/statue-grey-ore-robots-v3.jpg",
-      "made": "2026-11-24",
-      "shelf": 10,
-      "number": 10,
-      "status": "standing",
-      "alternates": [
-        "~/workspace/imagine_media/statue-grey-ore-robots-v1.jpg",
-        "~/workspace/imagine_media/statue-grey-ore-robots-v2.jpg"
-      ],
-      "robb_pick": "v3 — Robb likes the height difference (GreY short, OrE tall)"
-    },
-    {
-      "figure": "Bookworm (shelf 12) — purple remake",
-      "fingerprint": "4b3b4643ed4ab9735715f19a9f46e7c167926a535f77d80e68e546a104aba975",
-      "image": "~/workspace/imagine_media/statue-bookworm-purple-v2.jpg",
-      "made": "2026-11-24",
-      "shelf": 12,
-      "number": 12,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-bookworm-purple-v1.jpg",
-        "~/workspace/imagine_media/statue-bookworm-purple-v3.jpg"
-      ],
-      "reject_reason": "Robb: not the same shape at all — the originals curl compact in a circle with a rounded face; the remakes reared up with a long neck and a snout"
-    },
-    {
-      "figure": "Bookworm (shelf 12) — curled remake",
-      "fingerprint": "cf6bb3eb391fd0819b486d8efdf153d84b9680ae46d304ca53170253b36785a5",
-      "image": "~/workspace/imagine_media/statue-bookworm-curled-v1.jpg",
-      "made": "2026-11-24",
-      "shelf": 12,
-      "number": 12,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-bookworm-curled-v2.jpg",
-        "~/workspace/imagine_media/statue-bookworm-curled-v3.jpg"
-      ],
-      "reject_reason": "Right body, wrong pose — curled asleep/eating, but the bookworm POINTS the way; the pointing was lost. Superseded by the pointing remake."
-    },
-    {
-      "figure": "Comic Slip (shelf 9) — outfit remake",
-      "fingerprint": "fa194c9d5239dc39fd6cabe1f3e235f9dd5e0a4231edbfd990c7503286612a44",
-      "image": "~/workspace/imagine_media/statue-comic-slip-outfit-v1.jpg",
-      "made": "2026-11-24",
-      "shelf": 9,
-      "number": 9,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-comic-slip-outfit-v2.jpg",
-        "~/workspace/imagine_media/statue-comic-slip-outfit-v3.jpg"
-      ],
-      "reject_reason": "Robb: the outfit is correct, but the lower half of the body is missing — no legs or boots under the coat. Full-figure redo owed."
-    },
-    {
-      "figure": "Bookworm (shelf 12) — pointing remake",
-      "fingerprint": "14efcaf35f42a9335105cce970ab6dc7a515e956135de6c8391fc9759025ce06",
-      "image": "~/workspace/imagine_media/statue-bookworm-pointing-v1.jpg",
-      "made": "2026-11-24",
-      "shelf": 12,
-      "number": 12,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-bookworm-pointing-v2.jpg",
-        "~/workspace/imagine_media/statue-bookworm-pointing-v3.jpg"
-      ],
-      "reject_reason": "Robb found the true bookworm in his media files: he points with an ARM and has small arms. My pointing v1 points with its head and has no arms."
-    },
-    {
-      "figure": "Bookworm (shelf 12) — arm-pointing remake",
-      "fingerprint": "213e4c5d3dbd834e6d2ad2bd80c33025ba14ef0df6d756275c5e530dcccbc3e2",
-      "image": "~/workspace/imagine_media/statue-bookworm-arms-v2.jpg",
-      "made": "2026-11-24",
-      "shelf": 12,
-      "number": 12,
-      "status": "superseded",
-      "alternates": [
-        "~/workspace/imagine_media/statue-bookworm-arms-v1.jpg",
-        "~/workspace/imagine_media/statue-bookworm-arms-v3.jpg"
-      ],
-      "reject_reason": "Robb: those were images, not statues — pictures of the bookworm in a library, not a small statue figure on a shelf. #12 still needs a true statue."
-    },
-    {
-      "figure": "Comic Slip (shelf 9) — full-figure remake",
-      "fingerprint": "f9e291e90014dd12cb3dccd30b0235961b53d8cbddf47b4353f41da0de5da59e",
-      "image": "~/workspace/imagine_media/statue-comic-slip-full-v2.jpg",
-      "made": "2026-11-24",
-      "shelf": 9,
-      "number": 9,
-      "status": "standing",
-      "alternates": [
-        "~/workspace/imagine_media/statue-comic-slip-full-v1.jpg",
-        "~/workspace/imagine_media/statue-comic-slip-full-v3.jpg"
-      ],
-      "robb_pick": "v2 — Robb accepted 2026-11-24: Cool slips good"
-    },
-    {
-      "figure": "Bookworm (shelf 12) — true statue",
       "fingerprint": "7e12d3cf8a07a98edb1722a94e58107756a249f0b1d732c27ba6c3cd20bf01e8",
+      "from_reference": "~/MEMORY.md",
       "image": "~/workspace/imagine_media/statue-bookworm-true-v2.jpg",
-      "made": "2026-11-24",
-      "shelf": 12,
-      "number": 12,
-      "status": "standing",
-      "alternates": [
-        "~/workspace/imagine_media/statue-bookworm-true-v1.jpg",
-        "~/workspace/imagine_media/statue-bookworm-true-v3.jpg"
-      ]
+      "made": "2026-11-23",
+      "shelf": 12
     },
     {
-      "figure": "StocKeR (shelf 13) — redo",
+      "figure": "StocKeR",
       "fingerprint": "344d5870d2180e234faa592de3757293af63fdb353ea0245811c935a1a075d62",
-      "from_reference": "words-locked in stocker.py (rust-mink, cyber LEFT eye, magnetic snout, electro-whiskers, resonance claws, cheek pouches, spool-tail)",
+      "from_reference": "~/workspace/muse-notes/brain-house/stocker.py",
       "image": "~/workspace/imagine_media/statue-stocker-redo-v2.webp",
-      "made": "2026-12-04",
-      "shelf": 13,
-      "number": 13,
-      "status": "standing",
-      "alternates": [
-        "~/workspace/imagine_media/media-generation-statue-stocker-redo-v1-0-d0165f24-e48b-4c7c-9f02-ddf699bfaa5b.webp",
-        "~/workspace/imagine_media/media-generation-statue-stocker-redo-v3-0-3c270e12-c476-4832-b59a-a8cd0555d3ed.webp"
-      ],
-      "note": "2026-12-04: eye fixed at last — front view, face square to camera, glowing blue cyber eye on the creature's LEFT (right side of the picture as you look at it), amber right eye. All three versions held the lock; v2 shelved as the clearest full figure. A real statue on a wooden shelf in the keeping room, not a creature picture."
+      "made": "2026-11-23",
+      "shelf": 13
+    },
+    {
+      "figure": "ParaNorm \u2014 the paranormal investigator",
+      "fingerprint": "bfb0b13ab96778f0307c0715d47cc1ee1ce83fba3a6bccca878c201eac10b3d2",
+      "from_reference": "~/workspace/imagine_media/paranormal-researcher-locked.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-paranormal-v1-0-15f61a12-ea40-429c-9893-4babbc6a2ac5.webp",
+      "made": "2026-12-06",
+      "shelf": 14
+    },
+    {
+      "figure": "FauNa \u2014 the fauna researcher",
+      "fingerprint": "e8fb0c703d85bbf1e185751ddd966e87374ffb60a83f1b9e0a05f18be1cf2a78",
+      "from_reference": "~/workspace/imagine_media/media-generation-researchers-five-grid-borg-pal-0-2990ceea-5c7a-465f-a5e0-9c6d430c4020.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-fauna-v1-0-6dd2c201-f2fa-406c-9d82-c332116cf825.webp",
+      "made": "2026-12-06",
+      "shelf": 15
+    },
+    {
+      "figure": "FloRa \u2014 the flora researcher",
+      "fingerprint": "daf93e204b82011255666d92b30cee62fbd7668fd5fadab472009ea0aa2389f0",
+      "from_reference": "~/workspace/imagine_media/media-generation-researchers-five-grid-borg-pal-0-2990ceea-5c7a-465f-a5e0-9c6d430c4020.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-flora-v1-0-5cd8341f-5422-46b9-888a-a464afde2b11.webp",
+      "made": "2026-12-06",
+      "shelf": 16
+    },
+    {
+      "figure": "FosSil \u2014 the fossil researcher",
+      "fingerprint": "c4fab7502d09f09e3463edc1be572050b4a2d369a55f233663cb3f9577bff406",
+      "from_reference": "~/workspace/imagine_media/media-generation-researchers-five-grid-borg-pal-0-2990ceea-5c7a-465f-a5e0-9c6d430c4020.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-fossil-v2-0-1f34d920-7399-464a-9184-248293e11c78.webp",
+      "made": "2026-12-06",
+      "shelf": 17
+    },
+    {
+      "figure": "LorE \u2014 the lore researcher",
+      "fingerprint": "a53b7801206df54edff1d7e34a81ea1974bdef206e893fa14b00f4bc6445b48e",
+      "from_reference": "~/workspace/imagine_media/media-generation-researchers-five-grid-borg-pal-0-2990ceea-5c7a-465f-a5e0-9c6d430c4020.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-lore-v2-0-d8d3e06f-3870-4d5b-bbc9-4e589db25048.webp",
+      "made": "2026-12-06",
+      "shelf": 18
+    },
+    {
+      "figure": "ComicCatcher \u2014 the comic researcher",
+      "fingerprint": "7fbfa9ad0643617d142e01029133e32bff2f4ddb0c72b18e9a87fc356b265a85",
+      "from_reference": "~/workspace/imagine_media/media-generation-researchers-five-grid-borg-pal-0-2990ceea-5c7a-465f-a5e0-9c6d430c4020.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-comiccatcher-v1-0-4d4b8392-85a3-4848-bcef-37b231107ffa.webp",
+      "made": "2026-12-06",
+      "shelf": 19
+    },
+    {
+      "figure": "Pip \u2014 Brainer on the island",
+      "fingerprint": "8f51054985aae759c15d68a69825de74ae6cea5db2b9e40f4c209b00e2016409",
+      "from_reference": "~/workspace/ts-spaces/brainerz-watch/index.html",
+      "image": "~/workspace/imagine_media/media-generation-statue-pip-v2-0-144d841c-1db8-400e-ac0b-f5c3116f3673.webp",
+      "made": "2026-12-06",
+      "shelf": 20
+    },
+    {
+      "figure": "Bop \u2014 Brainer on the island",
+      "fingerprint": "9d800087ea49202993c4b351f73421dc1dad460a2441f28005ff2c6e45a7e7b4",
+      "from_reference": "~/workspace/ts-spaces/brainerz-watch/index.html",
+      "image": "~/workspace/imagine_media/media-generation-statue-bop-v2-0-cd14ed06-6ccd-4dd2-8492-4cb23450c3bb.webp",
+      "made": "2026-12-06",
+      "shelf": 21
+    },
+    {
+      "figure": "Zib \u2014 Brainer on the island",
+      "fingerprint": "e0ff94e384daf3c6018b90f941b0424176c64df013836d8adb7b8254815c437a",
+      "from_reference": "~/workspace/ts-spaces/brainerz-watch/index.html",
+      "image": "~/workspace/imagine_media/media-generation-statue-zib-v1-0-ed0d9bca-aa24-4445-810d-a5c4548f4091.webp",
+      "made": "2026-12-06",
+      "shelf": 22
+    },
+    {
+      "figure": "Mib \u2014 Brainer on the island",
+      "fingerprint": "378c1bf890f6fefc666dad9b1677415596dbfa52cd3d87faef11435b8de2da2a",
+      "from_reference": "~/workspace/ts-spaces/brainerz-watch/index.html",
+      "image": "~/workspace/imagine_media/media-generation-statue-mib-v1-0-fcb17d15-b76d-4193-b594-d4dfaf438fc1.webp",
+      "made": "2026-12-06",
+      "shelf": 23
+    },
+    {
+      "figure": "Lou \u2014 Brainer on the island",
+      "fingerprint": "9208e0edaca9c5403318c1afe8865930fd5b35941c37746f4daa54980d5ea0bc",
+      "from_reference": "~/workspace/ts-spaces/brainerz-watch/index.html",
+      "image": "~/workspace/imagine_media/media-generation-statue-lou-v3-0-723fc866-0d61-437e-b028-d4b53516be58.webp",
+      "made": "2026-12-06",
+      "shelf": 24
+    },
+    {
+      "figure": "The house mouse",
+      "fingerprint": "a285dffc610d570881eb8f8d14725730e1444cc31eda37cd1cc9c904b254f75b",
+      "from_reference": "~/workspace/muse-notes/brain-house/pest_brains.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-mouse-v1-0-78ce341a-8b0c-49f4-93e2-16141874718d.webp",
+      "made": "2026-12-06",
+      "shelf": 25
+    },
+    {
+      "figure": "The house moth",
+      "fingerprint": "1a5da27f6a68a030b514cccb5b58e43dc3194516d2bd9e5621ddb191b9a6d7e6",
+      "from_reference": "~/workspace/muse-notes/brain-house/pest_brains.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-moth-v1-0-71e56df8-fc50-4b27-841b-0753f5b94bc5.webp",
+      "made": "2026-12-06",
+      "shelf": 26
+    },
+    {
+      "figure": "The house spider",
+      "fingerprint": "9af2e9eafdb32cb77ed3acc400084d6f3a910683ef18aa9fb3222b8b976dfed0",
+      "from_reference": "~/workspace/muse-notes/brain-house/pest_brains.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-spider-v1-0-539fdc3c-d2ba-4686-9a75-c053885998d5.webp",
+      "made": "2026-12-06",
+      "shelf": 27
+    },
+    {
+      "figure": "The field cricket",
+      "fingerprint": "f3e861ade26de2fc515e023bd5633f3e41993292ad2ec4b9f3da280f6f6116b2",
+      "from_reference": "~/workspace/muse-notes/brain-house/pest_brains.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-cricket-v1-0-6d7b9b8b-9148-4276-a873-d0461d2ded10.webp",
+      "made": "2026-12-06",
+      "shelf": 28
+    },
+    {
+      "figure": "The house crawler",
+      "fingerprint": "92620c84d2ead21b977db0ea3bfc91ec53c71fb7a657f2ce938c9795c0796456",
+      "from_reference": "~/workspace/muse-notes/brain-house/monster_lab.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-crawler-v1-0-771ad1b2-58a4-4f74-bca6-c4098cd67aca.webp",
+      "made": "2026-12-06",
+      "shelf": 29
+    },
+    {
+      "figure": "The wyrm",
+      "fingerprint": "36ae1c96e2305e45df1a32be5cc82a0f8cbd32f24947d9bc49a5663b796e6b08",
+      "from_reference": "~/workspace/user/files/Screenshot_20261124_173935_Photos_37_nw1n.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-wyrm-v3-0-3da685e7-b3cd-40c6-8e81-6beadea94498.webp",
+      "made": "2026-12-06",
+      "shelf": 30
+    },
+    {
+      "figure": "The dragon",
+      "fingerprint": "3e10ec36f1173b643d3e27fa870ada5a9eb3f32e6db13a024c4a2d227677f789",
+      "from_reference": "~/workspace/user/files/Screenshot_20261124_173926_Photos_38_ghz5.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-dragon-v3-0-a7e2a1a1-a405-4345-8478-c4628dcd2366.webp",
+      "made": "2026-12-06",
+      "shelf": 31
+    },
+    {
+      "figure": "The Nurse",
+      "fingerprint": "85e8933329529d13e7f1768629162902004b088bc1de12e66a3c144c53ed4b0e",
+      "from_reference": "~/workspace/user/files/Screenshot_20261124_173949_Photos_35_s55a.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-nurse-v1-0-8b613b8b-45b8-408f-a264-8901cd399378.webp",
+      "made": "2026-12-06",
+      "shelf": 32
+    },
+    {
+      "figure": "The tardigrade pack",
+      "fingerprint": "db1d076dae562bf8e1e6ca7e2f47b337b4b2368d565831b61d76d46e55795cd4",
+      "from_reference": "~/workspace/user/files/Screenshot_20261124_173846_Photos_40_ag8o.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-tardigrades-v1-0-5ffe603e-c406-4452-8b23-66750e500a89.webp",
+      "made": "2026-12-06",
+      "shelf": 33
+    },
+    {
+      "figure": "Muninn \u2014 Slip's raven, Memory",
+      "fingerprint": "d9d71e48edd93704ee86124109a7ca67e41594387f50a1411bb16e0ad4eb43ac",
+      "from_reference": "~/workspace/muse-notes/brain-house/ravens.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-muninn-v1-0-c2ca887e-c2ed-49db-a0ac-9fce22a67db1.webp",
+      "made": "2026-12-07",
+      "shelf": 35
+    },
+    {
+      "figure": "Huginn \u2014 Slip's raven, Thought",
+      "fingerprint": "8c3c94910a624ad614358569fe98046c5461afc8fa7d212bb0e3aa6572941b45",
+      "from_reference": "~/workspace/muse-notes/brain-house/ravens.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-huginn-v1-0-3d637704-381e-463c-9258-9651b1f6ca16.webp",
+      "made": "2026-12-07",
+      "shelf": 36
+    },
+    {
+      "figure": "The Demoz crew \u2014 tiny demolishers",
+      "fingerprint": "6496b2090838e7f93b816411f29f75bc58499366ac3fce93421bb387c0103b9e",
+      "from_reference": "~/workspace/muse-notes/brain-house/demoz.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-demoz-v2-0-91ff7581-c55a-4d24-974a-268c36aef310.webp",
+      "made": "2026-12-07",
+      "shelf": 37
+    },
+    {
+      "figure": "The war pets \u2014 Grindoz and Demoz pets",
+      "fingerprint": "c305872a204f615d75983e03bb246af5b7fda3520c89f2ee744556bdbc07b2c5",
+      "from_reference": "~/workspace/muse-notes/brain-house/demoz.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-war-pets-v4-0-9951764d-b212-43f5-a36e-01539b9974c2.webp",
+      "made": "2026-12-07",
+      "shelf": 38
+    },
+    {
+      "figure": "The swamp riser",
+      "fingerprint": "9462b456b803bf48c6281219082118f89e23017239908a03e2eb0821ab5dad08",
+      "from_reference": "~/workspace/user/files/4984_58_ufug.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-swamp-riser-0-0c1dcc3c-df9f-4b99-812c-9c1d6c35f236.webp",
+      "made": "2026-12-08",
+      "shelf": 39
+    },
+    {
+      "figure": "The wall creeper",
+      "fingerprint": "4eaea156afada20b1f6f86e889d4cbfa9358b82d2f940f104b8c6084e8a0ff16",
+      "from_reference": "~/workspace/user/files/4992_56_zgf1.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-wall-creeper-0-2455f1e1-b82e-40f5-94d8-73f007b9bfa3.webp",
+      "made": "2026-12-08",
+      "shelf": 40
+    },
+    {
+      "figure": "The cyber tiny dancer",
+      "fingerprint": "d82cfbef98470c38bfb657d6f88b799eff5749046d79c3fbd02b29e402306067",
+      "from_reference": "~/workspace/user/files/4994_57_2xxb.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-tiny-dancer-0-f4c21631-3c8e-4538-8b8c-77926ece3a4f.webp",
+      "made": "2026-12-08",
+      "shelf": 41
+    },
+    {
+      "figure": "The house crawler boss",
+      "fingerprint": "1eead2db487362ea8700f95dfb34c94fa9d6a59ea25afd608d9a924987428d62",
+      "from_reference": "~/workspace/user/files/4995_55_b49r.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-house-crawler-boss-0-be61a45a-3f21-4026-a1d9-5fdea6f14ceb.webp",
+      "made": "2026-12-08",
+      "shelf": 42
+    },
+    {
+      "figure": "The cyber-bio hardcore",
+      "fingerprint": "5d0d4aeb5de41c4c13f965937082aff7c70715553ba9e85d8c40dcec944016d8",
+      "from_reference": "~/workspace/muse-notes/brain-house/monster_lab.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-cyber-bio-hardcore-0-c9e3c8dd-6062-4821-a8ed-9317e72dff8d.webp",
+      "made": "2026-12-08",
+      "shelf": 43
+    },
+    {
+      "figure": "The wall creeper boss",
+      "fingerprint": "990c1416f894452c74cdcbe7249b816dac49d3cc9a2c3e9c8af1c879334d0ee8",
+      "from_reference": "~/workspace/muse-notes/brain-house/monster_lab.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-wall-creeper-boss-0-767af8ff-cd35-4aff-9047-0520ed4d48a3.webp",
+      "made": "2026-12-08",
+      "shelf": 44
+    },
+    {
+      "figure": "The lab multi-arm",
+      "fingerprint": "5dd53533945deff3db8a8c5731ebebc57df85bdb97ecdbeaef4f67149bb8e43b",
+      "from_reference": "~/workspace/user/files/4956_62_kavi.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-lab-multi-arm-0-9f303b8c-063b-41e3-bcfd-529f9e9b34dd.webp",
+      "made": "2026-12-08",
+      "shelf": 45
+    },
+    {
+      "figure": "The cyber-bio long-mouth",
+      "fingerprint": "8fbc4644257c349518c7855e7e763e7065f0a8ca1a3e63d1ebef81d0ad38d8bb",
+      "from_reference": "~/workspace/user/files/4958_61_jzo6.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-cyber-bio-long-mouth-0-cf39690b-d080-497f-9b2e-540f14411c49.webp",
+      "made": "2026-12-08",
+      "shelf": 46
+    },
+    {
+      "figure": "The tall thin vertical-mouth creature (unnamed)",
+      "fingerprint": "2e04ed30975ce126535ea258daeacf43e86a3e3dc65df38135f6fc375d583d6e",
+      "from_reference": "~/workspace/user/files/4957_63_mykp.webp",
+      "image": "~/workspace/imagine_media/media-generation-statue-tall-thin-vertical-mout-0-c11a8876-455b-445f-9528-ed248c264f85.webp",
+      "made": "2026-12-08",
+      "shelf": 47
+    },
+    {
+      "figure": "The wild frog",
+      "fingerprint": "c941c7c932ca6b1b45d971cfeed83c962bd79dad447c23fa94fdc1463f26753a",
+      "from_reference": "~/workspace/user/files/7303_81_9rdu.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-wild-frog-0-7de5b3f6-a953-4d0d-9970-1352178688e5.webp",
+      "made": "2026-12-08",
+      "shelf": 48
+    },
+    {
+      "figure": "The wild mole",
+      "fingerprint": "723e39dda09c596c6a1994c4ad830bbd380bc570e7461862cd1b3e91abdcb58f",
+      "from_reference": "~/workspace/user/files/7297_79_r5eo.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-wild-mole-0-ca53c178-c9c8-4ebd-ba74-1ec2a1ef9b24.webp",
+      "made": "2026-12-08",
+      "shelf": 49
+    },
+    {
+      "figure": "The wild fly",
+      "fingerprint": "4e75f7e651e8ed74444c090d20bf3b6131a53059ce4c36c8bc0495340e041885",
+      "from_reference": "~/workspace/user/files/7296_80_ps6j.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-wild-fly-0-4849fc28-fa88-4b34-a39f-56d83ea2e11c.webp",
+      "made": "2026-12-08",
+      "shelf": 50
+    },
+    {
+      "figure": "The wild bird",
+      "fingerprint": "82c5a02dfd22fd20d66d272030579cc86b2fd497f3ce198ca652f204dbb0f367",
+      "from_reference": "~/workspace/user/files/7304_67_21yi.jpg",
+      "image": "~/workspace/imagine_media/media-generation-statue-wild-bird-0-ee71fc17-d003-42d5-8e6f-7665977973a6.webp",
+      "made": "2026-12-08",
+      "shelf": 51
+    },
+    {
+      "figure": "The firefly",
+      "fingerprint": "a7d04f6dc69d3bf3b6439d88fdfea785af2c10cc925931584826fca95103d44b",
+      "from_reference": "~/workspace/muse-notes/brain-house/outside_feed.py",
+      "image": "~/workspace/imagine_media/media-generation-statue-firefly-0-8215b774-061d-4fdb-9f85-433286d0e05a.webp",
+      "made": "2026-12-08",
+      "shelf": 52
     }
   ],
   "waiting": [
-    "Swamp boss uploaded statue (shelf 5) — still stands, same wrong shape as the discarded one; Robb has not ruled on it.",
+    "Swamp boss uploaded statue (shelf 5) \u2014 still stands, same wrong shape as the discarded one; Robb has not ruled on it.",
     "REMIND ROBB when statue work resumes: pest, nurse, bugs, fireflies looks still to be fixed in the book. The nurse look arrived 2026-11-24 (two shots). Uploads are slow, no rush.",
-    "OPEN QUESTION: the fins creature (4990) matches the swamp riser words too (cyclops eye, elongated head, big mouth, cyber fins) — are the lab swamp boss and the swamp riser the same creature under two names, or two different ones? Ask Robb when he checks the sheets."
+    "OPEN QUESTION: the fins creature (4990) matches the swamp riser words too (cyclops eye, elongated head, big mouth, cyber fins) \u2014 are the lab swamp boss and the swamp riser the same creature under two names, or two different ones? Ask Robb when he checks the sheets."
   ]
 }

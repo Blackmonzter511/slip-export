@@ -1,0 +1,10 @@
+{
+  "rounds": 3,
+  "pile": {
+    "nuts": 1,
+    "wire": 1
+  },
+  "gathered": 3,
+  "last_room": "open room 119",
+  "last_piece": "wire"
+}

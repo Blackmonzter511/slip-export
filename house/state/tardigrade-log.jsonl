@@ -3,3 +3,22 @@
 {"at": "2026-11-23T07:52:31.894036+00:00", "road": "quiet room==dreaming", "walker": "Rocky", "now_standing": "quiet room", "unused_roads_left": 2}
 {"at": "2026-11-23T07:55:08.029643+00:00", "road": "echo room==quiet room", "walker": "Patch", "now_standing": "echo room", "unused_roads_left": 1}
 {"at": "2026-11-23T10:53:57.648440+00:00", "road": "paper sea==library", "walker": "the mouse", "now_standing": "paper sea", "unused_roads_left": 0}
+{"at": "2026-12-09T19:35:04.668578+00:00", "road": "materials room==workshop", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "materials room", "defense": null}
+{"at": "2026-12-09T19:35:04.721015+00:00", "road": "tool garden==workshop", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "tool garden", "defense": null}
+{"at": "2026-12-09T19:35:04.847946+00:00", "road": "quiet room==dreaming", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "quiet room", "defense": null}
+{"at": "2026-12-09T19:35:04.898643+00:00", "road": "echo room==quiet room", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "echo room", "defense": null}
+{"at": "2026-12-09T20:11:10.633474+00:00", "road": "open room 118==seeing", "walker": "GreY", "now_standing": "open room 118", "unused_roads_left": 6}
+{"at": "2026-12-09T23:00:26.544439+00:00", "road": "open room 119==seeing", "walker": "OrE", "now_standing": "open room 119", "unused_roads_left": 5}
+{"at": "2026-12-09T23:00:26.746429+00:00", "road": "open room 120==seeing", "walker": "Rocky", "now_standing": "open room 120", "unused_roads_left": 4}
+{"at": "2026-12-10T01:57:43.694693+00:00", "road": "open room 121==seeing", "walker": "Patch", "now_standing": "open room 121", "unused_roads_left": 3}
+{"at": "2026-12-10T01:58:02.771999+00:00", "road": "open room 122==seeing", "walker": "the mouse", "now_standing": "open room 122", "unused_roads_left": 2}
+{"at": "2026-12-10T02:56:08.280200+00:00", "road": "open room 123==seeing", "walker": "a firefly", "now_standing": "open room 123", "unused_roads_left": 1}
+{"at": "2026-12-10T02:58:14.001945+00:00", "road": "open room 124==seeing", "walker": "GreY", "now_standing": "open room 124", "unused_roads_left": 0}
+{"at": "2026-12-10T07:18:31.425778+00:00", "road": "paper sea==library", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "paper sea", "defense": null}
+{"at": "2026-12-10T07:18:31.474037+00:00", "road": "open room 118==seeing", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "open room 118", "defense": null}
+{"at": "2026-12-11T11:18:31.650365+00:00", "road": "open room 119==seeing", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "open room 119", "defense": null}
+{"at": "2026-12-11T11:18:31.734137+00:00", "road": "open room 120==seeing", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "open room 120", "defense": null}
+{"at": "2026-12-12T01:54:21.812476+00:00", "road": "fact or fiction room==facts room", "walker": "OrE", "now_standing": "fact or fiction room", "unused_roads_left": 1}
+{"at": "2026-12-12T01:54:24.420914+00:00", "road": "fact or fiction room==fiction room", "walker": "Rocky", "now_standing": "fiction room", "unused_roads_left": 0}
+{"at": "2026-12-12T07:33:05.773773+00:00", "road": "open room 121==seeing", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "open room 121", "defense": null}
+{"at": "2026-12-12T07:33:05.839922+00:00", "road": "open room 122==seeing", "walker": "the tardigrade pack", "path": "tardigrade path", "network": "tardigrade paths", "now_standing": "open room 122", "defense": null}

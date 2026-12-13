@@ -1,0 +1,362 @@
+{
+  "created": "2026-12-07",
+  "cases": [
+    {
+      "case_no": 1,
+      "topic": "the ball that rolls by itself",
+      "opened": "2026-12-07T16:09:56.616491+00:00",
+      "opened_by": "Huginn (ravens flight, Dec 7 2026 morning \u2014 brought as the next open case)",
+      "watch": [
+        "island"
+      ],
+      "watch_words": [
+        "ball"
+      ],
+      "status": "open",
+      "evidence": [
+        {
+          "time": "2026-12-07T16:09:56.616511+00:00",
+          "note": "Opening state, honest: the ball itself has NOT rolled on its own yet. The only ball line in the house is Dec 7 07:54 UTC \u2014 Pip's shadow picked up the shadow of the ball and tossed it, the ball did not move \u2014 already filed as ParaNorm find #3. This case watches for the ball itself moving with no mover.",
+          "source": "brainerz-log.jsonl Dec 7 07:54 UTC run; paranormal-log.jsonl find #3"
+        },
+        {
+          "time": "2026-12-08T06:05:23.826949+00:00",
+          "note": "new mention in brainerz-log.jsonl: {\"time\": \"2026-12-08T04:50:48.303474+00:00\", \"who\": \"Bop's shadow\", \"action\": \"weird\", \"detail\": \"Bop's shadow picked up the shadow of the ball and tossed it. The ball did not move.\"}",
+          "source": "brainerz-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-08T06:05:23.860942+00:00",
+          "note": "new mention in brainerz-log.jsonl: {\"time\": \"2026-12-08T04:50:48.360131+00:00\", \"who\": \"Zib's shadow\", \"action\": \"weird\", \"detail\": \"Zib's shadow picked up the shadow of the ball and tossed it. The ball did not move.\"}",
+          "source": "brainerz-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-10T03:59:06.550244+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-09T22:54:35.204487\", \"room\": \"the quiet room\", \"room_desc\": \"a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet\", \"got_into\": \"barked at a shadow until the shadow barked back\", \"made\": \"In the quiet room, the",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-10T03:59:06.576482+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T00:31:23.605376\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"knocked a tool off the bench and chased it under a shelf \\u2014 then chewed up a splinter of wood from the materials room the De",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-10T03:59:06.637584+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T01:54:08.280390\", \"room\": \"the quiet room\", \"room_desc\": \"a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In th",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-10T03:59:06.664997+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T02:57:02.679208\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"knocked a tool off the bench and chased it under a shelf\", \"made\": \"In the echo room, the dog made: a small nest out of patched ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:28.912934+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T04:54:57.455183\", \"room\": \"the tool garden\", \"room_desc\": \"a room where tools grow like plants - wrenches on stems, hammers budding, and the dog has dug a hole and planted a broken cord\", \"got_into\": \"knocked a tool off the bench and chased it under a shelf \\u2014 then chewed up",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:28.950904+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T07:54:13.310873\", \"room\": \"the paper sea\", \"room_desc\": \"a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a splinter of woo",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:28.973299+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T10:54:12.738940\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel \\u2014 then chewed up a splinter of wood from the materials roo",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.025447+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T13:53:52.125983\", \"room\": \"the paper sea\", \"room_desc\": \"a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In the pape",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.050138+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T16:54:40.254042\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a splinter of wood from the materials room the Demoz stole",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.094627+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T19:54:36.546016\", \"room\": \"the quiet room\", \"room_desc\": \"a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor \\u2014 then ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.119740+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T22:54:42.977207\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In the lo",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.150054+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T00:31:49.102104\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a splinter of wood from the materials room the Demoz stole",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.227447+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T01:54:57.163950\", \"room\": \"the paper sea\", \"room_desc\": \"a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave\", \"got_into\": \"barked at a shadow until the shadow barked back\", \"made\": \"In the paper sea, the dog ma",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.274165+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T04:54:22.375714\", \"room\": \"the tool garden\", \"room_desc\": \"a room where tools grow like plants - wrenches on stems, hammers budding, and the dog has dug a hole and planted a broken cord\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor\", \"made\":",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.649614+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T07:53:30.080952\", \"room\": \"the quiet room\", \"room_desc\": \"a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In th",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.693006+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T10:54:55.135354\", \"room\": \"the paper sea\", \"room_desc\": \"a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor\", \"made\": \"In the ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.716708+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T13:54:40.092163\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor\", \"made\": \"In th",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.739413+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T16:53:51.913112\", \"room\": \"the tool garden\", \"room_desc\": \"a room where tools grow like plants - wrenches on stems, hammers budding, and the dog has dug a hole and planted a broken cord\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a chewed",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.768172+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T19:54:53.188777\", \"room\": \"the quiet room\", \"room_desc\": \"a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In th",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.796332+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T22:54:17.231494\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor \\u2014 then chew",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.828562+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T00:41:06.244733\", \"room\": \"the quiet room\", \"room_desc\": \"a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor \\u2014 then ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.853694+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T01:53:34.135309\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"barked at a shadow until the shadow barked back\", \"made\": \"In the echo room, the dog made: a small nest out of patched cloth, a ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.310876+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T04:53:25.458546\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In the lo",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.342114+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T07:53:56.649273\", \"room\": \"the paper sea\", \"room_desc\": \"a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a length of cord ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.371176+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T10:53:23.544787\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"barked at a shadow until the shadow barked back\", \"made\": \"In the low light room, the",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.394667+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T13:53:54.367764\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel \\u2014 then chewed u",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.422909+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T16:53:40.042729\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In the echo room, the dog made: a small nest out of ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.474460+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T19:54:06.419814\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor\", \"made\": \"In the echo room, the dog made: a small nest out",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.524661+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T22:54:13.441929\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"barked at a shadow until the shadow barked back\", \"made\": \"In the low light room, the",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.547847+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-13T01:54:49.523764\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a small bolt fr",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.570083+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-13T04:54:26.268800\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor\", \"made\": \"In the echo room, the dog made: a small nest out",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.619120+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-13T05:51:37.734830\", \"room\": \"the paper sea\", \"room_desc\": \"a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor \\u2014 then chewed",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.659479+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-13T07:56:12.691732\", \"room\": \"the paper sea\", \"room_desc\": \"a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel \\u2014 then chewed up ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.693906+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-13T10:54:21.581547\", \"room\": \"the low light room\", \"room_desc\": \"a room lit only by lanterns on the floor, with shadows that move when the dog moves, and a ball that rolls by itself\", \"got_into\": \"barked at a shadow until the shadow barked back\", \"made\": \"In the low light room, the",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.753796+00:00",
+          "note": "new mention in doozer-log.jsonl: {\"at\": \"2026-12-12T04:54:24.788037+00:00\", \"crew\": 12, \"skill\": \"mending\", \"room\": \"paranormal room\", \"shape\": \"shaped like a dream: everything in it is twice as big and half as heavy \\u2014 shaped to hold the paranormal room \\u2014 things that happen on their own, with no cause anyone can find: sha",
+          "source": "doozer-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        }
+      ],
+      "outcome": null
+    },
+    {
+      "case_no": 2,
+      "topic": "the creatures changing on their own",
+      "opened": "2026-12-08T22:14:31.951261+00:00",
+      "opened_by": "Slip, on Robb's word Dec 8 2026 \u2014 the deep brain scan: look for changes the creatures developed on their own",
+      "watch": [
+        "creature logs",
+        "audit report"
+      ],
+      "watch_words": [
+        "changed",
+        "on its own"
+      ],
+      "status": "open",
+      "evidence": [
+        {
+          "time": "2026-12-08T22:14:31.951287+00:00",
+          "note": "Opening state, honest: the audit is running now (Dec 8, 2026). Nothing filed yet. This case watches for a creature doing something its code does not produce \u2014 a new habit, a new word, a new job, a new way of doing a thing \u2014 with no cause in the house. Robb's word: that is what we want to happen. The audit's self-developed-changes findings will be filed here as evidence when they land.",
+          "source": "case opened"
+        },
+        {
+          "time": "2026-12-08T22:37:09.464063+00:00",
+          "note": "Deep brain scan, Dec 8 2026 (house audit, read-only): no creature has developed a behavior outside its code. Checked and ruled OUT as coded, not self-developed: Patch mending his own cord (dog.py mess list, 1-in-4, since Nov 4); shadows answering back (coded in dog.py, brainerz.py shadow_act ~12% weird, shadow_watch.py 55/30/15); the mouse asking for the keeping-room door 145 times (coded heaviest-door rule, ended only when Robb overrode it in P150); Demoz/Grindoz war behaviors, fences, raids, pets, mounts, rounds (all coded); fused boss breaking machines (coded Dec 8 pushback, Robb's 'everything affects everything'); GreY take-backs, Rocky beating the two-motion latch, tardigrade/Grindoz proposals, bookworm riding the balloon, ravens repeating the ball case (all coded). The chooser's thought 182 misread Patch's routine cord-mend as new \u2014 the misread was the agent's, not Patch's.",
+          "source": "house audit Dec 8 2026, read-only scan of all scripts, state files and logs"
+        },
+        {
+          "time": "2026-12-08T22:37:09.644884+00:00",
+          "note": "Emergent, not coded by any single script: (7) the Demoz tally stays empty though they stole 95 times \u2014 GreY/Rocky/Patch take-backs (68) plus Grindoz raids (41) drain it as fast as stealing fills it (demoz-state.json taken {} at Dec 8 17:30 UTC, runs 382). (8) The Grindoz never stop building \u2014 59 machines (55 standing) + 30 built mounts, no cap; the build rate is coded, the unbounded total is not. (9) Patch's trail never ends \u2014 patch_trail 3,598 entries, no cap in patch_sniff (fixed Dec 8: capped at 500, state.json fell from 1,079,278 to 346,517 bytes). (10) The mouse asked 145 times \u2014 the trigger is coded, the volume is emergent. None of these breaks a locked rule.",
+          "source": "house audit Dec 8 2026, read-only scan"
+        },
+        {
+          "time": "2026-12-08T22:37:09.763674+00:00",
+          "note": "Genuine unexplained, already filed \u2014 referenced only, not re-filed: the hooded figure behind the Demoz statue, in all three versions of the statue picture on Dec 7, unasked, matching no shelf. No script, log, or code produces it. Robb's word Dec 7: leave him, more paranormal stuff. Already ParaNorm find #4 (Dec 8 03:16 UTC). It is the only event in this scan with no coded source.",
+          "source": "paranormal-log.jsonl find #4, Dec 8 2026"
+        },
+        {
+          "time": "2026-12-09T05:34:03.982589+00:00",
+          "note": "new mention in brainerz-log.jsonl: {\"time\": \"2026-12-09T04:33:05.324884+00:00\", \"who\": \"Bop's shadow\", \"action\": \"weird\", \"detail\": \"Bop's shadow stood up and walked to the water on its own, then came back.\"}",
+          "source": "brainerz-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-10T03:59:06.602345+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T00:31:23.605376\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"knocked a tool off the bench and chased it under a shelf \\u2014 then chewed up a splinter of wood from the materials room the De",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-10T03:59:06.688385+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T02:57:02.679208\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"knocked a tool off the bench and chased it under a shelf\", \"made\": \"In the echo room, the dog made: a small nest out of patched ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:28.997398+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T10:54:12.738940\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel \\u2014 then chewed up a splinter of wood from the materials roo",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.072798+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-10T16:54:40.254042\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a splinter of wood from the materials room the Demoz stole",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-11T05:18:29.195102+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-11T00:31:49.102104\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"barked at a shadow until the shadow barked back \\u2014 then chewed up a splinter of wood from the materials room the Demoz stole",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.885875+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T01:53:34.135309\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"barked at a shadow until the shadow barked back\", \"made\": \"In the echo room, the dog made: a small nest out of patched cloth, a ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:07.964110+00:00",
+          "note": "new mention in doozer-log.jsonl: {\"at\": \"2026-12-11T19:54:48.517664+00:00\", \"crew\": 12, \"skill\": \"building\", \"room\": \"echo room \\u2014 a room where a bark comes back changed, bark once, hear it back as a question\", \"shape\": \"an open frame, ready to grow \\u2014 shaped to hold echo room \\u2014 a room where a bark comes back changed, ",
+          "source": "doozer-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-12T03:53:08.000844+00:00",
+          "note": "new mention in doozer-log.jsonl: {\"at\": \"2026-12-11T22:55:07.433113+00:00\", \"crew\": 12, \"skill\": \"technology\", \"room\": \"fauna room\", \"shape\": \"a window and lens that lets it be looked at \\u2014 shaped to hold the fauna room \\u2014 animals of the earth and water, present day, and what each one does. FauNa works here, a cyborg resear",
+          "source": "doozer-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.274045+00:00",
+          "note": "new mention in shadow-watch-log.jsonl: {\"time\": \"2026-12-13T10:33:04.522949+00:00\", \"who\": \"cricket\", \"tried\": \"sang at it\", \"shadow_did\": \"own\", \"finding\": \"cricket sang at it, and its shadow walked to the water on its own, then came back.\"}",
+          "source": "shadow-watch-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.445572+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T16:53:40.042729\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"chewed a cord, then patched it with a strip from its own satchel\", \"made\": \"In the echo room, the dog made: a small nest out of ",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.498328+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-12T19:54:06.419814\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor\", \"made\": \"In the echo room, the dog made: a small nest out",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.594585+00:00",
+          "note": "new mention in ../slip-dog/dog-log.jsonl: {\"time\": \"2026-12-13T04:54:26.268800\", \"room\": \"the echo room\", \"room_desc\": \"a room where a bark comes back changed - bark once, hear it back as a question\", \"got_into\": \"dug into a bag of notes and scattered three of them across the floor\", \"made\": \"In the echo room, the dog made: a small nest out",
+          "source": "../slip-dog/dog-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.779578+00:00",
+          "note": "new mention in doozer-log.jsonl: {\"at\": \"2026-12-12T10:54:47.968149+00:00\", \"crew\": 12, \"skill\": \"technology\", \"room\": \"open room 123\", \"shape\": \"a window and lens that lets it be looked at \\u2014 shaped to hold an open empty room, usable by whomever for whatever they want. Left alone on purpose to see what happens. Robb, Dec 9, 20",
+          "source": "doozer-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        },
+        {
+          "time": "2026-12-13T11:45:10.810760+00:00",
+          "note": "new mention in doozer-log.jsonl: {\"at\": \"2026-12-12T17:03:46.233869+00:00\", \"crew\": 12, \"skill\": \"building\", \"room\": \"occipital lobe\", \"shape\": \"an open frame, ready to grow \\u2014 shaped to hold occipital lobe\", \"scaffold_for\": \"Culak \\u2014 Twelve Gates, progressive metal album, Dec 12 2026\", \"fed_on\": \"Culak \\u2014 Twelve Gates,",
+          "source": "doozer-log.jsonl (scan \u2014 ParaNorm to judge, not a verdict)"
+        }
+      ],
+      "outcome": null
+    },
+    {
+      "case_no": 3,
+      "topic": "the seeing hall",
+      "opened": "2026-12-09T20:09:07.069729+00:00",
+      "opened_by": "Robb, Dec 9 2026 \u2014 handed to ParaNorm",
+      "watch": [
+        "seeing"
+      ],
+      "watch_words": [
+        "seeing hall"
+      ],
+      "status": "open",
+      "evidence": [
+        {
+          "time": "2026-12-09T20:09:07.069750+00:00",
+          "note": "The Dozers built passageway frames to a 'seeing hall' \u2014 open room 118 first, then 119 and 120 \u2014 but no seeing hall exists anywhere in the house records: no room, no passageway, nothing. The seeing district holds only the comic book room, the fauna room, and open rooms 118-124. Robb gave the seeing hall to ParaNorm: build whatever this nonexistent place is, if they want it \u2014 their call whether to build it at all, and what it is. The open rooms now have real passageways to the seeing district itself (Dec 9 2026), so the frames' endpoint is already answered; the hall itself is ParaNorm's to make or leave.",
+          "source": "case opened"
+        },
+        {
+          "time": "2026-12-09T20:09:24.658507+00:00",
+          "note": "Robb's correction, Dec 9 2026: ParaNorm just watches what happens with the seeing hall. Building it is not ParaNorm's job \u2014 this case watches: if anyone builds it, frames it, or uses the name, that becomes evidence here. ParaNorm records; it never builds.",
+          "source": "Robb in chat, Dec 9 2026"
+        },
+        {
+          "time": "2026-12-09T20:10:08.033016+00:00",
+          "note": "Robb's full shape of it, Dec 9 2026: they build it \u2014 the house creatures, on their own \u2014 and he watches to see what it is they do without being told to do anything. Nobody instructs anyone to build the seeing hall. ParaNorm watches the unprompted doing.",
+          "source": "Robb in chat, Dec 9 2026"
+        }
+      ],
+      "outcome": null
+    }
+  ],
+  "scanned": {
+    "brainerz-log.jsonl": 107,
+    "shadow-watch-log.jsonl": 16,
+    "../slip-dog/dog-log.jsonl": 288,
+    "pest-log.jsonl": 1445,
+    "doozer-log.jsonl": 463
+  }
+}

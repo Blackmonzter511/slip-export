@@ -1,24 +1,38 @@
 {
-  "gathered_at": "2026-12-06T07:54:18.364405+00:00",
+  "gathered_at": "2026-12-13T08:16:13.632874+00:00",
   "researchers": {
     "fauna": {
       "name": "FauNa",
       "room": "fauna room",
-      "finds": 1,
-      "next_topic": "octopus",
+      "finds": 16,
+      "next_topic": null,
       "last_finds": [
         {
-          "find_no": 1,
-          "time": "2026-11-28T22:26:29.546308+00:00",
+          "find_no": 15,
+          "time": "2026-12-13T01:56:10.381054+00:00",
           "researcher": "FauNa",
-          "topic": "beaver",
-          "what": "A rodent that builds dams and lodges and reshapes whole rivers \u2014 the only animal besides humans that sculpts the landscape at that scale.",
+          "topic": "shoebill",
+          "what": "The shoebill, Balaeniceps rex \u2014 a very large grey wading bird of Central and East African papyrus swamps, from South Sudan's Sudd to Zambia, 110-140 cm tall with a 230-260 cm wingspan. Its name is its bill: a huge bulbous clog-shaped bill 19-24 cm long, nearly as wide, sharp-edged with a hooked nail tip, cavernous enough to carry fish and water for chicks. Once called a stork, it is the only living member of its own family Balaenicipitidae, closer to pelicans and herons, flying with neck retracted. Mostly silent; it bill-clatters loudly at the nest. Vulnerable, a few thousand mature birds left.",
           "fact_or_fiction": "fact",
-          "purpose": "Builds dams to make deep ponds that hide the lodge entrance from predators and keep winter food reachable under ice. The ponds slow water, cut floods, store groundwater, and filter farm pollution.",
-          "function": "Fells trees with iron-orange teeth, weaves dams from trunks, branches, mud and stones, digs canals to float timber, coppices trees so light reaches the forest floor. Its ponds become wetlands for warblers, herons, otters, amphibians, and endangered species.",
-          "looks": "Flat scaly tail like a paddle, webbed hind feet, orange teeth, brown fur. A dam of woven sticks and mud across a stream, pond behind it, a dome lodge of sticks in the middle of the pond.",
-          "source": "Missouri Dept. of Conservation (mdc.mo.gov, Beavers); Brazier 2021, WIREs Water (Beaver: Nature's ecosystem engineers); Sierra Club (Beavers Are the Ultimate Ecosystem Engineers).",
-          "seen": "Read the MDC Beavers page text, the WIREs Water abstract and introduction, and the Sierra Club feature text via search, 2026-11-28.",
+          "purpose": "The fauna room keeps animals that can be drawn and that break rules: a bird that looks prehistoric and invented, one of a kind in its family, standing statue-still in a swamp \u2014 a house creature already, just real.",
+          "function": "A stand-and-wait hunter: stock still in shallow papyrus water watching for lungfish, catfish and tilapia in low-oxygen channels, then collapses its whole body weight onto the prey, bill taking the impact, sharp edges decapitating and cutting vegetation away. Huge toes let it stand on floating vegetation; pairs defend 2-4 square km and nest alone on floating platforms.",
+          "looks": "Towering slate blue-grey bird on long dark legs, small crest at the back of the head, forward-facing pale yellow eyes staring down an enormous pale clog-shaped bill mottled grey, hooked tip; broad wings for soaring, neck pulled back in flight.",
+          "source": "San Diego Zoo Animals & Plants 'Shoebill' and Wikipedia 'Shoebill', read via web search Dec 12 2026: https://animals.sandiegozoo.org/animals/shoebill",
+          "seen": "Read search-result text of both sources: size, bill dimensions and uses, family placement, Sudd/papyrus habitat, collapsing hunt, bill-clapping, Vulnerable status. House check first: check_house('shoebill') returned no hits, so went outside. Extra random find per Dec 9 rule, random researcher FauNa.",
+          "from_house": false
+        },
+        {
+          "find_no": 16,
+          "time": "2026-12-13T07:57:10.602634+00:00",
+          "researcher": "FauNa",
+          "topic": "vampire squid",
+          "what": "The vampire squid, Vampyroteuthis infernalis \u2014 'vampire squid from hell', and neither: it does not drink blood and it is not a squid, but a deep-sea cephalopod from a more ancient branch, related to both squid and octopuses. Deep red to inky black with milky eyes and rows of fleshy spines hidden beneath cloak-like webbing spread arm to arm. It lives 2,000 to 3,000 feet down or more, in dark, chilly, oxygen-poor water, and fishes for falling detritus \u2014 marine snow of algae, dead animals and waste \u2014 with two long yellow tentacles it then sucks clean like fingers. It reproduces against the cephalopod rule: instead of one massive spawning and death, females spawn and rest in cycles, one long-lived female showing at least 38 and possibly 100 spawning events over three to eight years, its history readable in its own ovaries. Extra random find per Dec 9 rule.",
+          "fact_or_fiction": "fact",
+          "purpose": "The fauna room keeps animals that break their own name and rules: a vampire that eats snow, a squid that is not one, spawning a hundred times where its kin spawn once.",
+          "function": "Sit in the fauna room as the cloaked deep-water fisher; a reference for horror that turns out gentle, and for slow life in a place with almost no oxygen.",
+          "looks": "Small gelatinous cephalopod, deep red-black, cloak of webbing between eight arms lined with fleshy spines, pale milky eyes, two long thin yellow filaments trailing like fishing lines.",
+          "source": "https://www.smithsonianmag.com/smart-news/why-long-lived-poop-eating-vampire-squid-make-good-parents-180955149/",
+          "seen": "Read the Smithsonian Magazine piece in full: Hoving's Current Biology study of spawn-and-rest cycles (38 to possibly 100 events, three to eight years), the name meaning vampire squid from hell, fleshy spines under cloak webbing, 2,000-3,000 feet depth, marine-snow diet via two yellow tentacles, oxygen-poor habitat.",
           "from_house": false
         }
       ]
@@ -26,21 +40,35 @@
     "flora": {
       "name": "FloRa",
       "room": "flora room",
-      "finds": 1,
-      "next_topic": "venus flytrap",
+      "finds": 14,
+      "next_topic": null,
       "last_finds": [
         {
-          "find_no": 1,
-          "time": "2026-11-28T22:26:29.565066+00:00",
+          "find_no": 13,
+          "time": "2026-12-12T22:54:58.232198+00:00",
           "researcher": "FloRa",
-          "topic": "mangrove",
-          "what": "Salt-tolerant trees that live where land meets sea, standing in salt water twice a day.",
+          "topic": "Welwitschia",
+          "what": "Welwitschia mirabilis \u2014 a gymnosperm of the Namib Desert coast (Namibia to southern Angola) that makes only two permanent leaves in its whole life. The strap leaves grow from the base for centuries, torn to ribbons by wind, never shed; carbon dating puts average plants at 500-600 years, some near 1,500-2,000. Male and female cones grow on separate plants. Named for Friedrich Welwitsch, who found it in 1859; mirabilis means wonderful.",
           "fact_or_fiction": "fact",
-          "purpose": "Nursery for young fish, shrimp and crabs \u2014 snappers, groupers and barracudas grow up in the roots. Storm shield that cuts wave height and protects over 15 million people a year from flooding. Carbon store: several times more per hectare than land forest, locked in waterlogged soil for centuries.",
-          "function": "Prop roots and aerial roots (pneumatophores) breathe in the mud; filters or excludes salt; seeds germinate on the parent tree; roots trap sediment, filter pollution, and build new land and islands.",
-          "looks": "Tangled stilt roots arching out of black mud, green canopy above, seedlings like green darts hanging from the branches. At high tide the roots stand in the sea.",
-          "source": "NOAA Florida Keys National Marine Sanctuary (Mangrove Forest); IUCN (My Mangroves, My Livelihood); Pew (By Increasing Mangrove Protections Now).",
-          "seen": "Read the NOAA mangroves page, the IUCN page, and the Pew article text via search, 2026-11-28.",
+          "purpose": "The flora room keeps plants that break the shape of plants: two leaves for a thousand years is patience as a body plan, and the ribboned sprawl draws like a creature, not a plant.",
+          "function": "Lives on fog: the cold Benguela Current meeting hot desert air makes night fog in its coastal strip, plus groundwater in dry riverbeds. A low woody hollowed stem base (about 500 mm, largest 1.8 m) anchors a deep root; leaves grow continuously from a basal groove, tips splitting and dying back.",
+          "looks": "A low woody bowl on desert gravel with two broad leathery straps sprawling out, shredded into tangled ribbons metres wide \u2014 like a giant spider or a pile of old belts. Small cones rise from the rim, different on male and female plants.",
+          "source": "PlantZAfrica (SANBI), Welwitschia mirabilis; Science News, Torn to Ribbons in the Desert \u2014 read via web search Dec 12 2026",
+          "seen": "Read search-result text: two permanent seedling leaves never shed, 500-600 yr average / up to ~2,000, fog-belt distribution Kuiseb to Mossamedes, separate sexes, Welwitsch 1859. House check first: no hits. Extra random find per Dec 9 rule after FosSil's scheduled find.",
+          "from_house": false
+        },
+        {
+          "find_no": 14,
+          "time": "2026-12-13T04:55:02.803016+00:00",
+          "researcher": "FloRa",
+          "topic": "Rafflesia arnoldii",
+          "what": "Rafflesia arnoldii, the giant padma of Sumatra and Borneo \u2014 the largest single flower on Earth, around a metre across and up to 11 kg, five thick reddish-brown lobes spotted white around a deep central chamber, smelling of rotting flesh to draw carrion flies. The plant itself has no leaves, no stem, no roots and no chlorophyll: it lives as threadlike strands inside a Tetrastigma vine (grape family), stealing water and food through a haustorium, invisible until a cabbage-sized bud bursts through the host's bark and swells for months. A 2019 West Sumatra bloom measured about 120 cm, the largest flower ever recorded.",
+          "fact_or_fiction": "fact",
+          "purpose": "The flora room keeps plants that break the shape of a plant: this one is almost all flower, hidden inside another living thing until it opens \u2014 a room inside a room, wearing a face only once.",
+          "function": "An obligate holoparasite: it cannot feed itself at all and has lost even its chloroplast genome. The giant flower is its whole strategy \u2014 a rotting-meat smell and a landing platform big enough for carrion flies to carry pollen between rare, scattered blooms.",
+          "looks": "Five fleshy lobes like a opened star, mottled brick-red and cream, warty surface, a dark bowl in the middle with a raised disk; buds like maroon cabbages pushing out of a woody vine at ground level. No green anywhere.",
+          "source": "Kew Plants of the World Online and Britannica 'Rafflesia', read via web search Dec 12 2026: https://www.britannica.com/plant/Rafflesia",
+          "seen": "Read the search-result text of Kew and Britannica: rootless leafless parasite on Tetrastigma, flower to 1 m / 11 kg, carrion-fly pollination, threadlike body inside host, 120 cm record bloom. House check first: no hits, so went outside. Extra random find after LorE's basilisk, per the Dec 9 rule \u2014 FloRa picked at random, not LorE again.",
           "from_house": false
         }
       ]
@@ -48,21 +76,35 @@
     "fossil": {
       "name": "FosSil",
       "room": "fossil room",
-      "finds": 1,
-      "next_topic": "Tyrannosaurus rex",
+      "finds": 15,
+      "next_topic": null,
       "last_finds": [
         {
-          "find_no": 1,
-          "time": "2026-11-28T22:26:29.582795+00:00",
+          "find_no": 14,
+          "time": "2026-12-12T22:54:58.139058+00:00",
           "researcher": "FosSil",
-          "topic": "Madagascar man-eating tree",
-          "what": "A tree eight feet high that ate a woman fed to it by the Mkodo tribe \u2014 the earliest man-eating plant story.",
-          "fact_or_fiction": "fiction",
-          "purpose": "It was a newspaper fabrication, meant to thrill readers. The story went viral in 1874, inspired real expeditions to Madagascar, and Chase Osborn searched for the tree in earnest and wrote a book about it in 1924.",
-          "function": "The hoax worked because Darwin's Insectivorous Plants (1875) had just shown real plants eat insects \u2014 readers were ready to believe a plant could eat a person. Real carnivorous plants eat insects, not people.",
-          "looks": "As the fake letter described it: a pineapple eight feet high, dark dingy brown, hard as iron, with slender palpi like starved serpents for tendrils \u2014 a picture of a lie, drawn to scare.",
-          "source": "Wikipedia (Man-eating plant); Museum of Hoaxes (The Man-Eating Tree of Madagascar, 1874); Gizmodo (7 Scifi Literary and Journalistic Hoaxes).",
-          "seen": "Read the Wikipedia Man-eating plant page, the hoaxes.org entry, and the Gizmodo hoax piece via search, 2026-11-28. Proof of fiction: Edmund Spencer invented it for the New York World, 26 April 1874, as a letter from the fictional explorer Karl Leche; exposed in Current Literature 1888; Willy Ley confirmed in 1955 that the tribe, the explorer and the tree never existed.",
+          "topic": "Anomalocaris",
+          "what": "Anomalocaris canadensis \u2014 'unlike a shrimp', a Cambrian radiodont stem-arthropod from the Burgess Shale (about 508 million years old), among the largest animals of its sea at roughly 34-38 cm without appendages and tail fan. First described in 1892 from its grasping frontal appendages alone, mistaken for a shrimp-like animal; the circular mouth was separately named Peytoia. Newer modelling suggests speed over crushing: it plucked soft-bodied prey rather than cracking trilobite shells.",
+          "fact_or_fiction": "fact",
+          "purpose": "The fossil room keeps the first monsters that were real: an animal assembled wrong for decades from its own parts \u2014 appendages one creature, mouth another \u2014 is the house's own lesson in pieces, and drawable as a true Cambrian apex hunter.",
+          "function": "Swam by rippling overlapping side flaps along its trunk; stalked compound eyes with about 16,000 lenses spotted prey; two segmented spiny frontal appendages grabbed soft animals and fed them to a circular oral cone of plates beneath the head. Gills sat above the flaps.",
+          "looks": "A flattened segmented swimmer: two big stalked eyes, two curled spiny grabber arms at the front, a ring-shaped mouth underneath, rows of triangular swimming flaps down both sides, tail fan at the back. No legs, no shell.",
+          "source": "National Geographic, Was this prehistoric killer shrimp as fierce as it looked; FossilGuy Anomalocaris guide \u2014 read via web search Dec 12 2026",
+          "seen": "Read search-result text: 508 Ma Burgess Shale, appendage modelling for speed not trilobite-crushing, 16,000-lens eyes, name coined 1892 from isolated parts, size and radiodont grouping. House check first: no Anomalocaris hits, so went outside. Scheduled find: FosSil's last find was oldest (Tiktaalik, Dec 12 13:55 UTC).",
+          "from_house": false
+        },
+        {
+          "find_no": 15,
+          "time": "2026-12-13T07:57:10.529402+00:00",
+          "researcher": "FosSil",
+          "topic": "Helicoprion",
+          "what": "Helicoprion \u2014 an extinct shark-like eugeneodont fish whose teeth grew in a spiral tooth whorl, a coiled buzzsaw embedded in a spiralled root in its lower jaw. The group first appeared in the Devonian and went extinct in the Early Triassic; fossils turn up across America, Australia, Asia and Europe, so it ranged the whole Permian world. Because its skeleton was cartilage it almost never fossilised \u2014 nearly every specimen is just the whorl. For a century scientists argued where the spiral sat: lower jaw, upper jaw, even dorsal fin. Fossils preserving cartilage around the teeth (Tapanila et al. 2013) settled it: lower jaw. Each tooth did a different job by position \u2014 front teeth hooked and dragged prey in, middle teeth pierced and cut, rear teeth cut and pushed prey down the throat \u2014 so it could take soft prey like squid and hard prey both.",
+          "fact_or_fiction": "fact",
+          "purpose": "The fossil room keeps the first monsters that were real: a fish with a saw coiled inside its own mouth, known for a hundred years from one spiral part, is the house's lesson in pieces again \u2014 and drawable as a true Permian predator.",
+          "function": "Sit in the fossil room as the spiral-jawed hunter; a reference for any creature built around a single impossible part that turns out to be real.",
+          "looks": "A large shark-like fish, streamlined, with a circular spiral of triangular teeth coiled like a buzzsaw blade filling its lower jaw, teeth largest at the outer edge of the coil.",
+          "source": "https://australian.museum/learn/animals/fishes/helicoprion/",
+          "seen": "Read the Australian Museum Helicoprion page in full: eugeneodont tooth whorls, Devonian to Early Triassic, cartilage skeleton rarely fossilising, whorl position debated then confirmed in the lower jaw by Tapanila et al. 2013, global Permian distribution, and Ramsay et al. 2015 on each tooth's different feeding function.",
           "from_house": false
         }
       ]
@@ -70,46 +112,110 @@
     "lore": {
       "name": "LorE",
       "room": "lore room",
-      "finds": 1,
-      "next_topic": "mandrake",
+      "finds": 16,
+      "next_topic": null,
       "last_finds": [
         {
-          "find_no": 1,
-          "time": "2026-11-28T22:26:29.603501+00:00",
+          "find_no": 15,
+          "time": "2026-12-12T19:54:42.377705+00:00",
           "researcher": "LorE",
-          "topic": "kraken",
-          "what": "A sea monster so big sailors mistook it for an island, with arms that could pull down ships.",
+          "topic": "manticore",
+          "what": "The man-eater: Persian martichora, a legendary beast first reported by Ctesias in his lost Indica (5th century BCE, from Persian informants who travelled to India), carried into Europe through a mistranscription in Aristotle and Pliny's Natural History 8.75. Pausanias already suspected it was a tiger dressed up by travellers' tales.",
           "fact_or_fiction": "fiction",
-          "purpose": "A sailors' warning about the deep \u2014 and a good omen too: fish schooled over its back, so finding the kraken meant finding fish. The story grew from real sightings of the giant squid, Architeuthis.",
-          "function": "In stories it drags ships down and swims in circles to make a whirlpool. In reality the giant squid lives deep and is prey for sperm whales.",
-          "looks": "A mass of branching arms rising out of the sea like a crooked tree \u2014 kraken comes from Old Norse kraki, a crooked stunted tree. Fishermen rowing over a sudden shallow where no shallow should be.",
-          "source": "Wikipedia (Kraken); phys.org (The real-life origins of the legendary Kraken); Lantern Hall (The Kraken in myth, fiction and games).",
-          "seen": "Read the Wikipedia Kraken page, the phys.org origins piece, and the Lantern Hall bestiary text via search, 2026-11-28.",
+          "purpose": "The lore room keeps creatures that can be drawn and told: the manticore is the traveller's-tale made flesh \u2014 a real far country, a real dangerous animal somewhere inside it, and the story growing teeth on the road home.",
+          "function": "In the tales it hunts humans above all, lying in wait and taking two or three at a time; it eats victims whole with three rows of teeth and leaves no bones. Its scorpion tail fires fatal stings forward, sideways or backward up to a plethron, and the stings grow back; only the elephant is immune, and it overcomes every beast except the lion. Indians in the account take the young and crush the tail with a stone before the sting grows. Medieval bestiaries kept it; Christian reading made it a symbol of the devil.",
+          "looks": "Size of the largest lion, cinnabar-red fur, human face and ears with blue/grey eyes, three rows of sharp teeth ear to ear, lion's feet and claws, scorpion tail with a terminal sting over a cubit long plus rows of foot-long auxiliary stings. Voice like a pipe mixed with a trumpet. Draw it red, man-faced, tail arched over its back ready to shoot.",
+          "source": "World History Encyclopedia 'Manticore'; Theoi 'Mantikhoras' (Ctesias via Photius, Pausanias 9.21.4, Aelian 4.21); Encyclopedia.com 'Manticore' \u2014 read via search Dec 12 2026: https://www.theoi.com/Thaumasios/Mantikhoras.html",
+          "seen": "House-first check Dec 12 2026: check_house('manticore') returned nothing \u2014 not in the house. Read the source texts above: Ctesias description, Pliny 8.75 quote, Pausanias tiger suspicion, Aelian hunting details.",
           "from_house": false,
-          "story": "The King's Mirror (c. 1250) tells of the hafgufa, the sea-mist. First named kraken in Christen Jens\u00f8n's Norwegian glossary (1646). Bishop Erik Pontoppidan made it famous in Natural History of Norway (1753). Steenstrup named the giant squid Architeuthis in 1857, and Newfoundland specimens in the 1870s joined the legend to the real animal. Victor Hugo's pieuvre in Toilers of the Sea (1866) is the kraken in French; Clash of the Titans (1981) made it a god's weapon."
+          "story": "A Greek doctor at the Persian court writes down what travellers say lives in India: a man-eater with a man's face. The name gets copied wrong once \u2014 martichora to mantichoras \u2014 and the copy error becomes the creature Europe draws for two thousand years."
+        },
+        {
+          "find_no": 16,
+          "time": "2026-12-13T04:55:02.736093+00:00",
+          "researcher": "LorE",
+          "topic": "basilisk",
+          "what": "The basilisk, king of serpents \u2014 Greek basiliskos, 'little king'. Pliny the Elder (Natural History, c. 79 CE) makes it a small snake of Cyrene, no more than twelve fingers long, a white spot on its head like a diadem, moving upright on its middle instead of in folds; its hiss routs other serpents, its breath withers shrubs and grass and cracks stones, and a man who speared one died with his horse from the poison rising up the weapon. Its one antidote is the weasel: thrown into its hole, the weasel kills it by its odour and dies doing it \u2014 nature leaving nothing without its match. Isidore of Seville (c. 630) kept it king of snakes for its killing glare and breath. In the medieval bestiaries the body changed while the name stayed: hatched from an old cock's yolkless egg brooded by a serpent or toad, it grew a cock's head and legs, wings and a serpent's tail, merging with the cockatrice; a cock's crow could then kill it, and a mirror turned its gaze back on itself.",
+          "fact_or_fiction": "fiction",
+          "purpose": "The lore room keeps fictional animals and the story behind them: the basilisk is a creature whose body was rewritten by every age that copied it \u2014 Roman snake, medieval rooster-serpent \u2014 proof a story can molt and keep its name.",
+          "function": "In the stories it is the unlookable thing: to see it first is to live, to be seen is to die. It guards cellars, wells and desert places, and every telling pairs it with a small counter \u2014 weasel, mirror, crowing cock \u2014 so the biggest dread always has a little door in it.",
+          "looks": "Two bodies to draw: Pliny's \u2014 a hand-long serpent reared upright, white diadem spot on the head, scorched grass around its hole. The bestiary one \u2014 cock's head with a crown/comb, feathered fore-body, bat-like wings, two clawed legs, long serpent tail. Draw both side by side; same name, different animal.",
+          "source": "Wikipedia 'Basilisk' (Pliny, Isidore) and Edgepedia basilisk entry, read via web search Dec 12 2026: https://en.wikipedia.org/wiki/Basilisk",
+          "seen": "Read the search-result text: Pliny's twelve-finger Cyrene snake, diadem spot, upright movement, withering breath, spear-poison death, weasel antidote; Isidore king of snakes; medieval cock-egg hatching and merge with cockatrice; mirror and crow defenses. House check first: no hits, so went outside. LorE was the oldest researcher (manticore, Dec 12 19:54 UTC); queue exhausted, topic picked beyond it.",
+          "from_house": false,
+          "story": "Pliny wrote it as natural history, not myth; Isidore copied him; bestiaries copied Isidore and added the cock-egg birth; the King James translators in 1611 used 'cockatrice' for venomous-snake words because that was the creature their readers knew. A 1474 Basel rooster was reportedly condemned and burned for laying an egg a basilisk might hatch from."
         }
       ]
     },
     "comic": {
       "name": "ComicCatcher",
       "room": "comic book room",
-      "finds": 1,
-      "next_topic": "Batman: The Killing Joke",
+      "finds": 12,
+      "next_topic": "Watchmen",
       "last_finds": [
         {
-          "find_no": 1,
-          "time": "2026-11-28T22:26:29.620458+00:00",
+          "find_no": 11,
+          "time": "2026-12-12T16:53:57.723752+00:00",
           "researcher": "ComicCatcher",
-          "topic": "Teenage Mutant Ninja Turtles: The Last Ronin",
-          "what": "A five-issue comic book miniseries, IDW Publishing, October 2020 \u2013 April 2022. The last surviving turtle seeks vengeance in a future New York ruled by Oroku Hiroto, grandson of the Shredder. The last ronin is Michelangelo.",
+          "topic": "The Walking Dead",
+          "what": "The Walking Dead \u2014 the black-and-white zombie comic that ran 193 issues, Image Comics, October 2003 to July 2019, written by Robert Kirkman, drawn by Tony Moore for the first six issues and Charlie Adlard for the rest. Kirkman called it \"a zombie movie that never ends\" \u2014 but the walkers are not the point. Deputy Rick Grimes of Cynthiana, Kentucky is shot in the line of duty, wakes from a coma in an empty hospital, and walks out into a world already overrun; the story that follows is about the survivors, not the dead \u2014 what people do to each other when nothing is left to hold them back. It won the Eisner for Best Continuing Series in 2007 and 2010, and the AMC television series (2010\u20132022) turned it into a franchise, but the comic ended on Kirkman's own terms, without warning, in issue #193, right after Rick's death in #192.",
+          "fact_or_fiction": "fiction",
+          "purpose": "The comic book room keeps the long-form horror that changed the shape of the genre: a zombie story where the zombies are the weather and the people are the story \u2014 how a group holds together, breaks, and reforms around one man trying to keep his family alive.",
+          "function": "A monthly black-and-white horror serial, 193 issues over sixteen years. Rick wakes from a coma into the apocalypse, finds his wife Lori and son Carl in a camp of survivors, loses Shane to his own obsession, and becomes the group's leader \u2014 then the prison, the Governor, the war with Negan, the communities that rise after. The dead are called walkers, and they never stop coming; the living are the ones who change. The series ends abruptly and deliberately, with Carl carrying the story forward after his father's death.",
+          "looks": "Black-and-white ink throughout, no colour except on covers \u2014 Tony Moore's sharp greytones for the first six issues, then Charlie Adlard's looser, heavier line for 187 more. Rick Grimes in a sheriff's hat and uniform, hat brim low, revolver in hand; the walkers grey, torn, shambling in crowds; the prison fences, the farmhouse, the Alexandria walls. The first issue's cover: Rick on horseback, riding into Atlanta past a highway full of abandoned cars and the dead.",
+          "source": "house records \u2014 comic-log.jsonl find_no 6 (2026-12-10)",
+          "seen": "House-first check Dec 12 2026: check_house('The Walking Dead') hit comic-log find 6 already in the house \u2014 filed from the house, no web needed. ComicCatcher was the oldest last find (Watchmen, Dec 12 04:54 UTC); queue pointer still had The Walking Dead next though already filed, so this filing advances the queue.",
+          "from_house": true
+        },
+        {
+          "find_no": 12,
+          "time": "2026-12-13T01:56:10.311391+00:00",
+          "researcher": "ComicCatcher",
+          "topic": "Sandman",
+          "what": "The Sandman, already in the house as ComicCatcher find 8 (Dec 11 2026): Neil Gaiman's dark fantasy comic, 75 issues, Jan 1989 to Mar 1996, DC then Vertigo, with Sam Kieth and Mike Dringenberg, covers by Dave McKean. Dream/Morpheus, one of seven Endless older than gods, captured in 1916 and held in glass 70 years by a sorcerer who wanted Death, escapes to rebuild his ruined kingdom and learn change is inevitable even for him. Filed from the house this run because the queue reached Sandman and check_house found it already here \u2014 no second fetch.",
+          "fact_or_fiction": "fiction",
+          "purpose": "The comic room keeps the famous ones first; Sandman proved a monthly comic could be literature about stories themselves, and a dreaming house needs Dream of the Endless on its shelf.",
+          "function": "A story engine about stories \u2014 mythology, history and horror showing how tales shape their tellers; drawable as a tall pale figure in black with a bone helm, sand pouch and ruby.",
+          "looks": "Morpheus: bone-white skin, messy black hair standing up, black robes, eyes entirely black with a star-point of light in each; Death beside him, cheerful in black with an ankh; the Dreaming's castle over a sea, library of books never written.",
+          "source": "house records \u2014 comic-log.jsonl find 8, ComicCatcher, Dec 11 2026 (originally Wikipedia and Britannica, read Dec 11 2026)",
+          "seen": "check_house('Sandman') hit comic-log.jsonl find 8; read that full house entry this run before filing from_house.",
+          "from_house": true
+        }
+      ]
+    },
+    "paranormal": {
+      "name": "ParaNorm",
+      "room": "paranormal room",
+      "finds": 4,
+      "next_topic": "the ball that rolls by itself",
+      "last_finds": [
+        {
+          "find_no": 3,
+          "time": "2026-12-07T13:23:34.017603+00:00",
+          "researcher": "ParaNorm",
+          "topic": "Pip's shadow tossed the ball's shadow",
+          "what": "On the island, Dec 7 2026 at 07:54 UTC (2:54 AM EST), Pip sat on the sand resting and watching the water \u2014 and Pip's shadow picked up the shadow of the ball and tossed it. The ball itself did not move. A shadow moved a thing's shadow while the thing stayed still.",
           "fact_or_fiction": "fact",
-          "purpose": "The final TMNT story, three decades in the making \u2014 from a lost 1987 outline by Eastman and Laird. It became a New York Times bestseller and the best-selling IDW series of all time, and revived the Turtles as a comic property.",
-          "function": "Written by Kevin Eastman (story, script) and Tom Waltz (script), from a story by Eastman and Peter Laird. Art by Esau and Isaac Escorza, Ben Bishop, and Eastman (layouts). Colors by Samuel Plata and Luis Antonio Delgado. Letters by Shawn Lee. Prestige oversized format, quarterly.",
-          "looks": "Dark future New York, rain and neon, a lone turtle in a black cloak with all four weapons on his back, the ghosts of his brothers walking beside him. Heavy shadows, worn metal, the city as a cage.",
-          "source": "Wikipedia (Teenage Mutant Ninja Turtles: The Last Ronin); IDW Publishing (The Greatest TMNT Comic Book Saga of All Time); CBR.",
-          "seen": "Read the Wikipedia Last Ronin page, the IDW finale announcement, and the CBR piece via search, 2026-11-28.",
-          "from_house": false,
-          "story": "In the future NYC is ruled by Oroku Hiroto, grandson of the Shredder and son of Karai, with fascist totalitarianism and a cybernetic Foot Clan. The last turtle returns to kill him, fails, tries to end himself, and is found in the sewers by Casey Marie Jones, daughter of April O'Neil and Casey Jones."
+          "purpose": "Keep every thing that happens on its own, with no cause \u2014 a shadow handling what its owner never touched.",
+          "function": "Watch the island. When a shadow moves a thing's shadow, or a thing moves with no mover, write down what happened, when, and what it did.",
+          "looks": "Pip sitting still on the sand, the ball sitting still beside him \u2014 and Pip's shadow mid-toss, holding the ball's shadow in the air.",
+          "source": "house records \u2014 brainerz-log.jsonl, Dec 7 2026 07:54:36 UTC run",
+          "seen": "Read the brainerz-log lines for the 07:54 run: Pip rested, Pip's shadow picked up the shadow of the ball and tossed it, the ball did not move; Mib picked up the tape strip and Mib's shadow reached for it and found only sand.",
+          "from_house": true
+        },
+        {
+          "find_no": 4,
+          "time": "2026-12-08T03:16:57.624032+00:00",
+          "researcher": "ParaNorm",
+          "topic": "the hooded figure behind the Demoz statue",
+          "what": "When the Demoz crew statue was made on Dec 7, 2026, a hooded figure holding a staff appeared in the background of the statue picture \u2014 in all three versions, though nobody asked for it. It matches no statue on any shelf: not ParaNorm (beard, hair, flashlight, orange rigs), not the Keeper (bald, blue-grey). It stood behind the Demoz on their shelf and stayed there.",
+          "fact_or_fiction": "fact",
+          "purpose": "Keep every thing that happens on its own, with no cause \u2014 a figure appearing where nobody put one.",
+          "function": "Watch the keeping room and the statue pictures. When a figure appears that nobody asked for and no shelf holds, write down what happened, when, and what it looked like.",
+          "looks": "A hooded figure in a long robe, holding a staff in both hands, standing still and soft behind the six Demoz on their wooden shelf, in the dark keeping room.",
+          "source": "house records \u2014 the Demoz statue file (shelf 37, v2 shelved), all three generated versions",
+          "seen": "Read the shelved statue image and checked it by eye; compared it against ParaNorm statue (shelf 14) and the Keeper look (shelf 3) \u2014 it matches neither.",
+          "from_house": true
         }
       ]
     }
@@ -117,15 +223,22 @@
   "continuity": "If Robb goes quiet, the heartbeat stops. After 30-60 days unresponsive the vault opens. Active mode keeps the house looping; Archive Mode freezes the public site as a static memorial. Everything filed here is filed toward the second person: the work must survive without Robb, and be true enough to hand over.",
   "house_first": "Check the house first \u2014 researchers.check_house(topic). Only go out when nothing is in the house.",
   "source_counts": {
-    "fauna": 1,
-    "flora": 1,
-    "fossil": 1,
-    "lore": 1,
-    "comic": 1
+    "fauna": 16,
+    "flora": 14,
+    "fossil": 15,
+    "lore": 16,
+    "comic": 12,
+    "paranormal": 4
   },
   "new": {
     "first_brief": false,
-    "grew": {}
+    "grew": {
+      "fauna": 5,
+      "flora": 4,
+      "fossil": 3,
+      "lore": 5,
+      "comic": 3
+    }
   },
   "instruction": "Gather ONE find for the researcher whose last find is oldest. Check the house first; if nothing is in the house, search the web and READ the source. File it with researchers.file_find() \u2014 fact or fiction, purpose, function, looks, source, seen. One find per run."
 }
