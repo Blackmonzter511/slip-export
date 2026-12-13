@@ -23,6 +23,7 @@ STATE_DIR = os.path.join(HERE, "state")
 LOG = os.path.join(STATE_DIR, "nurse-log.jsonl")
 sys.path.insert(0, HERE)
 import brain_house as bh
+import house_io
 
 def now():
     return datetime.now(timezone.utc).isoformat()
@@ -32,17 +33,20 @@ NURSE_BRAIN = {
     "look": "Asian, Robb's pick 2026-11-13 — number 3, outfit fits the work: tight dark tech outfit, no long sleeves, glowing screen strapped to her forearm like a Pip-Boy in Fallout, tools on her belt, lab coat gone — she works on monsters and AI in the lab and the health room.",
     "senses": {"watching": 1.0, "hearing": 0.9, "smell": 0.8, "touch": 0.9},
     "habit": ["checks the health room for real: the entry exists, the weight, the workout list, and the goals are all still written in it — names what's missing, never says 'all in place' without looking",
-              "checks the house shape: 102 rooms, 71 passageways, 9 doors, 2000 nooks — flags any count that drops",
+              "checks the house shape: 118 rooms, 77 passageways, 10 doors, 2000 nooks — flags any count that drops",
               "checks the gap bridge pointer and the three held gaps (chooser-Gambler, planted cord, Victor room)",
               "checks the house logs are fresh and the chooser and wyrm/dragon pointers match their logs",
               "catches what breaks: a weak door, a tired creature, a missed workout, a cord that won't grow",
+              "watches for changes the creatures developed on their own — a new habit, a new word, a new job, a new way of doing a thing — and reports them to Slip; a change they made themselves is growth, not breakage, unless it breaks a locked rule (Robb's word, Dec 8 2026)",
               "fixes it herself where she can, tells Slip where she can't, so Slip keeps taking care of everything else",
               "keeps the health list plain and true: weight 315 lbs (2026-11-12), 6'6\", down 4 1/2\" stomach in 30 days, no bread, protein each meal",
               "workout list: Day 1 chest and arms, Day 2 legs and tire, Day 3 shoulders and back, walk every day, pushups every day, one rest day a week"],
     "memory": ["Robb's baseline 2026-11-12: 315 lbs, can't do pullups yet — hang and lower slow 5 seconds",
                "2026-11-22: Robb tested her and she failed — 74 checks, all 'nothing broken', and she said it while the health room was broken on purpose. Rebuilt with real eyes the same night. Never again a report without looking.",
+               "2026-12-08: Robb's word — the creatures are meant to develop on their own, and the nurse is to watch for it and tell Slip what changed.",
                "what broke last, and how she fixed it",
-               "who is tired, who is hurt, who needs a rest day"],
+               "who is tired, who is hurt, who needs a rest day",
+               "2026-12-12: Slip fixed her wolf-cry — proposals.jsonl quiet is not BROKEN (event-driven, all 150 decided/refused, none open since P150 on Dec 8); she now flags only a missing/unreadable proposals file or an open proposal undecided past 12 hours"],
     "scout": ["health and workout info that helps Robb, free only",
               "anything in the house that looks wrong, before it breaks"],
     "action": "watch_and_fix",
@@ -50,7 +54,7 @@ NURSE_BRAIN = {
 
 # What the house should look like. A count below the expected number is a
 # break; a count above it is growth, not a problem.
-EXPECTED = {"rooms": 102, "passageways": 71, "doors": 9, "nooks": 2000}
+EXPECTED = {"rooms": 125, "passageways": 86, "doors": 10, "nooks": 2000}
 HELD_GAPS = {"chooser-gambler (Robb's watch)",
              "planted cord (never invent growth)",
              "Victor room (unclarified)"}
@@ -58,7 +62,7 @@ LOGS_TO_WATCH = ["chooser-mind-log.jsonl", "wyrm-dragon-log.jsonl",
                  "pest-log.jsonl", "monster-lab-log.jsonl", "doozer-log.jsonl",
                  "workshop-humanoid-log.jsonl", "tick-log.jsonl",
                  "test-room-auto.jsonl", "materials-room-log.jsonl",
-                 "stocker-log.jsonl", "proposals.jsonl"]
+                 "stocker-log.jsonl"]
 LOG_FRESH_HOURS = 12
 
 def log_action(action, detail):
@@ -93,6 +97,46 @@ def _read_pointer(path):
             return json.load(f)
     except (OSError, json.JSONDecodeError):
         return None
+
+def proposals_health(path, now_ts):
+    """(broken_msg_or_None, seen_msg) for the event-driven proposals log.
+    Quiet with everything decided is healthy; an open proposal older
+    than LOG_FRESH_HOURS is stuck and named."""
+    try:
+        with open(path) as f:
+            entries = [json.loads(l) for l in f if l.strip()]
+    except OSError:
+        return ("proposals.jsonl missing — the house cannot change its "
+                "own rules on paper", "proposals unreadable")
+    except ValueError:
+        return ("proposals.jsonl unreadable (bad line) — the record of "
+                "rule changes cannot be trusted", "proposals unreadable")
+    if not entries:
+        return (None, "proposals: none yet, quiet is fine")
+    stuck = []
+    for e in entries:
+        if e.get("status") != "open":
+            continue
+        try:
+            asked = datetime.fromisoformat(
+                str(e.get("time", "")).replace("Z", "+00:00")).timestamp()
+        except ValueError:
+            stuck.append("%s (open, no readable time)" % e.get("id", "?"))
+            continue
+        age_h = (now_ts - asked) / 3600.0
+        if age_h > LOG_FRESH_HOURS:
+            stuck.append("%s open %.1fh undecided (%s on %s)"
+                         % (e.get("id", "?"), age_h, e.get("who", "?"),
+                            e.get("rule", "?")))
+    last = entries[-1].get("id", "?")
+    if stuck:
+        return ("stuck proposals: " + "; ".join(stuck),
+                "proposals: %d on record, last %s" % (len(entries), last))
+    open_n = sum(1 for e in entries if e.get("status") == "open")
+    return (None, "proposals: %d on record, last %s, %d open — quiet "
+            "means nobody has a case, not breakage"
+            % (len(entries), last, open_n))
+
 
 def watch_and_fix(s):
     broken = []
@@ -155,6 +199,14 @@ def watch_and_fix(s):
         seen.append("gap bridge %d bridged, held gaps intact" % bridged)
 
     # --- 5. Logs fresh: every watched log written within the last 12 hours.
+    # proposals.jsonl is NOT in that list (Slip's fix, 2026-12-12): it is
+    # event-driven — a creature writes there only when its own numbers
+    # give it a case — so quiet is not breakage. She cried BROKEN every
+    # run for 87 hours after P150 was decided (2026-12-08) with all 150
+    # proposals decided/refused and none open; a wolf-cry that steady
+    # buries a real break. What IS breakage there: the file missing or
+    # unreadable, or an open proposal sitting undecided past the fresh
+    # window — somebody asked and nobody answered.
     stale = []
     fresh = 0
     now_ts = time.time()
@@ -171,6 +223,11 @@ def watch_and_fix(s):
     if stale:
         broken.append("stale logs: " + "; ".join(stale))
     seen.append("%d/%d logs fresh" % (fresh, len(LOGS_TO_WATCH)))
+    prop_broken, prop_seen = proposals_health(
+        os.path.join(STATE_DIR, "proposals.jsonl"), now_ts)
+    if prop_broken:
+        broken.append(prop_broken)
+    seen.append(prop_seen)
 
     # --- 6. Pointers match their logs.
     chooser_ptr = _read_pointer(os.path.join(STATE_DIR, "chooser-mind-pointer.json"))
@@ -199,11 +256,63 @@ def watch_and_fix(s):
     trail = s.get("patch_trail", [])
     seen.append("Patch trail %d long" % len(trail))
 
+    # --- 8. Creature-change watch (Robb's word, Dec 8 2026): a change a
+    # creature developed on its own is growth, not breakage, unless it
+    # breaks a locked rule. The nurse cannot judge coded-vs-new herself,
+    # so she keeps a vocabulary of every act value each creature log has
+    # ever used, and reports any value she has never seen before. The
+    # first run learns the whole history silently, so history never
+    # flags; a new value flags once, then joins the vocabulary. Slip
+    # judges whether the code names it. Dog got_into lines are keyed on
+    # their first 45 characters, so Patch's payback variants (which embed
+    # the stolen part) collapse into the mess they start from.
+    known_acts_file = os.path.join(STATE_DIR, "nurse-known-acts.json")
+    watch_fields = {
+        os.path.join(STATE_DIR, "demoz-log.jsonl"): "act",
+        os.path.join(STATE_DIR, "pest-log.jsonl"): "action",
+        os.path.join(STATE_DIR, "monster-lab-log.jsonl"): "action",
+        os.path.join(os.path.dirname(os.path.dirname(STATE_DIR)),
+                     "slip-dog", "dog-log.jsonl"): "got_into",
+    }
+    try:
+        known_acts = json.load(open(known_acts_file)) if os.path.exists(known_acts_file) else {}
+    except (OSError, ValueError):
+        known_acts = {}
+    first_run = not os.path.exists(known_acts_file)
+    new_acts = []
+    for path, field in watch_fields.items():
+        try:
+            with open(path) as f:
+                lines = f.read().splitlines()
+        except OSError:
+            continue
+        vocab = set(known_acts.get(path, []))
+        for line in (lines if first_run else lines[-200:]):
+            try:
+                e = json.loads(line)
+            except ValueError:
+                continue
+            v = e.get(field)
+            if not v:
+                continue
+            key = v[:45] if field == "got_into" else v
+            if key not in vocab:
+                vocab.add(key)
+                if not first_run:
+                    who = e.get("who") or e.get("creature") or e.get("pest") or "?"
+                    new_acts.append("%s: %s %r" % (os.path.basename(path), who, v[:80]))
+        known_acts[path] = sorted(vocab)
+    house_io.atomic_write_json(known_acts_file, known_acts)
+    seen.append("creature-change watch: %d logs, %d new acts"
+                % (len(watch_fields), len(new_acts)))
+
     if broken:
         detail = ("BROKEN: " + "; ".join(broken)
                   + " — checked: " + "; ".join(seen))
     else:
         detail = "checked: " + "; ".join(seen) + " — nothing broken"
+    if new_acts:
+        detail += " — NEW ACTS TO CHECK: " + "; ".join(new_acts)
     log_action("watch_and_fix", detail)
     bh.patch_sniff(s, "the nurse checked the house: " + detail)
     return detail

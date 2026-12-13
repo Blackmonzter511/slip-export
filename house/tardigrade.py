@@ -18,7 +18,10 @@ it. It holds the road instead of hiding from it.
 Robb's rule, 2026-11-16: they are FAST. Real water bears crawl; the house
 pack runs two roads per loop run while everyone else runs one.
 """
-import json, os, datetime
+import json, os, sys, datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import house_io
 
 PACK_SIZE = 5
 PACK_SPEED = 2  # roads per loop run, while every other walker runs one
@@ -82,7 +85,7 @@ def remember(target, walker):
     p["position"] = b if p.get("position") == a else a
     p["walked"].append(target)
     p["count"] = p.get("count", 0) + 1
-    json.dump(p, open(POINTER, "w"), indent=2)
+    house_io.atomic_write_json(POINTER, p)
     # Eyes (Robb, 2026-11-22): count the roads still unwalked, for real.
     st = json.load(open(STATE))
     bridged = []
@@ -96,6 +99,55 @@ def remember(target, walker):
                             "unused_roads_left": len(unused)}) + "\n")
     return p["position"]
 
+def walk_own_path():
+    """Patrol the pack's own network (Robb, 2026-12-09): waterbears
+    travel different paths — NOT the wall voids the mouse and the crews
+    use, NOT the halls. Their network is the passageway roads they
+    claimed by walking, the gaps between rooms, kept in state as
+    tardigrade_paths, separate from wall_voids. With no unused roads
+    left, they patrol their own network on rotation, two roads a run
+    (PACK_SPEED — they are fast), and log each walk. The defense stands
+    as before: a road through a hostile place gets the living chain and
+    the trip-line, and the job of guarding the unused roads stands —
+    a new unused road still goes through choose(), not this patrol."""
+    p = load_pointer()
+    network = p.get("walked", [])
+    if not network:
+        return None, "the pack has claimed no roads yet"
+    idx = p.get("path_index", 0)
+    walked = []
+    for _ in range(PACK_SPEED):
+        road = network[idx % len(network)]
+        idx += 1
+        a, b = road.split("==")
+        p["position"] = b if p.get("position") == a else a
+        p["count"] = p.get("count", 0) + 1
+        defense = defend(road)
+        with open(LOG, "a") as f:
+            f.write(json.dumps({"at": now(), "road": road,
+                                "walker": "the tardigrade pack",
+                                "path": "tardigrade path",
+                                "network": "tardigrade paths",
+                                "now_standing": p["position"],
+                                "defense": defense}) + "\n")
+        st = json.load(open(STATE))
+        tp = st.setdefault("tardigrade_paths", {})
+        rec = tp.setdefault(road, {"walks": 0, "last_walked": None})
+        rec["walks"] += 1
+        rec["last_walked"] = now()
+        house_io.atomic_write_json(STATE, st)
+        walked.append(road)
+    p["path_index"] = idx
+    house_io.atomic_write_json(POINTER, p)
+    return walked, "patrolled its own network"
+
 if __name__ == "__main__":
     t, why = choose()
-    print(f"pick: {t} — {why}" if t else f"pick: none — {why}")
+    if t:
+        print(f"pick: {t} — {why}")
+    else:
+        walked, why2 = walk_own_path()
+        if walked:
+            print(f"patrol: {', '.join(walked)} — {why2}")
+        else:
+            print(f"pick: none — {why}; patrol: none — {why2}")

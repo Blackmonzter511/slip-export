@@ -19,12 +19,13 @@ How it works:
   the three rooms are its home.
 - It does not decide for Robb. It works, and Robb watches what it makes.
 """
-import json, os
+import json, os, random
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state")
 LOG = os.path.join(STATE, "workshop-humanoid-log.jsonl")
+DEMOZ_STATE = os.path.join(STATE, "demoz-state.json")
 
 
 # The workshop humanoid's brain — Robb's rule, 2026-11-15:
@@ -46,7 +47,7 @@ TWO_HUMANOIDS = {
 WORKSHOP_HUMANOID_BRAIN = {
     "senses": "hands first — touch, grip, torque; eyes second — reading manuals, seeing what is broken; ears third — the sound of a tool working right",
     "memory": "remembers every manual it has read, every tool it has sorted, everything it has built or mended",
-    "task": "tend the manuals room, the workshop, and the DIY room — read the manuals, keep the tools, build and mend things with its own hands",
+    "task": "tend the manuals room, the workshop, and the DIY room — read the manuals, keep the tools, build and mend things with its own hands. Standing task (Robb, Dec 9, 2026): OrE also adds futuristic and sci-fi type blueprints and designs to the manuals room — modified things, real and fiction, found outside and read, not invented. They feed what gets built in the house, mostly by the Demoz and Grindoz.",
     "function": "the hands of the house: what Slip thinks, it makes",
     "action": "read, sort, build, mend, log the work, do it again",
 }
@@ -54,9 +55,11 @@ WORKSHOP_HUMANOID_BRAIN = {
 def now():
     return datetime.now(timezone.utc).isoformat()
 
-def log_work(what, used, changed):
+def log_work(what, used, changed, extra=None):
     entry = {"time": now(), "who": "GreY and OrE", "what": what,
              "used": used, "changed": changed}
+    if extra:
+        entry.update(extra)
     with open(LOG, "a") as f:
         f.write(json.dumps(entry) + "\n")
     print(json.dumps(entry, indent=2))
@@ -91,6 +94,31 @@ if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "tended the workshop"
     used = sys.argv[2] if len(sys.argv) > 2 else "its own hands"
     changed = sys.argv[3] if len(sys.argv) > 3 else "workshop tended"
+    # GreY takes back (Robb, 2026-12-07): the Demoz steal tools, so time
+    # to time GreY goes to the dark nooks and takes one back. He reads
+    # their tally, picks a tool-ish thing, and puts it back in the
+    # workshop. The Demoz drop it from their tally when they read this
+    # log — same pattern as the Grindoz raid.
+    take_back = None
+    if os.path.exists(DEMOZ_STATE) and random.random() < 0.30:
+        with open(DEMOZ_STATE) as f:
+            taken = json.load(f).get("taken", {})
+        toolish = [k for k in taken
+                   if any(w in k for w in ("tool", "wrench", "bolt",
+                                           "wheel", "blade", "hook",
+                                           "hammer", "track"))]
+        if toolish:
+            part = random.choice(toolish)
+        elif taken:
+            part = random.choice(list(taken.keys()))
+        else:
+            part = None
+        if part:
+            take_back = {"part": part, "time": now(), "who": "GreY"}
+            what = ("went to the dark nooks and took back %s from the Demoz"
+                    % part)
+            used = "his own hands"
+            changed = "tool back in the workshop"
     used = used + ("; GreY fetched 2 bolts for latch work (stock %d left)"
                    % grey_fetch["stock_after"] if grey_fetch["ok"]
                    else "; GreY could not fetch bolts — stock empty")
@@ -117,4 +145,5 @@ if __name__ == "__main__":
                 proposals.second("GreY", p["id"])
     except Exception as exc:
         print("second check failed: %s" % exc)
-    log_work(what, used, changed)
+    log_work(what, used, changed,
+             {"take_back": take_back} if take_back else None)

@@ -85,17 +85,29 @@ WATCHED_DIRS = [
 # the thinking parts so the backstop runs just decide.)
 STEPS = [
     ("gap_bridge", os.path.join(BASE, "gap_bridge.py"), []),
+    ("tardigrade", os.path.join(BASE, "tardigrade.py"), []),
     ("doozer", os.path.join(BASE, "doozer.py"), []),
+    ("demoz", os.path.join(BASE, "demoz.py"), []),
+    ("mounts", os.path.join(BASE, "mounts.py"), []),
     ("pest_brains", os.path.join(BASE, "pest_brains.py"), []),
     ("brainerz", os.path.join(BASE, "brainerz.py"), []),
+    ("shadow_watch", os.path.join(BASE, "shadow_watch.py"), []),
+    ("paranorm_cases", os.path.join(BASE, "paranorm_cases.py"), []),
+    ("ravens", os.path.join(BASE, "ravens.py"), []),
+    ("ember", os.path.join(BASE, "ember.py"), []),
+    ("loose_things", os.path.join(BASE, "loose_things.py"), []),
     ("monster_lab", os.path.join(BASE, "monster_lab.py"), []),
     ("nurse", os.path.join(BASE, "nurse.py"), []),
+    ("fit", os.path.join(BASE, "fit.py"), []),
     ("workshop_humanoid", os.path.join(BASE, "workshop_humanoid.py"), []),
     ("stocker", os.path.join(BASE, "stocker.py"), []),
+    ("scrapz", os.path.join(BASE, "scrapz.py"), []),
+    ("crash_dummy", os.path.join(BASE, "crash_dummy.py"), []),
     ("dog", os.path.join(HOME, "workspace", "muse-notes", "slip-dog", "dog.py"), []),
     ("test_room_auto", os.path.join(BASE, "test_room_auto.py"), []),
     ("final_keeper", os.path.join(BASE, "final_keeper.py"), []),
     ("briefs", os.path.join(BASE, "briefs.py"), []),
+    ("bookworm", os.path.join(BASE, "bookworm.py"), []),
 ]
 
 # Stdout markers that mean "this step had nothing to do."
@@ -142,8 +154,13 @@ def load_tick_state():
     try:
         with open(TICK_STATE) as f:
             st = json.load(f)
-        # keep the rotation in step with the code if steps change
-        st.setdefault("rotation", [s[0] for s in STEPS])
+        # keep the rotation in step with the code if steps change:
+        # append any step the code knows that the stored rotation lacks,
+        # in STEPS order, so a new step joins the rotation on the next tick.
+        rot = st.setdefault("rotation", [s[0] for s in STEPS])
+        for s in STEPS:
+            if s[0] not in rot:
+                rot.append(s[0])
         return st
     except (OSError, ValueError):
         return default_tick_state()

@@ -65,7 +65,7 @@ def firefly_act(item_title):
         rooms = list(st.get("small_rooms", {}).keys())
     except Exception:
         rooms = []
-    real_rooms = [r for r in CARRIER_ROOMS if any(k.lower().startswith(r) for k in rooms)] or CARRIER_ROOMS
+    real_rooms = [r for r in CARRIER_ROOMS if any(r in k.lower() for k in rooms)] or CARRIER_ROOMS
     room = _r.choice(real_rooms)
     entry = {
         "time": datetime.datetime.now(datetime.timezone.utc).isoformat(),

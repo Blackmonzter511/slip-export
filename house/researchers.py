@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""researchers.py — the brain for Robb's five cyborg researchers.
+"""researchers.py — the brain for Robb's six cyborg researchers.
 
 Robb, 2026-11-28: five rooms, five researchers, and the work is like
 everything else in the house — go out, find info, file it, SEE it, and
@@ -8,6 +8,13 @@ And the finds are good stuff coming into the house: things to draw, to
 make posters or whatever from. And if it is in the house already, don't
 go looking — we have it already. The comic room came last the same
 evening: we do comics all the time, so it gets a fetcher too.
+
+Robb, 2026-12-06: a sixth, and this one's different — a paranormal
+investigator for the things that happen on their own, with no cause:
+the shadow that barked back, the ball that rolls by itself. He keeps
+all of them. Look locked from Robb's pick, Dec 6: hooded longcoat,
+half-face implant, glowing blue ocular, glowing orange forearm rigs,
+flashlight in hand — image at imagine_media/paranormal-researcher-locked.webp.
 
 Each researcher has, just like everything else:
   brain  — this script: topic queues, logs, pointer, the check-house rule
@@ -29,7 +36,8 @@ The loop (same shape as wyrm/dragon and the firefly):
      so the 3-hour backstop run just gathers.
 
 Logs: state/fauna-log.jsonl, state/flora-log.jsonl,
-      state/fossil-log.jsonl, state/lore-log.jsonl
+      state/fossil-log.jsonl, state/lore-log.jsonl,
+      state/comic-log.jsonl, state/paranormal-log.jsonl
 Pointer: state/researchers-pointer.json
 
 CLI:
@@ -178,6 +186,45 @@ RESEARCHERS = {
             "Hellboy: Seed of Destruction",
             "Ghost Rider", "Lobo", "Lady Death",
             "The Walking Dead", "Sandman", "Watchmen", "Spawn",
+        ],
+    },
+    "paranormal": {
+        "name": "ParaNorm",
+        "room": "paranormal room",
+        "room_no": 117,
+        "district": "dreaming",
+        "log": "paranormal-log.jsonl",
+        "mandate": "things that happen on their own, with no cause "
+        "anyone can find — shadows that answer back, balls that roll "
+        "by themselves, things that move when nothing moved them",
+        "look": "Dead pale, hooded longcoat, half-face implant with a "
+        "glowing blue ocular, glowing orange forearm rigs, flashlight "
+        "in one hand, badge on the belt, CON-06 patch on the shoulder. "
+        "Look locked from Robb's pick, Dec 6, 2026.",
+        "purpose": "Keep every thing that happens on its own, with no "
+        "cause — starting with the house's own. The shadow that barked "
+        "back is the first case.",
+        "function": "Watch the house first — the paper sea, the low "
+        "light room, the island, anywhere a thing answers or moves "
+        "with no mover. Write down what happened, when, and what it "
+        "did. Only if it is not in the house, go out and read a real "
+        "source about an unexplained happening. File what it was, "
+        "whether the claim is fact or fiction, its purpose, its "
+        "function, and what it looks like so it can be drawn.",
+        "eyes": "Reads the source text, never a headline alone. "
+        "Records what was read in `seen`. House happenings are filed "
+        "from the house's own logs, never from memory alone.",
+        "queue": [
+            "the shadow that barked back",
+            "the ball that rolls by itself",
+            "shadows that move when the dog moves",
+            "the BrainerZ shadows",
+            "spontaneous human combustion",
+            "ball lightning",
+            "the Taos Hum",
+            "the Max Headroom broadcast intrusion",
+            "the Wow! signal",
+            "the Mary Celeste",
         ],
     },
 }

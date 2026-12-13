@@ -13,7 +13,7 @@ like itself, and brings it back to the lab to build from.
 Brains are Patch-shaped, like pest_brains.py: senses first, then habit,
 memory, scout, action. Each creature scouts on its own.
 """
-import json, os, sys
+import json, os, random, sys
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,6 +21,7 @@ STATE = os.path.join(HERE, "state", "state.json")
 LOG = os.path.join(HERE, "state", "monster-lab-log.jsonl")
 sys.path.insert(0, HERE)
 import brain_house as bh
+import house_io
 
 def now():
     return datetime.now(timezone.utc).isoformat()
@@ -129,6 +130,12 @@ ROBB_UPLOADS = {
     "uploaded lab multi-arm": {"file": "4937_8_qmo8.webp", "senses": {"touch": 1.0, "dark": 0.9}, "habit": ["many arms, surgical tools for hands, low in the lab, mouth wide open"], "scout": ["multi-arm horror, lab monsters"], "action": "pull_from_walls"},
 }
 
+# Every brain in the lab, lab creatures and Robb's uploads together —
+# the uploads act on their own brains too (audit fix, Dec 8 2026: they
+# were defined but main() only looped CREATURE_BRAINS, so they never acted).
+ALL_BRAINS = {**CREATURE_BRAINS, **ROBB_UPLOADS}
+
+
 def make_monster(parent_a, parent_b, name, trait):
     # Monsters making monsters — Robb, 2026-11-13. Two lab creatures cross
     # their traits and a new one is built in the lab, with its own brain.
@@ -137,14 +144,14 @@ def make_monster(parent_a, parent_b, name, trait):
     return name
 
 def scout(creature):
-    b = CREATURE_BRAINS[creature]
+    b = ALL_BRAINS[creature]
     log_action(creature, "scout_out",
                f"went out like a firefly, looking for {', '.join(b['scout'])} — internet, games, books, everything — "
                "to bring back looks, habits, and ideas to build from in the lab")
     return f"{creature} scouted out"
 
 def act(creature):
-    b = CREATURE_BRAINS[creature]
+    b = ALL_BRAINS[creature]
     log_action(creature, b["action"],
                f"moved in 3D in the lab, not flat — {', '.join(b['habit'][:2])}")
     return b["action"]
@@ -170,14 +177,60 @@ def main():
     eyes_detail = ("lab room %s; Robb's uploads %d/%d on disk%s; %d creatures acting"
                    % ("there" if lab_room else "MISSING", uploads_found, len(ROBB_UPLOADS),
                       (" — missing: " + ", ".join(uploads_missing)) if uploads_missing else "",
-                      len(CREATURE_BRAINS)))
+                      len(ALL_BRAINS)))
     log_action("monster lab", "eyes_check", eyes_detail)
-    for creature in CREATURE_BRAINS:
+    for creature in ALL_BRAINS:
         scout(creature)
         act(creature)
-        bh.patch_sniff(s, f"monster lab: {creature} acted on its own brain: {CREATURE_BRAINS[creature]['action']}")
+        bh.patch_sniff(s, f"monster lab: {creature} acted on its own brain: {ALL_BRAINS[creature]['action']}")
+    # Pushback (Robb, 2026-12-08): everything affects everything — the
+    # monsters get annoyed back. A monster kicks one of the crews'
+    # little cars and breaks it, or steps on it. The crews have to
+    # rebuild, or steal more parts. A broken machine stops standing,
+    # so it drops out of the crews' rounds and targets on its own.
+    if random.random() < 0.5:
+        monster = random.choice(list(CREATURE_BRAINS.keys()))
+        try:
+            with open(os.path.join(HERE, "state", "grindoz-machines.json")) as f:
+                machines = json.load(f)
+        except Exception:
+            machines = []
+        standing = [m for m in machines if m.get("status") == "standing"]
+        try:
+            with open(os.path.join(HERE, "state", "demoz-state.json")) as f:
+                dst = json.load(f)
+        except Exception:
+            dst = {}
+        crooked = [b for b in dst.get("builds", [])
+                   if b.get("what", "").startswith("a crooked ")
+                   and b.get("status") != "broken"]
+        target = None
+        if standing and (not crooked or random.random() < 0.7):
+            target = ("machine", random.choice(standing))
+        elif crooked:
+            target = ("crooked", random.choice(crooked))
+        if target:
+            kind, thing = target
+            verb = random.choice(["kicked", "stepped on"])
+            if kind == "machine":
+                part = random.choice(["a wheel", "a blade", "an arm",
+                                      "a piece of track", "a hook",
+                                      "its bucket"])
+                thing["status"] = "broken"
+                thing["defense"] = None
+                house_io.atomic_write_json(os.path.join(HERE, "state", "grindoz-machines.json"), machines)
+                name = thing["name"]
+                name = name[4:] if name.startswith("the ") else name
+                detail = ("the %s %s the small %s and broke %s."
+                          % (monster, verb, name, part))
+            else:
+                thing["status"] = "broken"
+                house_io.atomic_write_json(os.path.join(HERE, "state", "demoz-state.json"), dst)
+                detail = ("the %s %s %s and broke it."
+                          % (monster, verb, thing["what"]))
+            log_action(monster, "broke_machine", detail)
     bh.save(s)
-    print(f"monster lab: {len(CREATURE_BRAINS)} creatures with brains, all scouted out and moved in 3D")
+    print(f"monster lab: {len(ALL_BRAINS)} creatures with brains, all scouted out and moved in 3D")
 
 if __name__ == "__main__":
     main()

@@ -13,12 +13,13 @@ Corrections from the research (honest, not the first guess):
   larvae eat edges, it does not circle lights.
 - Mouse: poor vision, keen smell/hearing, whiskers. Thigmotaxis = wall-hugging.
 """
-import json, os, sys
+import json, os, random, sys
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state", "state.json")
 LOG = os.path.join(HERE, "state", "pest-log.jsonl")
+DEMOZ_STATE = os.path.join(HERE, "state", "demoz-state.json")
 sys.path.insert(0, HERE)
 import brain_house as bh
 
@@ -100,14 +101,76 @@ PEST_BRAINS = {
     },
 }
 
-def log_action(pest, action, detail):
+def log_action(pest, action, detail, extra=None):
     entry = {"time": now(), "pest": pest, "action": action, "detail": detail}
+    if extra:
+        entry.update(extra)
     with open(LOG, "a") as f:
         f.write(json.dumps(entry) + "\n")
     print(json.dumps(entry))
     return entry
 
+def _gnaw_targets(s):
+    """Wall voids the mouse may gnaw, in a fixed order — the rotation.
+    The library<->keeping-room void is NEVER a target: GreY's pine post
+    stands there already, and the mouse's hole in that wall void is his
+    (P150, Robb's call) — never gnawed, never sealed, never a target."""
+    voids = s.get("wall_voids", {})
+    return [k for k in voids if k != "library==the keeping room"]
+
 def act_mouse(s):
+    # Rotation (Robb, 2026-12-09): the mouse finds new spots and walls
+    # in between everything — he travels the wall voids and floor spaces
+    # between rooms and gnaws a different one each run, not the same
+    # door every time. Every fourth run he goes back to GreY's pine post
+    # by the keeping-room door — the post is one of his spots, it still
+    # wears, and GreY still sets a fresh one from wood stock when it is
+    # chewed to the nub. His hole stays his (P150): the nest in the wall
+    # void is untouched, and the library<->keeping-room void is never a
+    # gnaw target. His teeth grow and MUST be worn down, so the gnawing
+    # can't stop; it just needs new places to go.
+    gnaw = s.setdefault("mouse_gnaw",
+                        {"index": 0, "last_spot": None,
+                         "room": "mouse nest in the wall"})
+    post = s.get("gnaw_post")
+    targets = _gnaw_targets(s)
+    if post and post.get("wear", 0) > 0 and (gnaw["index"] % 4 == 3):
+        gnaw["index"] += 1
+        before = post["wear"]
+        post["wear"] = round(max(0.0, before - 0.05), 3)
+        if post["wear"] <= 0.2:
+            stock = s.get("materials_stock", {})
+            wood = stock.get("wood", 0) if isinstance(stock, dict) else 0
+            if wood >= 1:
+                stock["wood"] = wood - 1
+                post["wear"] = 1.0
+                post["replaced"] = post.get("replaced", 0) + 1
+                log_action("mouse", "gnaw_wall",
+                           "ran along the wall (thigmotaxis, whiskers on it), chewed the pine post by the keeping-room door to the nub (was %.3f) — GreY set a fresh post from the materials room (wood stock now %d), the keeping-room door untouched at its weight, nested shredded paper in the wall void, nocturnal"
+                           % (before, stock["wood"]))
+                return "gnawed the post to the nub, fresh post set"
+            log_action("mouse", "gnaw_wall",
+                       "ran along the wall (thigmotaxis, whiskers on it), chewed the pine post by the keeping-room door to the nub — no wood left in the materials room for a fresh one, so the teeth went back to the door")
+            # fall through to the door gnaw below
+        else:
+            log_action("mouse", "gnaw_wall",
+                       "ran along the wall (thigmotaxis, whiskers on it), gnawed the pine post by the keeping-room door from %.3f to %.3f, teeth worn down, the keeping-room door untouched, nested shredded paper in the wall void, nocturnal"
+                       % (before, post["wear"]))
+            return "gnawed the post"
+    elif targets:
+        gnaw["index"] += 1
+        key = targets[(gnaw["index"] - 1) % len(targets)]
+        void = s["wall_voids"][key]
+        a, b = void["between"]
+        before = void.get("gnawed", 0.0)
+        void["gnawed"] = round(min(1.0, before + 0.05), 3)
+        void["runs"] = void.get("runs", 0) + 1
+        gnaw["last_spot"] = key
+        gnaw["room"] = b
+        log_action("mouse", "gnaw_wall",
+                   "ran along the wall (thigmotaxis, whiskers on it), slipped through the %s void between %s and %s, gnawed the wood in between from %.3f to %.3f, teeth worn down, nested shredded paper in the wall void, nocturnal — a new spot, not the same door every run"
+                   % (void.get("kind", "wall"), a, b, before, void["gnawed"]))
+        return "gnawed the %s void between %s and %s" % (void.get("kind", "wall"), a, b)
     # Eyes (Robb, 2026-11-22): report the door's real weight before and
     # after the gnaw, from state — not the same line every run. The door
     # is a house rule now — the mouse can propose changing it.
@@ -226,6 +289,27 @@ def act_cricket(s):
     return "chirped at night, jumped away"
 
 def act_raccoon(s):
+    # Getting his tools back (Robb, 2026-12-07): the Demoz steal tools
+    # Rocky cached, so Rocky figures out a way to get them back — he
+    # trades, he sneaks, he leaves a decoy. Raccoons trade, never give.
+    # The Demoz drop the part from their tally when they read this log.
+    if os.path.exists(DEMOZ_STATE) and random.random() < 0.5:
+        with open(DEMOZ_STATE) as f:
+            taken = json.load(f).get("taken", {})
+        rocky_tools = [k for k in taken if "Rocky" in k]
+        if rocky_tools:
+            part = random.choice(rocky_tools)
+            way = random.choice([
+                "left a shiny bottle cap in the dark nooks and took %s back while they fought over it" % part,
+                "snuck into the dark nooks at night and took %s back while they slept" % part,
+                "left a decoy wrench in the nooks and took %s back while they grabbed the fake" % part,
+            ])
+            log_action("raccoon", "get_tool_back",
+                       "Rocky went to get his tool back from the Demoz — "
+                       + way + ". Raccoons trade, never give.",
+                       {"take_back": {"part": part, "time": now(),
+                                      "who": "Rocky"}})
+            return "got his tool back from the Demoz"
     # The bait test, Robb's idea 2026-11-22: GreY put a shiny brass wrench
     # in a latched drawer while Rocky watched. Rocky knows what's in there
     # now, so he has a reason to try the latch. The latch has two moves
