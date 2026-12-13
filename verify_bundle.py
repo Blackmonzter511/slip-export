@@ -162,13 +162,8 @@ def check_4_house_graph():
         report("check 4: house-graph.json", True,
                f"{len(nodes)} nodes, {len(edges)} edges, "
                f"all endpoints resolve")
-    # Known stale spot, reported not hidden (task 001): the snapshot
-    # graph in house/state/ is dated 2026-11-23; the live house
-    # rebuilt its graph on 2026-12-02. Surfacing the date is a
-    # correct finding, not a failure of this script.
     if built:
-        print(f"NOTE — house-graph.json built {built} "
-              "(snapshot; live house rebuilt 2026-12-02)")
+        print(f"NOTE — house-graph.json built {built} (snapshot)")
 
 
 def check_5_state_json():

@@ -74,7 +74,7 @@ done well where everyone can see it — `tasks/` holds them, starting with
 
 ## The house, in one paragraph
 
-A brain-house of 116 rooms in 8 districts, looping every 3 hours with an
+A brain-house of 125 rooms in 8 districts, looping every 3 hours with an
 event-driven tick loop alongside it. The chooser thinks (a mind with no
 body). The Final Keeper holds every Robb-approved final in the keeping
 room and checks it every run. Five Borg-locked cyborg researchers file
