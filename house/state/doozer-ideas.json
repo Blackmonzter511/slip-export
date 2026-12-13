@@ -713,6 +713,36 @@
       "gap": "Rooms with no passageway at all",
       "target": "island room",
       "built": "a passageway frame from island room to the dreaming hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-07T04:54:22.537734+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "paranormal room",
+      "built": "a passageway frame from paranormal room to the dreaming hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-07T16:54:08.909020+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "open room 118",
+      "built": "a passageway frame from open room 118 to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-09T20:01:20.156008+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "open room 119",
+      "built": "a passageway frame from open room 119 to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-09T20:02:39.490563+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "open room 120",
+      "built": "a passageway frame from open room 120 to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-12T01:54:27.184956+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "fact or fiction room \u2014 where claims get tested by doing them, like the TV show; the crash dummy breaks himself on the question and rebuilds",
+      "built": "a passageway frame from fact or fiction room \u2014 where claims get tested by doing them, like the TV show; the crash dummy breaks himself on the question and rebuilds to the expanding hall, a road waiting for feet"
     }
   ]
 }

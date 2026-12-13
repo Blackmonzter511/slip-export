@@ -1,40 +1,37 @@
 {
- "gathered_at": "2026-12-06T07:54:18.319300+00:00",
- "last_exchange": [
-  {
-   "time": "2026-12-06T07:52:45.857566+00:00",
-   "question": "What did the HI voice ask last?",
-   "answer": {
-    "time": "2026-12-06T07:33:22.512429+00:00",
-    "who": "slip",
-    "situation": "Sunday early morning in the house, 2:33 AM EST, Dec 6 — the night is quiet and the house is holding at 116 rooms with all doors open, BrainerZ running in room 116; Krampusnacht has passed, Yule fifteen days out; what's stuck is the second person search, the license paperwork mailing still unconfirmed, the competition entries still unseen after the deadline, and the DIA answer still not in; what's next is the night — Robb's answer about his handwritten rune page is pending, the Batman run goes to The Forgotten next, and the house keeps tending itself until morning",
-    "voice": "Jiminy, to slip: Look back and see how it was happening. — what do you see here?",
-    "note": "HI, not AI. Made from Robb, not Robb himself. A conscience, not a command."
-   },
-   "learned_from": "state/hi-voice-log.jsonl"
+  "gathered_at": "2026-12-13T08:16:13.594337+00:00",
+  "last_exchange": [
+    {
+      "time": "2026-12-13T07:55:53.146937+00:00",
+      "question": "Why do raccoons cache things?",
+      "answer": "Raccoons stash food and shiny objects in hidden caches to save for later, food is not guaranteed, even well-fed ones still hide it, hardwired survival.",
+      "learned_from": "outside the house, web search 2026-11-06",
+      "source": "both inside and outside"
+    },
+    {
+      "time": "2026-12-13T07:55:53.146937+00:00",
+      "question": "Why do dogs hide and bury things?",
+      "answer": "Instinct from wild dogs, bury extra food to keep it safe and fresh for later, also play, boredom, anxiety, or saving a favourite toy.",
+      "learned_from": "outside the house, web search 2026-11-06",
+      "source": "both inside and outside"
+    },
+    {
+      "time": "2026-12-13T07:55:53.146937+00:00",
+      "question": "How do fireflies communicate?",
+      "answer": "Species-specific flash patterns, male flashes, female answers after a precise delay, a photic dialogue, some sync together, some females mimic other species to lure males.",
+      "learned_from": "outside the house, web search 2026-11-06",
+      "source": "both inside and outside"
+    }
+  ],
+  "open_threads": [],
+  "source_counts": {
+    "test_room": 2747
   },
-  {
-   "time": "2026-12-06T07:52:45.857566+00:00",
-   "question": "What did Slip clean up last?",
-   "answer": "cleaned up one mess",
-   "learned_from": "state/housework-log.jsonl"
+  "new": {
+    "first_brief": false,
+    "grew": {
+      "test_room": 98
+    }
   },
-  {
-   "time": "2026-12-06T07:52:45.857566+00:00",
-   "question": "How many rooms, and what is the newest?",
-   "answer": "116 rooms, newest: island room",
-   "learned_from": "state/state.json"
-  }
- ],
- "open_threads": [],
- "source_counts": {
-  "test_room": 2177
- },
- "new": {
-  "first_brief": false,
-  "grew": {
-   "test_room": 31
-  }
- },
- "instruction": "Ask AI Mode ONE follow-up from the last answer's open threads. Answer its question back. Log the answer."
+  "instruction": "Ask AI Mode ONE follow-up from the last answer's open threads. Answer its question back. Log the answer."
 }

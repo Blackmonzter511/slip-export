@@ -5,14 +5,30 @@
     "ball": "sand",
     "block A": "sand",
     "block B": "sand",
-    "block C": "sand",
-    "block D": "sand",
+    "block D": "in Pip's hands",
     "block E": "in Pip's hands",
-    "ring": "tide-line",
     "stick": "sand",
-    "driftwood piece": "sand"
+    "driftwood piece": "sand",
+    "broke cord": "sand",
+    "rope": "sand",
+    "bolt": "in Pip's hands",
+    "nut": "sand",
+    "wire offcut": "sand",
+    "tape strip": "in Mib's hands",
+    "driftwood piece 2": "sand",
+    "smooth stone": "sand"
   },
-  "sea": [],
-  "tides": 2,
-  "runs": 2
+  "sea": [
+    "ring",
+    "block C"
+  ],
+  "tides": 11,
+  "runs": 11,
+  "shadows": {
+    "Pip": "following Pip",
+    "Bop": "following Bop",
+    "Zib": "following Zib",
+    "Mib": "following Mib",
+    "Lou": "following Lou"
+  }
 }

@@ -1,0 +1,38 @@
+{
+  "tests": 6,
+  "breaks": 6,
+  "rebuilds": 6,
+  "tested": [
+    "FauNa:American crow",
+    "FauNa:beaver",
+    "FauNa:octopus",
+    "FauNa:wolf",
+    "Robb:the Bj\u00f6rketorp curse",
+    "Robb:the dwarf that brings pain (Ribe skull)"
+  ],
+  "verdicts": {
+    "FACT": 4,
+    "MIXED": 2
+  },
+  "last_test": {
+    "claim": "FauNa:American crow",
+    "broke": "right arm",
+    "verdict": "FACT"
+  },
+  "manual_claims": [
+    {
+      "claim": "Robb:the dwarf that brings pain (Ribe skull)",
+      "researcher": "Robb",
+      "topic": "the dwarf that brings pain",
+      "fact_or_fiction": "mixed",
+      "what": "Ribe skull fragment, about 725: Ulfur and Odin and Hodur called for help against the dwarf that brings pain. Robb handed it to CrasH Dec 11, 2026: let CrasH test it."
+    },
+    {
+      "claim": "Robb:the Bj\u00f6rketorp curse",
+      "researcher": "Robb",
+      "topic": "the Bj\u00f6rketorp curse",
+      "fact_or_fiction": "mixed",
+      "what": "Bj\u00f6rketorp runestone, 4 metres: whoever breaks this monument will be plagued by magic, die in exile, a treacherous deed. Robb handed it to CrasH Dec 11, 2026: even the curse."
+    }
+  ]
+}

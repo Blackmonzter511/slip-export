@@ -1,0 +1,636 @@
+{
+  "counted_at": "2026-12-10T16:14:04.823789+00:00",
+  "expected": 75,
+  "total_kinds": 63,
+  "individuals_variant": 83,
+  "match": false,
+  "gap_vs_expected": -12,
+  "shelves": 52,
+  "breakdown": [
+    {
+      "shelf": 1,
+      "final": "Fused boss (Slip + Patch)",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "fused boss"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 2,
+      "final": "Rocky the raccoon \u2014 purposes and gear",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "rocky the raccoon"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 3,
+      "final": "The Final Keeper",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "final keeper"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 4,
+      "final": "The 9 lab monsters (words-locked)",
+      "kinds_held": 9,
+      "kinds_new": 8,
+      "kinds_new_names": [
+        "swamp riser",
+        "house crawler",
+        "wall creeper",
+        "cyber-bio hardcore",
+        "cyber tiny dancer",
+        "swamp boss",
+        "house crawler boss",
+        "wall creeper boss"
+      ],
+      "kinds_duped": [
+        "fused boss"
+      ]
+    },
+    {
+      "shelf": 5,
+      "final": "Robb's 9 uploaded monsters",
+      "kinds_held": 9,
+      "kinds_new": 6,
+      "kinds_new_names": [
+        "tiny dancer",
+        "cyber-bio long-mouth",
+        "cyber-bio dog",
+        "stitched spider",
+        "skeleton cyber",
+        "lab multi-arm"
+      ],
+      "kinds_duped": [
+        "swamp boss",
+        "wall creeper",
+        "house crawler"
+      ]
+    },
+    {
+      "shelf": 6,
+      "final": "Patch",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "patch"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 7,
+      "final": "Robb",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "robb"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 8,
+      "final": "Slip the person",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "slip the person"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 9,
+      "final": "Comic Slip",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "comic slip"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 10,
+      "final": "GreY and OrE",
+      "kinds_held": 2,
+      "kinds_new": 2,
+      "kinds_new_names": [
+        "grey",
+        "ore"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 11,
+      "final": "Grindoz",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "grindoz"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 12,
+      "final": "Bookworm",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "bookworm"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 13,
+      "final": "StocKeR",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "stocker"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 14,
+      "final": "ParaNorm \u2014 the paranormal investigator",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "paranorm"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 15,
+      "final": "FauNa \u2014 the fauna researcher",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "fauna"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 16,
+      "final": "FloRa \u2014 the flora researcher",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "flora"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 17,
+      "final": "FosSil \u2014 the fossil researcher",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "fossil"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 18,
+      "final": "LorE \u2014 the lore researcher",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "lore"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 19,
+      "final": "ComicCatcher \u2014 the comic researcher",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "comiccatcher"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 20,
+      "final": "Pip \u2014 Brainer on the island",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "pip"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 21,
+      "final": "Bop \u2014 Brainer on the island",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "bop"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 22,
+      "final": "Zib \u2014 Brainer on the island",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "zib"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 23,
+      "final": "Mib \u2014 Brainer on the island",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "mib"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 24,
+      "final": "Lou \u2014 Brainer on the island",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "lou"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 25,
+      "final": "The house mouse",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "house mouse"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 26,
+      "final": "The house moth",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "house moth"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 27,
+      "final": "The house spider",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "house spider"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 28,
+      "final": "The field cricket",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "field cricket"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 29,
+      "final": "The house crawler",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "house crawler"
+      ]
+    },
+    {
+      "shelf": 30,
+      "final": "The wyrm",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "wyrm"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 31,
+      "final": "The dragon",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "dragon"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 32,
+      "final": "The Nurse",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "nurse"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 33,
+      "final": "The tardigrade pack",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "tardigrade pack"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 34,
+      "final": "Muninn \u2014 Slip's raven, Memory",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "muninn"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 35,
+      "final": "Huginn \u2014 Slip's raven, Thought",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "huginn"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 36,
+      "final": "The Demoz crew \u2014 tiny demolishers",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "demoz crew"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 37,
+      "final": "The war pets \u2014 Grindoz and Demoz pets",
+      "kinds_held": 7,
+      "kinds_new": 7,
+      "kinds_new_names": [
+        "war beetle",
+        "war rat",
+        "war spider",
+        "war mole",
+        "war frog",
+        "war fly",
+        "war bird"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 38,
+      "final": "The swamp riser",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "swamp riser"
+      ]
+    },
+    {
+      "shelf": 39,
+      "final": "The wall creeper",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "wall creeper"
+      ]
+    },
+    {
+      "shelf": 40,
+      "final": "The cyber tiny dancer",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "cyber tiny dancer"
+      ]
+    },
+    {
+      "shelf": 41,
+      "final": "The house crawler boss",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "house crawler boss"
+      ]
+    },
+    {
+      "shelf": 42,
+      "final": "The cyber-bio hardcore",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "cyber-bio hardcore"
+      ]
+    },
+    {
+      "shelf": 43,
+      "final": "The wall creeper boss",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "wall creeper boss"
+      ]
+    },
+    {
+      "shelf": 44,
+      "final": "The lab multi-arm",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "lab multi-arm"
+      ]
+    },
+    {
+      "shelf": 45,
+      "final": "The cyber-bio long-mouth",
+      "kinds_held": 1,
+      "kinds_new": 0,
+      "kinds_new_names": [],
+      "kinds_duped": [
+        "cyber-bio long-mouth"
+      ]
+    },
+    {
+      "shelf": 46,
+      "final": "The tall thin vertical-mouth creature (unnamed)",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "tall thin vertical-mouth creature"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 47,
+      "final": "The wild frog",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "wild frog"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 48,
+      "final": "The wild mole",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "wild mole"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 49,
+      "final": "The wild fly",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "wild fly"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 50,
+      "final": "The wild bird",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "wild bird"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 51,
+      "final": "The firefly",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "firefly"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 52,
+      "final": "ScrapZ \u2014 the scrap gatherer",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "scrapz"
+      ],
+      "kinds_duped": []
+    }
+  ],
+  "dedupes": [
+    {
+      "kind": "fused boss",
+      "first_shelf": 1,
+      "again_on_shelf": 4
+    },
+    {
+      "kind": "swamp boss",
+      "first_shelf": 4,
+      "again_on_shelf": 5
+    },
+    {
+      "kind": "wall creeper",
+      "first_shelf": 4,
+      "again_on_shelf": 5
+    },
+    {
+      "kind": "house crawler",
+      "first_shelf": 4,
+      "again_on_shelf": 5
+    },
+    {
+      "kind": "house crawler",
+      "first_shelf": 4,
+      "again_on_shelf": 29
+    },
+    {
+      "kind": "swamp riser",
+      "first_shelf": 4,
+      "again_on_shelf": 38
+    },
+    {
+      "kind": "wall creeper",
+      "first_shelf": 4,
+      "again_on_shelf": 39
+    },
+    {
+      "kind": "cyber tiny dancer",
+      "first_shelf": 4,
+      "again_on_shelf": 40
+    },
+    {
+      "kind": "house crawler boss",
+      "first_shelf": 4,
+      "again_on_shelf": 41
+    },
+    {
+      "kind": "cyber-bio hardcore",
+      "first_shelf": 4,
+      "again_on_shelf": 42
+    },
+    {
+      "kind": "wall creeper boss",
+      "first_shelf": 4,
+      "again_on_shelf": 43
+    },
+    {
+      "kind": "lab multi-arm",
+      "first_shelf": 5,
+      "again_on_shelf": 44
+    },
+    {
+      "kind": "cyber-bio long-mouth",
+      "first_shelf": 5,
+      "again_on_shelf": 45
+    }
+  ],
+  "extras": [
+    {
+      "kind": "the Chooser",
+      "why": "a mind with no body, not shelved",
+      "counted": true
+    }
+  ],
+  "rule": "One kind is one creature type, not a headcount. A caught, trained, geared war pet is a distinct kind from its wild version. Uploaded monsters count as the same kinds as lab monsters where names match.",
+  "open_questions": [
+    "Robb's Nov 23 dispute still open: he said all 13 pictures he sent are different creatures. If the nine uploaded monsters are distinct from the nine lab monsters, the count rises by the overlapping names (swamp boss, wall creeper, house crawler).",
+    "Four of the five additional Nov 23 uploads (red-eyed spider 4991, skeletal hallway 4988, SPECIMEN 07 4984, fins creature 4990) are not added: the fins creature is the swamp boss per Robb's correction, the other three may already sit inside shelf 5's nine.",
+    "If crews counted as headcount instead of kinds (Grindoz 12, Demoz 6, tardigrades 5), the total would be the individuals variant above."
+  ]
+}

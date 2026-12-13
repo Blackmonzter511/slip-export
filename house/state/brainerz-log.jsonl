@@ -10,3 +10,98 @@
 {"time": "2026-12-05T18:35:54.127659+00:00", "who": "Lou", "action": "rest", "detail": "Lou sat on the sand and rested, watching the water."}
 {"time": "2026-12-05T18:35:54.185596+00:00", "who": "Bop", "action": "dig", "detail": "Bop dug in the sand with its hands and found nothing, kept digging anyway."}
 {"time": "2026-12-05T18:35:54.213227+00:00", "who": "tide", "action": "brought", "detail": "The tide went out and left a driftwood piece on the sand."}
+{"time": "2026-12-07T02:23:43.958063+00:00", "who": "Slip", "action": "gift", "detail": "Robb's idea, Dec 6 evening: gave the BrainerZ loose things from the house \u2014 a broke cord, a rope, a bolt, a nut, a wire offcut, a tape strip \u2014 to see what they make of them."}
+{"time": "2026-12-07T02:23:44.049004+00:00", "who": "Bop", "action": "imitate", "detail": "Bop watched Pip and did the same thing, its own way."}
+{"time": "2026-12-07T02:23:44.086267+00:00", "who": "Mib", "action": "rest", "detail": "Mib sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T02:23:44.138263+00:00", "who": "Pip", "action": "pick_up", "detail": "Pip picked up the block D."}
+{"time": "2026-12-07T02:23:44.219233+00:00", "who": "Zib", "action": "rest", "detail": "Zib sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T02:23:44.253159+00:00", "who": "Lou", "action": "rest", "detail": "Lou sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T02:23:44.289038+00:00", "who": "tide", "action": "brought", "detail": "The tide went out and left a driftwood piece 2 on the sand."}
+{"time": "2026-12-07T02:25:21.150964+00:00", "who": "Pip", "action": "rest", "detail": "Pip sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T02:25:21.185046+00:00", "who": "Pip's shadow", "action": "mirror", "detail": "Pip's shadow rested beside Pip, flat on the sand."}
+{"time": "2026-12-07T02:25:21.251251+00:00", "who": "Mib", "action": "rest", "detail": "Mib sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T02:25:21.276813+00:00", "who": "Mib's shadow", "action": "mirror", "detail": "Mib's shadow rested beside Mib, flat on the sand."}
+{"time": "2026-12-07T02:25:21.298472+00:00", "who": "Bop", "action": "imitate", "detail": "Bop watched Zib and did the same thing, its own way."}
+{"time": "2026-12-07T02:25:21.316987+00:00", "who": "Bop's shadow", "action": "mirror", "detail": "Bop's shadow followed Bop following, a shadow of a shadow."}
+{"time": "2026-12-07T02:25:21.339773+00:00", "who": "Zib", "action": "follow", "detail": "Zib followed Mib around the sand for a while."}
+{"time": "2026-12-07T02:25:21.358823+00:00", "who": "Zib's shadow", "action": "mirror", "detail": "Zib's shadow followed Zib following, a shadow of a shadow."}
+{"time": "2026-12-07T02:25:21.383702+00:00", "who": "Lou", "action": "wander", "detail": "Lou wandered to sand, no reason, just going."}
+{"time": "2026-12-07T02:25:21.408121+00:00", "who": "Lou's shadow", "action": "mirror", "detail": "Lou's shadow followed Lou to sand, a step behind."}
+{"time": "2026-12-07T02:25:21.458238+00:00", "who": "tide", "action": "came_and_went", "detail": "The tide came in and went out again. Nothing taken, nothing left."}
+{"time": "2026-12-07T07:54:36.137723+00:00", "who": "Zib", "action": "rest", "detail": "Zib sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T07:54:36.174066+00:00", "who": "Zib's shadow", "action": "weird", "detail": "Zib's shadow barked back."}
+{"time": "2026-12-07T07:54:36.204032+00:00", "who": "Lou", "action": "rest", "detail": "Lou sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T07:54:36.232011+00:00", "who": "Lou's shadow", "action": "mirror", "detail": "Lou's shadow rested beside Lou, flat on the sand."}
+{"time": "2026-12-07T07:54:36.257295+00:00", "who": "Bop", "action": "dig", "detail": "Bop dug in the sand with its hands and found nothing, kept digging anyway."}
+{"time": "2026-12-07T07:54:36.292886+00:00", "who": "Bop's shadow", "action": "mirror", "detail": "Bop's shadow dug beside Bop and found only darker sand."}
+{"time": "2026-12-07T07:54:36.324015+00:00", "who": "Mib", "action": "pick_up", "detail": "Mib picked up the tape strip."}
+{"time": "2026-12-07T07:54:36.349182+00:00", "who": "Mib's shadow", "action": "mirror", "detail": "Mib's shadow reached for the the tape strip too, and found only sand."}
+{"time": "2026-12-07T07:54:36.381217+00:00", "who": "Pip", "action": "rest", "detail": "Pip sat on the sand and rested, watching the water."}
+{"time": "2026-12-07T07:54:36.406719+00:00", "who": "Pip's shadow", "action": "weird", "detail": "Pip's shadow picked up the shadow of the ball and tossed it. The ball did not move."}
+{"time": "2026-12-07T07:54:36.436215+00:00", "who": "tide", "action": "came_and_went", "detail": "The tide came in and went out again. Nothing taken, nothing left."}
+{"time": "2026-12-08T04:50:48.165084+00:00", "who": "Pip", "action": "stack", "detail": "Pip stacked two blocks on the sand, block B on block A, and looked at it."}
+{"time": "2026-12-08T04:50:48.202002+00:00", "who": "Pip's shadow", "action": "mirror", "detail": "Pip's shadow stacked two shadows on the sand and they fell over at once."}
+{"time": "2026-12-08T04:50:48.225008+00:00", "who": "Mib", "action": "stack", "detail": "Mib stacked two blocks on the sand, block B on block A, and looked at it."}
+{"time": "2026-12-08T04:50:48.248064+00:00", "who": "Mib's shadow", "action": "weird", "detail": "Mib's shadow barked back."}
+{"time": "2026-12-08T04:50:48.272151+00:00", "who": "Bop", "action": "pick_up", "detail": "Bop picked up the bolt."}
+{"time": "2026-12-08T04:50:48.303474+00:00", "who": "Bop's shadow", "action": "weird", "detail": "Bop's shadow picked up the shadow of the ball and tossed it. The ball did not move."}
+{"time": "2026-12-08T04:50:48.329522+00:00", "who": "Zib", "action": "wander", "detail": "Zib wandered to tide-line, no reason, just going."}
+{"time": "2026-12-08T04:50:48.360131+00:00", "who": "Zib's shadow", "action": "weird", "detail": "Zib's shadow picked up the shadow of the ball and tossed it. The ball did not move."}
+{"time": "2026-12-08T04:50:48.408971+00:00", "who": "Lou", "action": "wander", "detail": "Lou wandered to by the water, no reason, just going."}
+{"time": "2026-12-08T04:50:48.443569+00:00", "who": "Lou's shadow", "action": "mirror", "detail": "Lou's shadow followed Lou to by the water, a step behind."}
+{"time": "2026-12-08T04:50:48.486646+00:00", "who": "tide", "action": "came_and_went", "detail": "The tide came in and went out again. Nothing taken, nothing left."}
+{"time": "2026-12-09T04:33:05.102278+00:00", "who": "Pip", "action": "follow", "detail": "Pip followed Lou around the sand for a while."}
+{"time": "2026-12-09T04:33:05.157780+00:00", "who": "Pip's shadow", "action": "mirror", "detail": "Pip's shadow followed Pip following, a shadow of a shadow."}
+{"time": "2026-12-09T04:33:05.199236+00:00", "who": "Lou", "action": "rest", "detail": "Lou sat on the sand and rested, watching the water."}
+{"time": "2026-12-09T04:33:05.240530+00:00", "who": "Lou's shadow", "action": "mirror", "detail": "Lou's shadow rested beside Lou, flat on the sand."}
+{"time": "2026-12-09T04:33:05.279797+00:00", "who": "Bop", "action": "toss", "detail": "Bop tossed the bolt and it landed on the tide-line."}
+{"time": "2026-12-09T04:33:05.324884+00:00", "who": "Bop's shadow", "action": "weird", "detail": "Bop's shadow stood up and walked to the water on its own, then came back."}
+{"time": "2026-12-09T04:33:05.366601+00:00", "who": "Mib", "action": "dig", "detail": "Mib dug in the sand with its hands and found nothing, kept digging anyway."}
+{"time": "2026-12-09T04:33:05.437123+00:00", "who": "Mib's shadow", "action": "mirror", "detail": "Mib's shadow dug beside Mib and found only darker sand."}
+{"time": "2026-12-09T04:33:05.499674+00:00", "who": "Zib", "action": "rest", "detail": "Zib sat on the sand and rested, watching the water."}
+{"time": "2026-12-09T04:33:05.548324+00:00", "who": "Zib's shadow", "action": "mirror", "detail": "Zib's shadow rested beside Zib, flat on the sand."}
+{"time": "2026-12-09T04:33:05.590625+00:00", "who": "tide", "action": "came_and_went", "detail": "The tide came in and went out again. Nothing taken, nothing left."}
+{"time": "2026-12-10T02:37:24.480294+00:00", "who": "Pip", "action": "wander", "detail": "Pip wandered to tide-line, no reason, just going."}
+{"time": "2026-12-10T02:37:24.508180+00:00", "who": "Pip's shadow", "action": "mirror", "detail": "Pip's shadow followed Pip to tide-line, a step behind."}
+{"time": "2026-12-10T02:37:24.531172+00:00", "who": "Bop", "action": "pick_up", "detail": "Bop picked up the block C."}
+{"time": "2026-12-10T02:37:24.556612+00:00", "who": "Bop's shadow", "action": "mirror", "detail": "Bop's shadow reached for the the block C too, and found only sand."}
+{"time": "2026-12-10T02:37:24.580291+00:00", "who": "Lou", "action": "follow", "detail": "Lou followed Bop around the sand for a while."}
+{"time": "2026-12-10T02:37:24.608880+00:00", "who": "Lou's shadow", "action": "mirror", "detail": "Lou's shadow followed Lou following, a shadow of a shadow."}
+{"time": "2026-12-10T02:37:24.634892+00:00", "who": "Zib", "action": "wander", "detail": "Zib wandered by the water, no reason, just going."}
+{"time": "2026-12-10T02:37:24.662983+00:00", "who": "Zib's shadow", "action": "mirror", "detail": "Zib's shadow followed Zib by the water, a step behind."}
+{"time": "2026-12-10T02:37:24.710095+00:00", "who": "Mib", "action": "dig", "detail": "Mib dug in the sand with its hands and found nothing, kept digging anyway."}
+{"time": "2026-12-10T02:37:24.740038+00:00", "who": "Mib's shadow", "action": "mirror", "detail": "Mib's shadow dug beside Mib and found only darker sand."}
+{"time": "2026-12-10T02:37:24.763236+00:00", "who": "tide", "action": "brought", "detail": "The tide went out and left a smooth stone on the sand."}
+{"time": "2026-12-11T03:59:10.998574+00:00", "who": "Zib", "action": "rest", "detail": "Zib sat on the sand and rested, watching the water."}
+{"time": "2026-12-11T03:59:11.030885+00:00", "who": "Zib's shadow", "action": "mirror", "detail": "Zib's shadow kept standing while Zib rested, watching the water."}
+{"time": "2026-12-11T03:59:11.059343+00:00", "who": "Mib", "action": "rest", "detail": "Mib sat on the sand and rested, watching the water."}
+{"time": "2026-12-11T03:59:11.085371+00:00", "who": "Mib's shadow", "action": "mirror", "detail": "Mib's shadow rested beside Mib, flat on the sand."}
+{"time": "2026-12-11T03:59:11.118154+00:00", "who": "Pip", "action": "follow", "detail": "Pip followed Mib around the sand for a while."}
+{"time": "2026-12-11T03:59:11.140984+00:00", "who": "Pip's shadow", "action": "mirror", "detail": "Pip's shadow followed Pip following, a shadow of a shadow."}
+{"time": "2026-12-11T03:59:11.165719+00:00", "who": "Bop", "action": "toss", "detail": "Bop tossed the block C and it landed on the tide-line."}
+{"time": "2026-12-11T03:59:11.187279+00:00", "who": "Bop's shadow", "action": "mirror", "detail": "Bop's shadow caught the shadow of the the block C and dropped it."}
+{"time": "2026-12-11T03:59:11.213997+00:00", "who": "Lou", "action": "rest", "detail": "Lou sat on the sand and rested, watching the water."}
+{"time": "2026-12-11T03:59:11.251329+00:00", "who": "Lou's shadow", "action": "mirror", "detail": "Lou's shadow rested beside Lou, flat on the sand."}
+{"time": "2026-12-11T03:59:11.276017+00:00", "who": "tide", "action": "took", "detail": "The tide came in and took the ring out to sea. It is gone from the island."}
+{"time": "2026-12-12T03:24:59.128684+00:00", "who": "Zib", "action": "wander", "detail": "Zib wandered to tide-line, no reason, just going."}
+{"time": "2026-12-12T03:24:59.166164+00:00", "who": "Zib's shadow", "action": "mirror", "detail": "Zib's shadow followed Zib to tide-line, a step behind."}
+{"time": "2026-12-12T03:24:59.195511+00:00", "who": "Lou", "action": "rest", "detail": "Lou sat on the sand and rested, watching the water."}
+{"time": "2026-12-12T03:24:59.230256+00:00", "who": "Lou's shadow", "action": "weird", "detail": "Lou's shadow stretched long across the sand and lay down flat, watching the sky."}
+{"time": "2026-12-12T03:24:59.268525+00:00", "who": "Pip", "action": "pick_up", "detail": "Pip picked up the bolt."}
+{"time": "2026-12-12T03:24:59.313036+00:00", "who": "Pip's shadow", "action": "mirror", "detail": "Pip's shadow reached for the the bolt too, and found only sand."}
+{"time": "2026-12-12T03:24:59.351904+00:00", "who": "Bop", "action": "dig", "detail": "Bop dug in the sand with its hands and found nothing, kept digging anyway."}
+{"time": "2026-12-12T03:24:59.380553+00:00", "who": "Bop's shadow", "action": "mirror", "detail": "Bop's shadow dug beside Bop and found only darker sand."}
+{"time": "2026-12-12T03:24:59.404107+00:00", "who": "Mib", "action": "rest", "detail": "Mib sat on the sand and rested, watching the water."}
+{"time": "2026-12-12T03:24:59.426821+00:00", "who": "Mib's shadow", "action": "mirror", "detail": "Mib's shadow kept standing while Mib rested, watching the water."}
+{"time": "2026-12-12T03:24:59.458971+00:00", "who": "tide", "action": "came_and_went", "detail": "The tide came in and went out again. Nothing taken, nothing left."}
+{"time": "2026-12-13T09:16:15.948285+00:00", "who": "Bop", "action": "rest", "detail": "Bop sat on the sand and rested, watching the water."}
+{"time": "2026-12-13T09:16:15.970177+00:00", "who": "Bop's shadow", "action": "mirror", "detail": "Bop's shadow rested beside Bop, flat on the sand."}
+{"time": "2026-12-13T09:16:15.990878+00:00", "who": "Zib", "action": "wander", "detail": "Zib wandered by the water, no reason, just going."}
+{"time": "2026-12-13T09:16:16.010434+00:00", "who": "Zib's shadow", "action": "mirror", "detail": "Zib's shadow followed Zib by the water, a step behind."}
+{"time": "2026-12-13T09:16:16.028843+00:00", "who": "Mib", "action": "rest", "detail": "Mib sat on the sand and rested, watching the water."}
+{"time": "2026-12-13T09:16:16.048003+00:00", "who": "Mib's shadow", "action": "mirror", "detail": "Mib's shadow rested beside Mib, flat on the sand."}
+{"time": "2026-12-13T09:16:16.067835+00:00", "who": "Pip", "action": "wander", "detail": "Pip wandered to tide-line, no reason, just going."}
+{"time": "2026-12-13T09:16:16.087460+00:00", "who": "Pip's shadow", "action": "mirror", "detail": "Pip's shadow followed Pip to tide-line, a step behind."}
+{"time": "2026-12-13T09:16:16.112483+00:00", "who": "Lou", "action": "rest", "detail": "Lou sat on the sand and rested, watching the water."}
+{"time": "2026-12-13T09:16:16.131059+00:00", "who": "Lou's shadow", "action": "mirror", "detail": "Lou's shadow kept standing while Lou rested, watching the water."}
+{"time": "2026-12-13T09:16:16.153529+00:00", "who": "tide", "action": "took", "detail": "The tide came in and took the block C out to sea. It is gone from the island."}
