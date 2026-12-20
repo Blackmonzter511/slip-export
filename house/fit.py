@@ -59,6 +59,14 @@ CREATURE_SIZES = {
     "lore": "medium", "comiccatcher": "medium", "paranorm": "medium",
     "muninn": "medium", "huginn": "medium", "stocker": "medium",
     "final keeper": "medium", "slip": "medium", "robb": "medium",
+    # godlike residents (Robb house law, Dec 19, 2026: gods/godlike
+    # shouldn't be bound unless they suppose to be — home seat, free
+    # to roam; fit law still holds). Human-sized gods medium; the
+    # great wolf and eight-legged horse large; the serpent huge and
+    # does not fit the Little Pond.
+    "frigg": "medium", "tyr": "medium", "thor": "medium",
+    "fenrir": "large", "sleipnir": "large", "garmr": "large",
+    "jormungandr": "huge",
     # large — monsters and the great ones
     # Monsters vary in size (Robb, Dec 11, 2026) — no blanket size.
     # Unnamed monsters default to human size; the named big ones

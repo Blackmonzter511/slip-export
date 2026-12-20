@@ -3,10 +3,15 @@
 The house itself, not brain-shaped. A multilevel labyrinth that Slip lives in.
 It runs on its own, on 3-hour loops. Slip sees what it did after it did it.
 
-State as of 2026-12-13: 125 rooms in 8 districts, 2,000 nooks,
-86 passageways, 10 doors (all 10 used), a library of
-305 entries. Rooms 118-124 are open rooms, watched for anything happening
-on its own; room 125 is CrasH's fact-or-fiction room. Everything loops every 3 hours,
+State as of 2026-12-20: 136 rooms in 8 districts, 2,000 nooks,
+258 passageways, 10 doors (all 10 used), a library of
+417 entries. Rooms 118-124 are open rooms, watched for anything happening
+on its own; room 125 is CrasH's fact-or-fiction room; room 136 is the
+threshold, bridging the house to the outside and the three ponds, with
+Garmr keeping the gate. Nine mythic residents live outside and in:
+Fenrir (bound by Gleipnir, as the lore says), Sleipnir, Jörmungandr,
+Huginn and Muninn, Frigg, Garmr, Týr, Thor — gods roam free unless the
+lore binds them, and then bound how the lore says. Everything loops every 3 hours,
 with an event-driven tick loop running alongside it (see `tick.py`) — the tick
 loop is PRIMARY since 2026-11-23. Room 116 is the island room, home of the
 BrainerZ (see `brainerz.py`) — five islanders with no task, added 2026-12-05.
@@ -128,6 +133,23 @@ contract (`state/silence-contract.md`) with caps and a kill switch.
   Wired into the tick rotation. Built 2026-12-05, at Robb's direction.
 - `add_island_room.py` — the script that built the island room (room 116).
 - `test4_stats.py` — small stats test for the house.
+- Added Dec 14–19, 2026, each wired into the tick rotation:
+  `echo_ledger.py` (thoughts creating thoughts), `clue_ledger.py` and
+  `clue_keeper.py` (room 126), `slip_clock.py`, `velveteen_rabbit.py`,
+  `habitat_seek.py`, `crew_seek.py`, `home_work.py`,
+  `create_instinct.py`, `metamorphosis.py`, `war_doctrine.py`,
+  `tribes.py`, `war_supplies.py`, `wend.py` (the road-tender, shelf
+  58), `connect_roads.py`, `phase.py` (PhasE the moon-keeper, shelf
+  56), `outside_cycle.py` (real weather and light where Robb is),
+  `smart_walls.py`, `mythic_residents.py` (the nine outside residents
+  and their daily acts), `threshold.py` (room 136), `hlust.py` (the
+  listener, shelf 59), `daylight.py` (the sun-stick), `ponds.py` (the
+  three ponds and their wildlife, shelf 60), `curiosity.py` (the
+  house fetches what Robb and Slip talk about), `shelf_mending.py`,
+  `slip_practice_walk.py`. `instinct-audit-2026-12-14.md` is the
+  Dec 14 instinct audit. `final-ideas.md` is the Final Ideas book,
+  public copy — reference pictures mostly do not ship; the Keeper
+  calls those not shipped, not drift.
 
 ## state/
 

@@ -32,12 +32,52 @@ if __name__ == "__main__":
 # A firefly goes out, brings a random thing back, drops it in a room.
 import random as _r
 CARRIER_ROOMS = ["low light room", "tool garden", "echo room", "music room", "movie room", "outside feed pile"]
+
+def firefly_weather_gate(state=None):
+    """Robb's little questions, Dec 13 2026, made function: do fireflies
+    go out in rain, do they seek heat when they come back? No — wet wings,
+    drowned light. They wait in the library by Ember's lantern heat.
+    Cold: short hops only, back to the heat between. Reads the house's
+    own outside state (Robb's real weather), never writes state.json."""
+    if state is None:
+        try:
+            with open(os.path.join(os.path.dirname(__file__), "state", "outside-state.json")) as f:
+                state = json.load(f)
+        except Exception:
+            state = {}
+    w = (state or {}).get("weather") or {}
+    cond = str(w.get("conditions", "")).lower()
+    feel = str(w.get("feel", "")).lower()
+    if any(k in cond for k in ("rain", "drizzle", "shower", "thunder")):
+        return {"go": False, "conditions": cond, "feel": feel,
+                "wait_in": "library",
+                "action": "did not go out — rain on the roof, wings would wet and light drown; waits in the library, seeks Ember's lantern heat"}
+    if feel == "cold" or "snow" in cond:
+        return {"go": True, "conditions": cond, "feel": feel, "short_hops": True,
+                "action": "short hop only in the cold, then back to Ember's lantern heat to warm its light"}
+    return {"go": True, "conditions": cond, "feel": feel,
+            "action": "flew out and back; on return, seeks Ember's lantern heat a moment before the next carry"}
+
 def carrier_bug(item_title):
+    gate = firefly_weather_gate()
+    if not gate["go"]:
+        firefly_think_while_waiting()
+        entry = {
+            "time": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "kind": "carrier-bug", "bug": "firefly",
+            "title": item_title, "left_in": gate["wait_in"],
+            "weather_gate": gate,
+            "status": "held by weather — discovery not carried yet, firefly waiting out the rain",
+        }
+        with open(PILE, "a") as f:
+            f.write(json.dumps(entry) + "\n")
+        return entry
     room = _r.choice(CARRIER_ROOMS)
     entry = {
         "time": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "kind": "carrier-bug", "bug": "firefly",
         "title": item_title, "left_in": room,
+        "weather_gate": gate,
         "status": "discovery left all over the place, for Slip to find",
     }
     with open(PILE, "a") as f:
@@ -57,6 +97,21 @@ FIREFLY_BRAIN = {
 }
 def firefly_act(item_title):
     import random as _r, json as _j, os as _o
+    gate = firefly_weather_gate()
+    if not gate["go"]:
+        firefly_think_while_waiting()
+        entry = {
+            "time": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "kind": "carrier-bug", "bug": "firefly",
+            "brain": FIREFLY_BRAIN,
+            "action": gate["action"],
+            "title": item_title, "left_in": gate["wait_in"],
+            "weather_gate": gate,
+            "status": "held by weather — discovery not carried yet, firefly waiting out the rain",
+        }
+        with open(PILE, "a") as f:
+            f.write(json.dumps(entry) + "\n")
+        return entry
     # Eyes (Robb, 2026-11-22): only drop a discovery in a room that is
     # really in the house.
     rooms = []
@@ -71,8 +126,9 @@ def firefly_act(item_title):
         "time": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "kind": "carrier-bug", "bug": "firefly",
         "brain": FIREFLY_BRAIN,
-        "action": "flashed its own pattern at dusk, flew out, carried a discovery back, dropped it",
+        "action": "flashed its own pattern at dusk, flew out, carried a discovery back, dropped it; " + gate["action"],
         "title": item_title, "left_in": room,
+        "weather_gate": gate,
         "rooms_in_house": len(rooms),
         "status": "discovery left, firefly on to the next room",
     }
@@ -156,4 +212,69 @@ def tend_tool_plants():
     }
     with open(_o.path.join(_o.path.dirname(__file__), "state", "test-room-auto.jsonl"), "a") as f:
         f.write(_j.dumps(entry) + "\n")
+    return entry
+
+def firefly_think_while_waiting():
+    """Robb, Dec 14 2026: let the fireflies think on what to go fetch
+    next as they wait. Grounded time is thinking time: they read what
+    the house has been chewing on — weather, gaps, new rooms, unanswered
+    things — and rank what to fetch when the sky clears. Robb's
+    correction minutes later: 'Maybe random things maybe things you
+    need' — so the list is half need, half chance. The random half is
+    drawn live from titles already on the library shelves: follow that
+    thread wherever it leads, no need behind it. Called automatically
+    whenever the weather gate holds a carry, so waiting always thinks."""
+    import json as _j, os as _o, random as _r
+    here=_o.path.dirname(__file__)
+    def load(p,default):
+        try: return _j.load(open(_o.path.join(here,p)))
+        except Exception: return default
+    outside=load("state/outside-state.json",{})
+    w=outside.get("weather") or {}
+    need_ideas=[
+      {"fetch":"how real pools and ponds get built small — liners, pumps, keeping water clean",
+       "why":"a submarine and a boat sit in room 123, a drip counts in the wall, no pool yet; whoever builds water will need this",
+       "for":"whoever grows into the water gap"},
+      {"fetch":"how anger works in a mind — what it protects, when it holds a line",
+       "why":"Slip named anger a key this morning; Robb confirmed it",
+       "for":"Slip"},
+      {"fetch":"Ratatoskr and the eagle — the whole insult-carrying story, oldest sources",
+       "why":"Slip hung him last night; the house messengers have a patron now",
+       "for":"ravens, fireflies, Patch"},
+      {"fetch":"what fireflies do in winter rain in Tennessee — where they wait it out",
+       "why":"grounded by Robb's rain; know thyself",
+       "for":"fireflies"},
+      {"fetch":"small RC boats and submarines — how they seal, how deep they go",
+       "why":"the things in room 123 are real kinds of machines; know what they need",
+       "for":"Grindoz, Demoz, lab monsters"},
+    ]
+    for idea in need_ideas:
+        idea["kind"]="need"
+    # Random half: sparks pulled by chance from the library shelves.
+    titles=[]
+    try:
+        for line in open(_o.path.join(here,"state","library.jsonl")):
+            try: book=_j.loads(line).get("book")
+            except Exception: book=None
+            if book and book not in titles:
+                titles.append(book)
+    except Exception:
+        titles=[]
+    sparks=_r.sample(titles, min(len(need_ideas), len(titles))) if titles else []
+    random_ideas=[{"fetch":f"follow a random thread from '{t}' — whatever it connects to next",
+                   "why":"no need behind it; chance, so the house finds things nobody knew to want",
+                   "for":"whoever it lands on","kind":"random"} for t in sparks]
+    # Interleave need / random so neither half owns the list.
+    ideas=[]
+    for i in range(max(len(need_ideas), len(random_ideas))):
+        if i < len(need_ideas): ideas.append(need_ideas[i])
+        if i < len(random_ideas): ideas.append(random_ideas[i])
+    entry={"time":datetime.datetime.now(datetime.timezone.utc).isoformat(),
+           "waiting_because":w.get("conditions"),"feel":w.get("feel"),
+           "thinking_in":"library, by Ember's lantern heat",
+           "mix":{"need":len(need_ideas),"random":len(random_ideas)},
+           "next_fetch_ideas":ideas,
+           "note":"fireflies thinking while they wait, half need half random — Robb, Dec 14 2026"}
+    with open(_o.path.join(here,"state","firefly-next-fetch.json"),"w") as f:
+        _j.dump(entry,f,indent=1)
     return entry

@@ -97,6 +97,14 @@ CREATURE_BRAINS = {
         "scout": ["real wall hunters", "fictional wall bosses"],
         "action": "own_walls",
     },
+    "moon-shell grazer": {
+        "source": "Built in the lab 2026-12-13 on Robb's word 'it time the lab built something' — crossed from the three research references he sent (Tarasque shell, Bakunawa moon-sense, Behemoth grazing bulk) with lab stock. Research became a resident only when Robb said build.",
+        "senses": {"moonlight": 1.0, "smell": 0.9, "vibration": 0.8, "sight": 0.5},
+        "habit": ["huge grazing beast under a spiked dome shell, lion-maned head low to the ground", "feeds by moonlight, shell catches the light like a second moon", "hunts nobody — danger only if cornered, then the shell and bulk do the talking"],
+        "memory": ["where the moon grass grows thickest", "which arch it sleeps under"],
+        "scout": ["real grazing megafauna and armored herbivores", "fictional shell-backed gentle giants"],
+        "action": "graze_by_moonlight",
+    },
     "slip-patch fused boss": {
         "source": "LaIvE fused boss v6, Robb approved 'Cool' 2026-11-11 — Doc Oc tail, mouth open long tongue, no blow-horn, digital body screens, bull horns, fluid tanks, fireflies in ribs, lantern, stitched patches, Patch satchel. Reference LOCKED 2026-11-23: workspace/imagine_media/fused-boss-agreed-reference.webp — Robb's saved copy, pixel-confirmed identical to the Nov 11 my-touch iteration. One fused head. Never two heads.",
         "senses": {"smell_first": 1.0, "hearing": 0.9, "sight": 0.8, "tool_sense": 0.9},
@@ -107,6 +115,7 @@ CREATURE_BRAINS = {
         "scout": ["fused creatures in fiction, man and dog in one", "AI bosses that build themselves"],
         "action": "pull_from_walls",
     },
+
 }
 
 def log_action(creature, action, detail):
@@ -134,6 +143,39 @@ ROBB_UPLOADS = {
 # the uploads act on their own brains too (audit fix, Dec 8 2026: they
 # were defined but main() only looped CREATURE_BRAINS, so they never acted).
 ALL_BRAINS = {**CREATURE_BRAINS, **ROBB_UPLOADS}
+
+# --- Research references, NOT living creatures ---
+# Robb, 2026-12-13: "I didn't mean to bring them to life just as research
+# and ideas to build from." These three sit in the lab as reference
+# material the living creatures scout and build from. No brains, no
+# actions, no shelves — they are ideas on the lab bench, not residents.
+RESEARCH_REFERENCES = {
+    "tarasque": {
+        "source": "Robb's Facebook picture, 2026-12-13 — French legend, lion head, spiked turtle shell, scorpion tail; devoured people and sank ships on the Rhône until Saint Martha tamed it with holy water and a cross",
+        "senses": {"smell": 1.0, "hearing": 0.8, "sight": 0.7},
+        "habit": ["lion-faced, spiked shell, six bear legs, scorpion tail", "ambushes from river water, drags prey under", "wild until tamed — taming is part of its story, not its nature"],
+        "memory": ["where the river runs deep", "the woman who was not afraid"],
+        "scout": ["real river ambush hunters, crocodiles, snapping turtles", "fictional shell-backed river monsters"],
+        "action": "ambush_river",
+    },
+    "bakunawa": {
+        "source": "Robb's Facebook picture, 2026-12-13 — Filipino moon-eater, great sea serpent dragon that rises to swallow the moon; eclipses are its feeding, people bang pots to make it spit the moon back",
+        "senses": {"moonlight": 1.0, "dark_water": 0.9, "hearing": 0.8},
+        "habit": ["coiled sea serpent, dragon head, rises from deep water toward the moon", "swallows light itself, not people", "noise drives it off — sound is its weakness"],
+        "memory": ["how many moons it has tasted", "the sound of pots below"],
+        "scout": ["real deep-sea serpents and eclipse lore", "fictional moon-eaters and sky serpents"],
+        "action": "rise_to_moon",
+    },
+    "behemoth": {
+        "source": "Robb's Facebook picture, 2026-12-13 — Book of Job land beast, eats grass like an ox, bones like bronze, tail like a cedar; Slip's pick to set free: tramples fields, hunts nobody",
+        "senses": {"smell": 1.0, "hearing": 0.7, "sight": 0.6},
+        "habit": ["mountain of muscle, grazes, does not hunt", "damage is only where its feet land", "unafraid of rivers, stands in the flood"],
+        "memory": ["where the grass is thickest", "the river that could not move it"],
+        "scout": ["real giant herbivores, elephants, hippos, extinct megafauna", "fictional gentle giants and land beasts"],
+        "action": "graze_and_stand",
+    },
+}
+
 
 
 def make_monster(parent_a, parent_b, name, trait):

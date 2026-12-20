@@ -15,6 +15,10 @@ backstop. One script, one tick step, five briefs:
   state/firefly-brief.json    — recent carries + what the library already holds
   state/aimode-brief.json     — the last AI Mode answer + its open threads
   state/researchers-brief.json — the five researchers' next topics + last finds
+  state/curiosity-brief.json  — conversation topics the house is
+                                curious about + open questions its
+                                daily fetch could not answer from
+                                house records (Robb, 2026-12-19)
 
 Each brief also says what is NEW since the last brief, counted from
 the real log lines — so the thinking run never re-thinks old material.
@@ -37,6 +41,7 @@ BRIEF_FILES = {
     "firefly": os.path.join(STATE, "firefly-brief.json"),
     "aimode": os.path.join(STATE, "aimode-brief.json"),
     "researchers": os.path.join(STATE, "researchers-brief.json"),
+    "curiosity": os.path.join(STATE, "curiosity-brief.json"),
 }
 
 
@@ -217,6 +222,44 @@ def researchers_brief():
     return len(counts), brief["new"]
 
 
+def curiosity_brief():
+    st_path = os.path.join(STATE, "curiosity-state.json")
+    try:
+        with open(st_path) as f:
+            st = json.load(f)
+    except (OSError, ValueError):
+        st = {}
+    counts = {"curiosity_log": line_count(
+        os.path.join(STATE, "curiosity-log.jsonl"))}
+    brief = {
+        "time": now(),
+        "queued_topics": [
+            {"topic": t.get("topic"), "from": t.get("from"),
+             "date": t.get("date"), "why": t.get("why"),
+             "fetcher": t.get("fetcher"), "due": t.get("due")}
+            for t in st.get("queue", [])
+            if t.get("status") == "queued"],
+        "open_questions": [
+            q for q in st.get("research_questions", [])
+            if q.get("status") == "open"],
+        "last_finds": tail_jsonl(
+            os.path.join(STATE, "curiosity-log.jsonl"), 3),
+        "source_counts": counts,
+        "new": whats_new("curiosity", counts),
+        "instruction": (
+            "The house fetches one conversation topic a day "
+            "from its own records (curiosity.py, tick step). "
+            "Open questions here need real sources READ, not "
+            "guessed: research one, file what was seen back "
+            "into the curiosity log/state, mark the question "
+            "answered with its source. New topics from Robb "
+            "and Slip's talk queue via: curiosity.py add "
+            "\"topic\" --from Robb --why \"...\""),
+    }
+    house_io.atomic_write_json(BRIEF_FILES["curiosity"], brief)
+    return len(brief["queued_topics"]), brief["new"]
+
+
 def main():
     out = {}
     tc, tn = chooser_brief()
@@ -229,7 +272,9 @@ def main():
     out["aimode"] = {"open_threads": at, "new": an}
     rc, rn = researchers_brief()
     out["researchers"] = {"researchers": rc, "new": rn}
-    print(json.dumps({"time": now(), "briefs_written": 5, "out": out}, default=str))
+    cc, cn = curiosity_brief()
+    out["curiosity"] = {"queued_topics": cc, "new": cn}
+    print(json.dumps({"time": now(), "briefs_written": 6, "out": out}, default=str))
     return out
 
 

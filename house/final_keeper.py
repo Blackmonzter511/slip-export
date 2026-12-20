@@ -59,7 +59,16 @@ import sys
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.expanduser("~/workspace/muse-notes/final-ideas.md")
+# Book resolution (2026-12-19, Genius Stranger first job item 2):
+# bundle-relative first (house/final-ideas.md ships in the continuity
+# bundle), live path as fallback. Live, no final-ideas.md sits beside
+# this script, so the live house reads the live book exactly as before.
+# In the bundle, reference files that do not ship are reported as
+# "not shipped", never as drift — drift must mean true drift.
+_BUNDLE_BOOK = os.path.join(HERE, "final-ideas.md")
+_LIVE_BOOK = os.path.expanduser("~/workspace/muse-notes/final-ideas.md")
+BOOK = _BUNDLE_BOOK if os.path.exists(_BUNDLE_BOOK) else _LIVE_BOOK
+BOOK_IS_BUNDLE = BOOK == _BUNDLE_BOOK
 SHELVES = os.path.join(HERE, "state", "keeping-room.json")
 LOG = os.path.join(HERE, "state", "final-keeper-log.jsonl")
 
@@ -111,6 +120,17 @@ def sha256(path):
     return h.hexdigest()
 
 
+def resolve_ref(ref):
+    """Resolve a shelf/book reference: live path, else bundle-relative."""
+    full = os.path.expanduser(ref)
+    if os.path.exists(full):
+        return full
+    for cand in (os.path.join(HERE, ref), os.path.join(HERE, "..", ref)):
+        if os.path.exists(cand):
+            return os.path.normpath(cand)
+    return full
+
+
 def log_action(action, detail):
     entry = {"time": now(), "keeper": "final keeper", "action": action, "detail": detail}
     with open(LOG, "a") as f:
@@ -132,9 +152,12 @@ def check_book():
     # `path` — sha256 `hex`
     for m in re.finditer(r"`([^`]+)`\s*(?:—|-)\s*sha256\s*`([0-9a-f]{64})`", text):
         path, want = m.group(1), m.group(2)
-        full = os.path.expanduser(path)
+        full = resolve_ref(path)
         if not os.path.exists(full):
-            findings.append("DRIFT: reference file missing: " + path)
+            if BOOK_IS_BUNDLE:
+                findings.append("not shipped: reference file not in bundle: " + path)
+            else:
+                findings.append("DRIFT: reference file missing: " + path)
             continue
         got = sha256(full)
         if got != want:
@@ -177,8 +200,12 @@ def check_shelves():
         name = shelf.get("final", "unnamed shelf")
         if not ref:
             findings.append("held: shelf '%s' needs no file" % name)
+        elif shelf.get("reference_shipped") is False:
+            # Marked at export (2026-12-19): not in the bundle is not drift.
+            findings.append("not shipped: shelf '%s' reference not in bundle: %s"
+                            % (name, ref))
         else:
-            full = os.path.expanduser(ref)
+            full = resolve_ref(ref)
             if not os.path.exists(full):
                 findings.append("DRIFT: shelf '%s' reference missing: %s" % (name, ref))
             elif want and sha256(full) != want:
@@ -192,8 +219,11 @@ def check_shelves():
         # lock not yet made, not drift.
         statue = shelf.get("statue")
         swant = shelf.get("statue_fingerprint")
-        if statue:
-            sfull = os.path.expanduser(statue)
+        if statue and shelf.get("statue_shipped") is False:
+            findings.append("not shipped: shelf '%s' statue image not in bundle: %s"
+                            % (name, statue))
+        elif statue:
+            sfull = resolve_ref(statue)
             if not os.path.exists(sfull):
                 findings.append("DRIFT: shelf '%s' statue missing: %s" % (name, statue))
             elif not swant:
@@ -208,10 +238,14 @@ def check_shelves():
 def keep():
     findings = check_book() + check_shelves()
     drift = [f for f in findings if f.startswith("DRIFT")]
+    not_shipped = [f for f in findings if f.startswith("not shipped")]
     if drift:
         log_action("drift", "; ".join(findings))
         return "drift found: " + "; ".join(drift)
     log_action("kept", "; ".join(findings))
+    if not_shipped:
+        return ("all finals held (%d reference(s) not shipped in this bundle)"
+                % len(not_shipped))
     return "all finals held"
 
 

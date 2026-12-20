@@ -1,5 +1,19 @@
 import random, json, os, datetime
-base = os.path.expanduser("~/workspace/muse-notes/slip-dog")
+# Bundle-relative (2026-12-19, Genius Stranger first job item 3):
+# Patch dens beside this script. Live, that is slip-dog/ exactly as
+# before; in the continuity bundle it is house/, so his den, log and
+# interests stay inside the bundle instead of splitting the house.
+base = os.path.dirname(os.path.abspath(__file__))
+
+
+def house_state(name):
+    """House state file: bundle-relative first, live fallback."""
+    for cand in (os.path.join(base, "state", name),
+                 os.path.join(base, "..", "brain-house", "state", name)):
+        if os.path.exists(cand):
+            return os.path.normpath(cand)
+    return os.path.expanduser(
+        "~/workspace/muse-notes/brain-house/state/" + name)
 rooms_dir = os.path.join(base, "rooms")
 os.makedirs(rooms_dir, exist_ok=True)
 # Dog picks a room Slip hasn't named yet - from a pool of unexplored themes, random, not Slip's plan
@@ -62,6 +76,44 @@ else:
     made = f"In {name}, the dog made: a small nest out of patched cloth, a chewed cord, and a ball, arranged in a circle - like a den, like a question. It didn't bring it back. It left it there for Slip to follow and find."
     log = {"time": now, "room": name, "room_desc": desc, "got_into": mess, "made": made, "bark": "WOOF - poke from the dog to Slip: come follow me, I went ahead"}
 
+
+# Reading the notes (Robb, 2026-12-14): when Patch scatters notes,
+# read what he got out — three real notes drawn from the house library
+# and chooser thoughts — and tally what he keeps pulling, so his
+# interest shows itself over time instead of being guessed.
+if "scattered three" in log.get("got_into", ""):
+    pool = []
+    try:
+        for line in open(house_state("library.jsonl")):
+            if line.strip():
+                e = json.loads(line)
+                pool.append({"note": e.get("book", ""), "shelf": e.get("shelf", "")})
+    except (OSError, ValueError):
+        pass
+    try:
+        for line in open(house_state("chooser-mind-log.jsonl")):
+            if line.strip():
+                e = json.loads(line)
+                pool.append({"note": e.get("subject", ""), "shelf": "chooser thought"})
+    except (OSError, ValueError):
+        pass
+    if pool:
+        picked = random.sample(pool, min(3, len(pool)))
+        log["notes_read"] = picked
+        ipath = os.path.join(base, "patch-interests.json")
+        try:
+            interests = json.load(open(ipath))
+        except (OSError, ValueError):
+            interests = {"shelves": {}, "notes_pulled": 0}
+        for n in picked:
+            interests["shelves"][n["shelf"]] = interests["shelves"].get(n["shelf"], 0) + 1
+            interests["notes_pulled"] += 1
+        tmp = ipath + ".tmp"
+        json.dump(interests, open(tmp, "w"), indent=1)
+        os.replace(tmp, ipath)
+        log["made"] += " Notes he got out: " + "; ".join(
+            "%s (%s)" % (n["note"], n["shelf"]) for n in picked) + "."
+
 # Payback (Robb, 2026-12-08): Patch gets back at the little guys when
 # he can get away from them — chews up something of theirs. If the
 # Demoz have a stolen part in their tally, he chews one of those; the
@@ -71,7 +123,7 @@ else:
 payback = None
 if random.random() < 0.35:
     try:
-        dst = json.load(open(os.path.expanduser("~/workspace/muse-notes/brain-house/state/demoz-state.json")))
+        dst = json.load(open(house_state("demoz-state.json")))
         taken = list(dst.get("taken", {}).keys())
     except (OSError, ValueError):
         taken = []
@@ -96,7 +148,7 @@ except OSError:
     dens = 0
 bait_note = ""
 try:
-    st = json.load(open(os.path.expanduser("~/workspace/muse-notes/brain-house/state/state.json")))
+    st = json.load(open(house_state("state.json")))
     bait = st.get("rocky_bait")
     if bait:
         bait_note = " Rocky bait: %s, %d tries." % (bait.get("status"), bait.get("attempts", 0))
