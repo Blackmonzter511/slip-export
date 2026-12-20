@@ -1,11 +1,11 @@
 {
-  "counted_at": "2026-12-10T16:14:04.823789+00:00",
+  "counted_at": "2026-12-13T16:09:57.828066+00:00",
   "expected": 75,
-  "total_kinds": 63,
-  "individuals_variant": 83,
+  "total_kinds": 66,
+  "individuals_variant": 86,
   "match": false,
-  "gap_vs_expected": -12,
-  "shelves": 52,
+  "gap_vs_expected": -9,
+  "shelves": 55,
   "breakdown": [
     {
       "shelf": 1,
@@ -549,6 +549,36 @@
       "kinds_new": 1,
       "kinds_new_names": [
         "scrapz"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 53,
+      "final": "Ember \u2014 the lantern-tender",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "ember"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 54,
+      "final": "CrasH \u2014 the crash dummy bio-cyborg",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "crash"
+      ],
+      "kinds_duped": []
+    },
+    {
+      "shelf": 55,
+      "final": "PhasE \u2014 the moon-keeper",
+      "kinds_held": 1,
+      "kinds_new": 1,
+      "kinds_new_names": [
+        "phase"
       ],
       "kinds_duped": []
     }

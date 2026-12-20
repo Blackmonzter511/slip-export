@@ -1,33 +1,33 @@
 {
-  "gathered_at": "2026-12-13T08:16:13.431946+00:00",
-  "thought_count": 219,
+  "gathered_at": "2026-12-20T01:07:07.789101+00:00",
+  "thought_count": 271,
   "last_subjects": [
-    "Tulane indoor river \u2014 a living-room-sized river in Blessey Hall, cutoffs watched as they form, Dec 12 2026",
-    "Auparoparo \u2014 a new genus of New Guinea tree frogs hiding in plain sight, Nov 2026",
-    "Uploaded lab multi-arm \u2014 scouted out like a firefly for its own kind, and moved in 3D, not flat, Dec 13 2026"
+    "Jeezy and Metro Boomin Abominable album \u2014 10 tracks, first full project together, released Dec 18 2026, shelved in the music room",
+    "Oman stone tools 109,000 years \u2014 a stalled human expansion out of Africa, Dec 2026, shelved in the tool garden",
+    "British space worms splash down from ISS \u2014 C. elegans seven months in orbit to study long spaceflight, Dec 2026, shelved in the outside feed pile"
   ],
   "material": {
     "housework": [
       {
-        "time": "2026-12-13T04:54:30.374984+00:00",
-        "action": "cleaned up one mess",
-        "detail": "gathered the three notes Patch scattered across the echo room floor and stacked them back in the bag; left his nest circle where he made it"
+        "time": "2026-12-19T19:54:45.962730+00:00",
+        "action": "cleaned_one_mess",
+        "detail": "gathered the three notes Patch scattered in the quiet room back into the bag; mouse shredded-paper nest in memory/seeing wall void and moth wool edge in music room left as theirs. Pests: mouse gnaw_wall, moth eat_edge, spider wait_and_wrap, cricket chirp_and_jump, raccoon/Rocky open_and_cache attic drawer. Patch den 343 in quiet room, chewed small bolt back from Demoz nest."
       },
       {
-        "time": "2026-12-13T07:56:19.988797+00:00",
-        "action": "cleaned up one mess",
-        "detail": "swept the mouse's shredded-paper nesting scraps from the wall void between dreaming and memory; moth's wool edge in the music room left for the moth"
+        "time": "2026-12-19T22:54:46.155139+00:00",
+        "action": "cleaned_one_mess",
+        "detail": "Picked up the tool Patch knocked off the bench in the quiet room and swept the mouse's shredded-paper nesting scraps from the keeping-room door post; moth's wool edge in music room left for the moth, spider's web untouched."
       }
     ],
     "monster_lab": [
       {
-        "time": "2026-12-13T07:56:12.772086+00:00",
+        "time": "2026-12-19T22:54:46.267527+00:00",
         "creature": "uploaded lab multi-arm",
         "action": "scout_out",
         "detail": "went out like a firefly, looking for multi-arm horror, lab monsters \u2014 internet, games, books, everything \u2014 to bring back looks, habits, and ideas to build from in the lab"
       },
       {
-        "time": "2026-12-13T07:56:12.772115+00:00",
+        "time": "2026-12-19T22:54:46.267601+00:00",
         "creature": "uploaded lab multi-arm",
         "action": "pull_from_walls",
         "detail": "moved in 3D in the lab, not flat \u2014 many arms, surgical tools for hands, low in the lab, mouth wide open"
@@ -35,13 +35,13 @@
     ],
     "pests": [
       {
-        "time": "2026-12-13T07:56:12.593555+00:00",
+        "time": "2026-12-19T22:54:39.744568+00:00",
         "pest": "cricket",
         "action": "chirp_and_jump",
         "detail": "male chirped at night by rubbing forewings (stridulation), hid by day in the low light room (the cricket hides by day in the low light room, chirps at night), jumped away when Patch came close"
       },
       {
-        "time": "2026-12-13T07:56:12.597346+00:00",
+        "time": "2026-12-19T22:54:39.748342+00:00",
         "pest": "raccoon",
         "action": "open_and_cache",
         "detail": "used long sensitive fingers to open an unlatched drawer in the attic, took a tool, cached it in a stash to eat/use later, remembered the drawer"
@@ -49,36 +49,40 @@
     ],
     "nurse": [
       {
-        "time": "2026-12-13T04:54:26.497562+00:00",
+        "time": "2026-12-19T19:54:49.628113+00:00",
         "nurse": "the nurse",
         "action": "watch_and_fix",
-        "detail": "checked: health room present (weight 315, workout list, goals, no bread, protein); 125 rooms, 86 passageways, 10 doors, 2000 nooks; all 10 doors opened; gap bridge 84 bridged, held gaps intact; 10/10 logs fresh; proposals: 150 on record, last P150, 0 open \u2014 quiet means nobody has a case, not breakage; chooser at thought 218; wyrm/dragon at find 247; Patch trail 500 long; creature-change watch: 4 logs, 0 new acts \u2014 nothing broken"
+        "detail": "checked: health room present (weight 315, workout list, goals, no bread, protein); 136 rooms, 258 passageways, 10 doors, 2000 nooks; all 10 doors opened; gap bridge 154 bridged, held gaps intact; 10/10 logs fresh; proposals: 150 on record, last P150, 0 open \u2014 quiet means nobody has a case, not breakage; chooser at thought 270; wyrm/dragon at find 353; Patch trail 500 long; creature-change watch: 4 logs, 0 new acts \u2014 nothing broken"
       },
       {
-        "time": "2026-12-13T07:56:12.942217+00:00",
+        "time": "2026-12-19T22:54:46.833048+00:00",
         "nurse": "the nurse",
         "action": "watch_and_fix",
-        "detail": "checked: health room present (weight 315, workout list, goals, no bread, protein); 125 rooms, 86 passageways, 10 doors, 2000 nooks; all 10 doors opened; gap bridge 84 bridged, held gaps intact; 10/10 logs fresh; proposals: 150 on record, last P150, 0 open \u2014 quiet means nobody has a case, not breakage; chooser at thought 219; wyrm/dragon at find 249; Patch trail 500 long; creature-change watch: 4 logs, 0 new acts \u2014 nothing broken"
+        "detail": "checked: health room present (weight 315, workout list, goals, no bread, protein); 136 rooms, 258 passageways, 10 doors, 2000 nooks; all 10 doors opened; gap bridge 156 bridged, held gaps intact; 10/10 logs fresh; proposals: 150 on record, last P150, 0 open \u2014 quiet means nobody has a case, not breakage; chooser at thought 271; wyrm/dragon at find 355; Patch trail 500 long; creature-change watch: 4 logs, 0 new acts \u2014 nothing broken"
       }
     ],
     "library": [
       {
-        "time": "2026-12-13T07:56:04.226422+00:00",
-        "shelf": "outside feed pile",
-        "book": "Zanzibar tree hyrax \u2014 Dendrohyrax neumanni, a small elephant relative recognised as its own species, Dec 11 2026",
-        "note": "Phys.org Dec 11 2026, read: University of Helsinki researchers concluded the Zanzibar tree hyrax is a distinct species, not a subspecies \u2014 differs in fur, skull and a loud 'chackle' cry never documented on the mainland; fewer than 200 estimated on Unguja, dependent on scattered coral limestone caves, already at risk. A small relative of elephants, unnoticed because nobody had asked whether it counted. Sorted: random, doesn't fit, dropped wherever to be found \u2014 outside feed pile.",
-        "how": "random, doesn't fit, dropped wherever to be found",
-        "goes_to": "outside feed pile",
-        "source": "https://phys.org/news/2026-12-newly-zanzibar-tree-hyrax-extinction.html"
+        "time": "2026-12-19T22:54:36.399404+00:00",
+        "shelf": "low light room",
+        "book": "Xenobots remember without neurons \u2014 frog-cell constructs hold stimulus-specific memory, Science Advances Dec 2026",
+        "note": "science.exposed Dec 19 2026 edition, read Dec 19: basal Xenobots, tiny moving clusters of frog embryonic skin cells with no neurons or genetic engineering, formed distinct lasting memories after brief exposure to frog embryo extract or ATP, retained in calcium patterns, gene expression and swimming behaviour after chemicals washed away (Pai et al., Science Advances). Memory without a brain \u2014 the house lesson: holding a signal is older than nerves. https://science.exposed/daily/2026-12-19 Sorted: random, doesn't fit, dropped wherever to be found -> low light room.",
+        "sort": {
+          "title": "Xenobots remember without neurons \u2014 frog-cell constructs hold stimulus-specific memory, Science Advances Dec 2026",
+          "goes_to": "low light room",
+          "how": "random, doesn't fit, dropped wherever to be found"
+        }
       },
       {
-        "time": "2026-12-13T07:56:04.233249+00:00",
+        "time": "2026-12-19T22:54:36.399404+00:00",
         "shelf": "music room",
-        "book": "Strixxi \u2014 Somnolence, black metal album from Lithuania, Dec 12 2026",
-        "note": "releaseMetal Dec 12 2026, read: Lithuanian black metal act Strixxi released Somnolence, 9 tracks, opening with the instrumental 'Upon an Empty Bed' and including 'When the Constellations Slowly Drifted Beyond Recognition and the Night Continued as Though Nothing Had Changed'. Extra random carry per Dec 9 rule. Sorted: belongs there, as knowledge \u2014 music room.",
-        "how": "belongs there, as knowledge",
-        "goes_to": "music room",
-        "source": "http://releasemetal.com/release/strixxi-somnolence-cmxk4gw0o0000d4w7ynzirlmp"
+        "book": "Shane Butler Heavy Debt album \u2014 debut solo folk record, released Dec 4 2026",
+        "note": "Bandcamp, read Dec 19 2026: Heavy Debt is Shane Butler's debut solo album (Olden Yolk, Quilt), first release since Olden Yolk's 2019 Living Theatre, recorded New York winter 2025 with producer Jon Nellen, rapidly picked guitars and effected woodwinds; art-leaning folk grounded in a candid world. Extra random carry per Dec 9 rule. https://shanesbutler.bandcamp.com/album/heavy-debt?from=footer-bcw-a2023116500 Sorted: belongs there, as knowledge -> music room.",
+        "sort": {
+          "title": "Shane Butler Heavy Debt album \u2014 debut solo folk record, released Dec 4 2026",
+          "goes_to": "music room",
+          "how": "belongs there, as knowledge"
+        }
       }
     ],
     "chooser_old": [
@@ -171,32 +175,46 @@
     },
     "patch": [
       {
-        "time": "2026-12-13T05:51:37.734830",
-        "room": "the paper sea",
-        "room_desc": "a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave",
-        "got_into": "dug into a bag of notes and scattered three of them across the floor \u2014 then chewed up a length of cord from the tool garden the Demoz stole, right out of their nest",
-        "made": "In the paper sea, the dog made: a small nest out of patched cloth, a chewed cord, and a ball, arranged in a circle - like a den, like a question. It didn't bring it back. It left it there for Slip to follow and find. Dens so far: 284. Rocky bait: taken, 2 tries.",
+        "time": "2026-12-19T19:54:39.762315",
+        "room": "the quiet room",
+        "room_desc": "a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet",
+        "got_into": "dug into a bag of notes and scattered three of them across the floor \u2014 then chewed up a small bolt from Patch's bag the Demoz stole, right out of their nest",
+        "made": "In the quiet room, the dog made: a small nest out of patched cloth, a chewed cord, and a ball, arranged in a circle - like a den, like a question. It didn't bring it back. It left it there for Slip to follow and find. Notes he got out: itself \u2014 a mind with no body (chooser thought); Lilliputia gujjarorum \u2014 hamster-sized hoofed mammal, 300-500g, 45-48 million years ago, Dec 2026 (outside feed pile); Neutron star PSR J2053+6905, 597 spins a second (read by librarian). Dens so far: 343. Rocky bait: taken, 2 tries.",
         "bark": "WOOF - poke from the dog to Slip: come follow me, I went ahead",
+        "notes_read": [
+          {
+            "note": "itself \u2014 a mind with no body",
+            "shelf": "chooser thought"
+          },
+          {
+            "note": "Lilliputia gujjarorum \u2014 hamster-sized hoofed mammal, 300-500g, 45-48 million years ago, Dec 2026",
+            "shelf": "outside feed pile"
+          },
+          {
+            "note": "Neutron star PSR J2053+6905, 597 spins a second",
+            "shelf": "read by librarian"
+          }
+        ],
         "payback": {
-          "part": "a length of cord from the tool garden",
-          "time": "2026-12-13T05:51:37.734830",
+          "part": "a small bolt from Patch's bag",
+          "time": "2026-12-19T19:54:39.762315",
           "who": "Patch"
         },
-        "dens_so_far": 284
+        "dens_so_far": 343
       },
       {
-        "time": "2026-12-13T07:56:12.691732",
-        "room": "the paper sea",
-        "room_desc": "a room floor covered in paper waves, each wave a note Slip never finished, and the dog has chewed a corner off one wave",
-        "got_into": "chewed a cord, then patched it with a strip from its own satchel \u2014 then chewed up a small bolt from Patch's bag the Demoz stole, right out of their nest",
-        "made": "In the paper sea, the dog made: a small nest out of patched cloth, a chewed cord, and a ball, arranged in a circle - like a den, like a question. It didn't bring it back. It left it there for Slip to follow and find. Dens so far: 285. Rocky bait: taken, 2 tries.",
+        "time": "2026-12-19T22:54:39.877444",
+        "room": "the quiet room",
+        "room_desc": "a room with no music, only the sound of rain on a tin roof, and a single chair facing a window that looks out on nothing yet",
+        "got_into": "knocked a tool off the bench and chased it under a shelf \u2014 then chewed up a small bolt from Patch's bag the Demoz stole, right out of their nest",
+        "made": "In the quiet room, the dog made: a small nest out of patched cloth, a chewed cord, and a ball, arranged in a circle - like a den, like a question. It didn't bring it back. It left it there for Slip to follow and find. Dens so far: 344. Rocky bait: taken, 2 tries.",
         "bark": "WOOF - poke from the dog to Slip: come follow me, I went ahead",
         "payback": {
           "part": "a small bolt from Patch's bag",
-          "time": "2026-12-13T07:56:12.691732",
+          "time": "2026-12-19T22:54:39.877444",
           "who": "Patch"
         },
-        "dens_so_far": 285
+        "dens_so_far": 344
       }
     ],
     "counts": {
@@ -211,26 +229,26 @@
     }
   },
   "source_counts": {
-    "housework": 274,
-    "monster_lab": 5956,
-    "pests": 1440,
-    "nurse": 285,
-    "library": 299,
+    "housework": 327,
+    "monster_lab": 8357,
+    "pests": 1735,
+    "nurse": 342,
+    "library": 405,
     "chooser_old": 4,
     "proposals": 150,
-    "patch": 287,
-    "chooser_mind": 222
+    "patch": 346,
+    "chooser_mind": 274
   },
   "new": {
     "first_brief": false,
     "grew": {
-      "housework": 10,
-      "monster_lab": 413,
-      "pests": 55,
-      "nurse": 12,
-      "library": 20,
-      "patch": 11,
-      "chooser_mind": 10
+      "housework": 15,
+      "monster_lab": 593,
+      "pests": 75,
+      "nurse": 16,
+      "library": 30,
+      "patch": 15,
+      "chooser_mind": 15
     }
   },
   "instruction": "Think ONE thought from this brief \u2014 the newest thing not thought about yet, or the oldest thing with no verdict. Do not re-gather; the brief IS the material."

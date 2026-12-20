@@ -1,22 +1,26 @@
 {
-  "tests": 6,
-  "breaks": 6,
-  "rebuilds": 6,
+  "tests": 10,
+  "breaks": 10,
+  "rebuilds": 10,
   "tested": [
     "FauNa:American crow",
+    "FauNa:axolotl",
     "FauNa:beaver",
+    "FauNa:capybara",
     "FauNa:octopus",
+    "FauNa:platypus",
+    "FauNa:tardigrade",
     "FauNa:wolf",
     "Robb:the Bj\u00f6rketorp curse",
     "Robb:the dwarf that brings pain (Ribe skull)"
   ],
   "verdicts": {
-    "FACT": 4,
+    "FACT": 8,
     "MIXED": 2
   },
   "last_test": {
-    "claim": "FauNa:American crow",
-    "broke": "right arm",
+    "claim": "FauNa:axolotl",
+    "broke": "rib cage",
     "verdict": "FACT"
   },
   "manual_claims": [

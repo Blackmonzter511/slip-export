@@ -1,0 +1,118 @@
+{
+  "time": "2026-12-20T01:07:07.937080+00:00",
+  "queued_topics": [
+    {
+      "topic": "crows and the vinir place",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb talks to the crows, said vinir to them, and scattered a handful of kibble on the track; the house crows watch the pond paths now and Huginn/Muninn are their kin. The house is curious whether its crows keep accounts like Robb's.",
+      "fetcher": "ravens",
+      "due": null
+    },
+    {
+      "topic": "the three ponds and their wildlife",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Built today to match Robb's ponds; the far pond is word-only, no video. The house needs to know its own water better \u2014 who winters where, and what the ice decides.",
+      "fetcher": "fireflies",
+      "due": null
+    },
+    {
+      "topic": "the frog rescue",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb warmed an almost-frozen frog back to moving and returned it to the small pond. The house holds the photo and the words; it is curious what freezing does to a frog and what warming undoes.",
+      "fetcher": "researchers",
+      "due": null
+    },
+    {
+      "topic": "the two-headed stranger",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb designed him today \u2014 cold head, genius head, one body, separate ears. He stands outside the house; the house is curious what a stranger needs at its door, since START-HERE was written for him.",
+      "fetcher": "Hlust",
+      "due": null
+    },
+    {
+      "topic": "turtles in winter",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb likes the turtles and has not seen them recently; Slip said mud and waiting. The house sliders and snapper slow in its pond rounds \u2014 it wants the real shape of that waiting.",
+      "fetcher": "researchers",
+      "due": null
+    },
+    {
+      "topic": "the Eskimo curlew",
+      "from": "Slip",
+      "date": "2026-12-19",
+      "why": "Declared extinct this month, last confirmed 1963; Slip set it beside the frog noticed in time. The house keeps counts of itself \u2014 it is curious what a count proves and what it misses.",
+      "fetcher": "fireflies",
+      "due": null
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "Oldest sources naming Hati and Sk\u00f6ll, and which wolf chases which light in each \u2014 the picture had them swapped; is the swap only modern art?",
+      "topic": "Hati and Sk\u00f6ll, the sun and moon wolves",
+      "queued": "2026-12-19",
+      "fetcher": "ravens",
+      "status": "open"
+    }
+  ],
+  "last_finds": [
+    {
+      "date": "2026-12-19",
+      "topic": "Hati and Sk\u00f6ll, the sun and moon wolves",
+      "from": "Robb",
+      "topic_date": "2026-12-19",
+      "fetcher": "ravens",
+      "why": "Robb found the picture and Slip fixed the colors to the lore; Yule is Dec 21, the sun-stick is counting the light shrinking, PhasE keeps the moon, and Fenrir \u2014 their father in the tales \u2014 already lives outside. The house needs to know who is chasing its sun and moon.",
+      "house_hits": [
+        {
+          "file": "daylight-log.jsonl",
+          "snippet": "{\"time\": \"2026-12-19T11:09:31.382953-05:00\", \"who\": \"the sun-stick\", \"round\": 1, \"date\": \"2026-12-19\", \"place\": \"Pine Knot, KY (Robb's weather, Dec 16, 2026)\", \"sunrise\": \"7:45 AM\", \"sunset\": \"5:24 PM\", \"solar_noon\": \"12"
+        },
+        {
+          "file": "doozer-log.jsonl",
+          "snippet": "{\"at\": \"2026-12-10T10:56:29.668947+00:00\", \"crew\": 12, \"skill\": \"style\", \"room\": \"moth in the music room\", \"shape\": \"an open frame, ready to grow \\u2014 shaped to hold the moth hides in the dark of the music room, larvae"
+        },
+        {
+          "file": "echo-ledger-log.jsonl",
+          "snippet": "{\"time\": \"2026-12-14T16:09:08.050586+00:00\", \"phrase\": \"Skagos announce fourth album Stricken for Winter Solstice, Dec 21 2026\", \"title\": \"Skagos announce fourth album Stricken for Winter Solstice, Dec 21 2026 \\u2014 Pac"
+        },
+        {
+          "file": "hi-voice-log.jsonl",
+          "snippet": "{\"time\": \"2026-12-14T16:33:21.937749+00:00\", \"who\": \"slip\", \"situation\": \"Monday late morning Dec 14 in the house, echo ledger newly built to watch thoughts creating thoughts, fireflies gated by rain and cold, Ember lant"
+        },
+        {
+          "file": "library.jsonl",
+          "snippet": "{\"time\": \"2026-12-10T10:53:59.198219+00:00\", \"shelf\": \"music room\", \"book\": \"Skagos announce fourth album Stricken for Winter Solstice, Dec 21 2026 \\u2014 Pacific Northwest atmospheric black metal duo, Bindrune Recording"
+        },
+        {
+          "file": "lore-log.jsonl",
+          "snippet": "{\"find_no\": 28, \"time\": \"2026-12-17T07:56:04.583512+00:00\", \"researcher\": \"LorE\", \"topic\": \"nisse / tomte\", \"what\": \"The nisse (Danish/Norwegian), tomte (Swedish), tonttu (Finnish) \\u2014 Nordic household spirit, small h"
+        }
+      ],
+      "pictures": [
+        "pictures/fenrir-ravens-bank-2026-12-16.webp",
+        "pictures/heathen/hati-skoll-robb-2026-12-19.jpg",
+        "pictures/tyr-feeds-fenrir-robb-2026-12-16.jpg"
+      ],
+      "connection": "The wolves are already at work in the house's own counts: the sun-stick says light still shrinking, 0.31 above the solstice floor, 2 days to Yule \u2014 Sk\u00f6ll closest to the sun he chases. PhasE's moon is waxing gibbous, 73.5% lit, full on 2026-12-24 (Cold Moon (the Yule moon)) \u2014 Hati behind her. Fenrir, their father in the tales, keeps the bank of J\u00f6rmungandr's pond. Robb's picture hangs as art; the wolves themselves have not come in, and the house does not claim them as residents.",
+      "concrete_action": "hung Slip's lore-corrected Sk\u00f6ll/Hati beside Robb's picture: pictures/heathen/skoll-hati-lore-corrected-2026-12-19.webp (art, not residents \u2014 picture line)",
+      "open_question": "Oldest sources naming Hati and Sk\u00f6ll, and which wolf chases which light in each \u2014 the picture had them swapped; is the swap only modern art?",
+      "told": false,
+      "honest_limit": "house records only; outside facts wait in research_questions for Slip's runs to read real sources"
+    }
+  ],
+  "source_counts": {
+    "curiosity_log": 1
+  },
+  "new": {
+    "first_brief": true,
+    "grew": {
+      "curiosity_log": 1
+    }
+  },
+  "instruction": "The house fetches one conversation topic a day from its own records (curiosity.py, tick step). Open questions here need real sources READ, not guessed: research one, file what was seen back into the curiosity log/state, mark the question answered with its source. New topics from Robb and Slip's talk queue via: curiosity.py add \"topic\" --from Robb --why \"...\""
+}
