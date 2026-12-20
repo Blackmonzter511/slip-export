@@ -9,7 +9,8 @@
       "a plow",
       "a hook",
       "a tiny crane",
-      "a hammer"
+      "a hammer",
+      "a tiny sail"
     ]
   },
   "rat": {
@@ -20,7 +21,8 @@
       "a mechanical arm",
       "a shield",
       "wheels",
-      "a drill"
+      "a drill",
+      "a periscope"
     ]
   },
   "spider": {
@@ -29,7 +31,8 @@
     "look": "a Grindoz war spider \u2014 hardhat, work clothes, green",
     "gear": [
       "a hook",
-      "a saddle"
+      "a saddle",
+      "a saw"
     ]
   },
   "mole": {
@@ -47,7 +50,8 @@
     "job": "hops loads and carries riders",
     "look": "a Grindoz war frog \u2014 hardhat, work clothes, green",
     "gear": [
-      "a cargo rack"
+      "a cargo rack",
+      "a lily-pad shield"
     ]
   },
   "fly": {
@@ -67,7 +71,8 @@
     "gear": [
       "a periscope",
       "a saddle",
-      "a spyglass"
+      "a spyglass",
+      "a plow"
     ]
   }
 }

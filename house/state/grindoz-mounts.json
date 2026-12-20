@@ -466,5 +466,338 @@
     "room": "midbrain",
     "at": "2026-12-13T13:55:11.541413+00:00",
     "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-13T16:54:09.570532+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "working memory",
+    "at": "2026-12-13T16:54:09.570561+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-13T22:55:15.582407+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "taste",
+    "at": "2026-12-13T22:55:15.582424+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-14T01:56:20.241869+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "decision",
+    "at": "2026-12-14T01:56:20.241884+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-14T04:53:46.062919+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "dreaming",
+    "at": "2026-12-14T04:53:46.062947+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-14T07:54:38.744140+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "neurons (~86 billion)",
+    "at": "2026-12-14T07:54:38.744164+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-14T13:56:28.098568+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "live-in room 68",
+    "at": "2026-12-14T13:56:28.098632+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-14T22:58:37.922874+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "smart room 74",
+    "at": "2026-12-14T22:58:37.922892+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-15T01:56:29.745784+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "spider thread in the corner",
+    "at": "2026-12-15T01:56:29.745814+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-15T07:56:29.580160+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "outside feed pile",
+    "at": "2026-12-15T07:56:29.580177+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-15T10:55:36.444178+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, Rob Zombie films, dread and jump scares spaced out",
+    "at": "2026-12-15T10:55:36.444207+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-15T16:56:05.502761+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "diy room \u2014 do it yourself, builds, fixes, making and mending things with your own hands",
+    "at": "2026-12-15T16:56:05.502790+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-15T19:56:31.778266+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "workshop \u2014 hand tools, mending tools, modern advanced PC, smart tools, M8 player",
+    "at": "2026-12-15T19:56:31.778297+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-16T00:21:58.673043+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "the keeping room",
+    "at": "2026-12-16T00:21:58.673058+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-16T04:58:50.150241+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "island room",
+    "at": "2026-12-16T04:58:50.150258+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-16T07:58:07.363101+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "open room 122",
+    "at": "2026-12-16T07:58:07.363121+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-16T13:57:43.278483+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "rainforest room \u2014 a room with a rainforest in it: dripping canopy, vines, orchids, warm rain that falls inside, frogsong-sized silence between drips, green on green. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+    "at": "2026-12-16T13:57:43.278504+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-16T19:57:10.319477+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "volcanic room \u2014 a room with a volcano in it: black rock, slow lava seams glowing, sulfur smell, ash falling soft, heat from below. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+    "at": "2026-12-16T19:57:10.319506+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-17T01:56:28.410033+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "frontal lobe",
+    "at": "2026-12-17T01:56:28.410068+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-17T04:56:22.199378+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "somatosensory cortex",
+    "at": "2026-12-17T04:56:22.199397+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-17T10:56:43.785448+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "thalamus (relay, almost all senses except smell)",
+    "at": "2026-12-17T10:56:43.785464+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-17T14:09:20.006291+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "globus pallidus",
+    "at": "2026-12-17T14:09:20.006317+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-17T19:55:58.670439+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "fornix",
+    "at": "2026-12-17T19:55:58.670462+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-17T22:56:15.431380+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "episodic memory",
+    "at": "2026-12-17T22:56:15.431397+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-18T01:55:21.925773+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "hearing",
+    "at": "2026-12-18T01:55:21.925789+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-18T07:55:31.280809+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "attention",
+    "at": "2026-12-18T07:55:31.280827+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-18T10:54:42.256905+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "motivation",
+    "at": "2026-12-18T10:54:42.256929+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-18T16:55:19.705740+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "exploration",
+    "at": "2026-12-18T16:55:19.705761+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-18T22:55:45.447363+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "microglia",
+    "at": "2026-12-18T22:55:45.447382+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-19T02:09:13.283523+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "smart room 71",
+    "at": "2026-12-19T02:09:13.283561+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-19T07:57:26.136379+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "smart room 77",
+    "at": "2026-12-19T07:57:26.136394+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-19T10:54:47.259527+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "test room",
+    "at": "2026-12-19T10:54:47.259550+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-19T16:56:16.982763+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "blank room 3",
+    "at": "2026-12-19T16:56:16.982787+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-19T19:56:02.766054+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "old stories room \u2014 history, folklore, Vikings, pirates, family stories, Becky Hollowfield lore",
+    "at": "2026-12-19T19:56:02.766074+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-20T01:55:41.142083+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "religions room \u2014 faiths, beliefs, the Bible, Peggy's Bible studies, what people hold sacred",
+    "at": "2026-12-20T01:55:41.142115+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-20T04:55:56.565520+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "quiet room \u2014 no music, only the sound of rain on a tin roof, a single chair facing a window that looks out on nothing yet",
+    "at": "2026-12-20T04:55:56.565536+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-20T07:56:10.890258+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "fossil room",
+    "at": "2026-12-20T07:56:10.890289+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-20T13:56:58.240317+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "open room 119",
+    "at": "2026-12-20T13:56:58.240346+00:00",
+    "status": "standing"
   }
 ]

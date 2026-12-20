@@ -5,79 +5,79 @@
   {
    "does": "digs",
    "name": "the walker",
-   "source": "~/workspace/user/files/7290_0_nkyn.jpg",
+   "source": "not-shipped/7290_0_nkyn.jpg",
    "what": "a walking excavator on four legs, big bucket, number 59"
   },
   {
    "does": "lifts",
    "name": "the gantry",
-   "source": "~/workspace/user/files/7289_1_y2jq.jpg",
+   "source": "not-shipped/7289_1_y2jq.jpg",
    "what": "a rusted crane rig, big arm, railings"
   },
   {
    "does": "drills",
    "name": "the drill tank",
-   "source": "~/workspace/user/files/7288_2_636e.jpg",
+   "source": "not-shipped/7288_2_636e.jpg",
    "what": "a tracked machine with a giant cone drill"
   },
   {
    "does": "burrows",
    "name": "the 99er",
-   "source": "~/workspace/user/files/7287_3_8wdf.jpg",
+   "source": "not-shipped/7287_3_8wdf.jpg",
    "what": "a spiked burrower, BRW 104, hatch opens at any angle"
   },
   {
    "does": "hauls",
    "name": "the long hauler",
-   "source": "~/workspace/user/files/7286_4_301f.jpg",
+   "source": "not-shipped/7286_4_301f.jpg",
    "what": "a long many-tracked transport, articulated"
   },
   {
    "does": "lifts and reaches",
    "name": "the spider crane",
-   "source": "~/workspace/user/files/7285_5_dyaz.jpg",
+   "source": "not-shipped/7285_5_dyaz.jpg",
    "what": "a yellow machine on many legs with a crane arm"
   },
   {
    "does": "lifts",
    "name": "the rusty crane truck",
-   "source": "~/workspace/user/files/7284_6_urd4.jpg",
+   "source": "not-shipped/7284_6_urd4.jpg",
    "what": "an old red crane truck with a hook"
   },
   {
    "does": "pushes",
    "name": "the Gopher",
-   "source": "~/workspace/user/files/7283_12_odha.jpg",
+   "source": "not-shipped/7283_12_odha.jpg",
    "what": "a tracked dozer with a big blade"
   },
   {
    "does": "fights and hauls",
    "name": "the war rig",
-   "source": "~/workspace/user/files/7282_11_lbgy.webp",
+   "source": "not-shipped/7282_11_lbgy.webp",
    "what": "a green rig on six big wheels, guns and arms"
   },
   {
    "does": "hauls and digs",
    "name": "the desert rig",
-   "source": "~/workspace/user/files/7281_10_pbi6.jpg",
+   "source": "not-shipped/7281_10_pbi6.jpg",
    "what": "a rig on chain wheels with a crane arm"
   },
   {
    "does": "digs",
    "name": "the wheel digger",
-   "source": "~/workspace/user/files/7280_13_au3d.jpg",
+   "source": "not-shipped/7280_13_au3d.jpg",
    "what": "a machine with a giant toothed wheel on many wheels"
   },
   {
    "does": "hauls",
    "name": "the rapid armored transport",
-   "source": "~/workspace/user/files/7300_82_uo12.webp",
+   "source": "not-shipped/7300_82_uo12.webp",
    "what": "a multi-wheel armored transport with a crane, tracks and a dozer blade"
   },
   {
    "does": "chews, drills and flies a banner",
    "name": "the armored rat drill rig",
-   "source": "~/workspace/imagine_media/media-generation-demoz-armored-rat-drill-1-0-0ec777cc-ec32-49f6-9281-3316c459b591.webp",
+   "source": "workspace/imagine_media/media-generation-demoz-armored-rat-drill-1-0-0ec777cc-ec32-49f6-9281-3316c459b591.webp",
    "what": "a rat armored with scrap plates, drills and lights mounted, a crew member riding its back working the drill, banner flying, rat chewing and biting while the drills hammer"
   },
   {

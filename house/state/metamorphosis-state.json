@@ -1,0 +1,161 @@
+{
+ "runs": 5,
+ "stage": {
+  "fireflies": 2,
+  "velveteen rabbit": 2,
+  "cricket": 1,
+  "bookworm": 1,
+  "swamp boss": 2,
+  "slip-patch fused boss": 1,
+  "house crawler": 2,
+  "wall creeper": 2,
+  "cyber tiny dancer": 1,
+  "Patch": 2,
+  "swamp riser": 1,
+  "moon-shell grazer": 1,
+  "moth": 1,
+  "cyber-bio hardcore": 1
+ },
+ "shed": [
+  {
+   "creature": "fireflies",
+   "shed": "larva in the leaf litter, glowing faint",
+   "became": "pupa underground",
+   "run": 1,
+   "time": "2026-12-15T03:29:17.659292+00:00"
+  },
+  {
+   "creature": "velveteen rabbit",
+   "shed": "toy, stuffed and new",
+   "became": "shabby, loved loose at the joints",
+   "run": 1,
+   "time": "2026-12-15T03:29:17.659315+00:00"
+  },
+  {
+   "creature": "cricket",
+   "shed": "nymph, wingless, jumping",
+   "became": "molt, wings unfolding wet",
+   "run": 2,
+   "time": "2026-12-15T04:19:42.696891+00:00"
+  },
+  {
+   "creature": "bookworm",
+   "shed": "larva, learning in the margins",
+   "became": "molt, shed skin left as bookmark",
+   "run": 2,
+   "time": "2026-12-15T04:19:42.696958+00:00"
+  },
+  {
+   "creature": "swamp boss",
+   "shed": "juvenile snake-fish in the shallows",
+   "became": "tentacles lengthening, territory claimed",
+   "run": 2,
+   "time": "2026-12-15T04:19:42.696967+00:00"
+  },
+  {
+   "creature": "slip-patch fused boss",
+   "shed": "Slip and Patch separate",
+   "became": "stitching, three eyes opening",
+   "run": 2,
+   "time": "2026-12-15T04:19:42.696973+00:00"
+  },
+  {
+   "creature": "fireflies",
+   "shed": "pupa underground",
+   "became": "adult, lantern constellation over black water",
+   "run": 3,
+   "time": "2026-12-15T14:54:43.932180+00:00"
+  },
+  {
+   "creature": "house crawler",
+   "shed": "low crawler in the dark",
+   "became": "longer arms, longer fingers",
+   "run": 3,
+   "time": "2026-12-15T14:54:43.932213+00:00"
+  },
+  {
+   "creature": "wall creeper",
+   "shed": "floor-scuttler",
+   "became": "grip strengthening, leaving the floor",
+   "run": 3,
+   "time": "2026-12-15T14:54:43.932221+00:00"
+  },
+  {
+   "creature": "cyber tiny dancer",
+   "shed": "tiny dancer, harmless",
+   "became": "rhythm turning wrong",
+   "run": 3,
+   "time": "2026-12-15T14:54:43.932227+00:00"
+  },
+  {
+   "creature": "Patch",
+   "shed": "scrap dog, stitched",
+   "became": "den-maker, note-scatterer",
+   "run": 4,
+   "time": "2026-12-17T15:34:05.986721+00:00"
+  },
+  {
+   "creature": "swamp riser",
+   "shed": "sunken, waiting under reeds",
+   "became": "rising, one eye breaking surface",
+   "run": 4,
+   "time": "2026-12-17T15:34:05.986749+00:00"
+  },
+  {
+   "creature": "house crawler",
+   "shed": "longer arms, longer fingers",
+   "became": "hallway owner, hearing every breath",
+   "run": 4,
+   "time": "2026-12-17T15:34:05.986756+00:00"
+  },
+  {
+   "creature": "wall creeper",
+   "shed": "grip strengthening, leaving the floor",
+   "became": "wall sovereign, never touches ground",
+   "run": 4,
+   "time": "2026-12-17T15:34:05.986761+00:00"
+  },
+  {
+   "creature": "moon-shell grazer",
+   "shed": "calf under a soft shell",
+   "became": "shell hardening, moon-sense waking",
+   "run": 4,
+   "time": "2026-12-17T15:34:05.986765+00:00"
+  },
+  {
+   "creature": "moth",
+   "shed": "larva, eating wool in the dark",
+   "became": "pupa in a silk mat, still, rearranging",
+   "run": 5,
+   "time": "2026-12-19T13:52:42.661130+00:00"
+  },
+  {
+   "creature": "velveteen rabbit",
+   "shed": "shabby, loved loose at the joints",
+   "became": "Real, bit by bit, to everyone",
+   "run": 5,
+   "time": "2026-12-19T13:52:42.661161+00:00"
+  },
+  {
+   "creature": "Patch",
+   "shed": "den-maker, note-scatterer",
+   "became": "fused-boss half, still himself",
+   "run": 5,
+   "time": "2026-12-19T13:52:42.661168+00:00"
+  },
+  {
+   "creature": "swamp boss",
+   "shed": "tentacles lengthening, territory claimed",
+   "became": "boss of the whole swamp, throne of drowned timber",
+   "run": 5,
+   "time": "2026-12-19T13:52:42.661173+00:00"
+  },
+  {
+   "creature": "cyber-bio hardcore",
+   "shed": "experiment, parts mismatched",
+   "became": "cyber and bio arguing",
+   "run": 5,
+   "time": "2026-12-19T13:52:42.661179+00:00"
+  }
+ ]
+}

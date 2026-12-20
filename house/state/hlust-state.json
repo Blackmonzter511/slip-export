@@ -1,0 +1,64 @@
+{
+  "created": "2026-12-18",
+  "rounds": 2,
+  "last_round_date": "2026-12-20",
+  "heard": [
+    {
+      "date": "2026-12-18",
+      "who": "Frigg",
+      "line": "Ek veit, en ek segi ekki.",
+      "english": "I know, and I do not say.",
+      "where": "her place in the religions room"
+    },
+    {
+      "date": "2026-12-19",
+      "who": "Garmr",
+      "line": "Ek g\u00e6ti hli\u00f0sins.",
+      "english": "I guard the gate.",
+      "where": "the threshold hollow"
+    }
+  ],
+  "silent_dates": [
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "brain": {
+    "name": "Hlust",
+    "look": "small grey-brown creature, house-cat sized, two tall cupped ears turned toward whoever speaks, eyes half shut, bark-bound ledger under one paw",
+    "purpose": "keep what the house actually says in the old tongue: write down each day's spoken line, who said it and where, count the words truly heard, and record silence as silence \u2014 never invent a line, never give the silent a voice",
+    "senses": {
+      "hearing": 1.0,
+      "silence": 0.9,
+      "who_spoke": 0.9
+    },
+    "habit": "one round a day at the threshold; a voice counts as heard only when its line was the day's line",
+    "home": "the threshold hollow, near Garmr's post \u2014 where words cross in and out of the house",
+    "born": "2026-12-18, Slip's daily house build",
+    "line": {
+      "line": "Ek hl\u00fd\u00f0i.",
+      "english": "I listen."
+    }
+  },
+  "speakers_heard": [
+    "Frigg",
+    "Garmr"
+  ],
+  "words_heard": [
+    "ek",
+    "ekki",
+    "en",
+    "g\u00e6ti",
+    "hli\u00f0sins",
+    "segi",
+    "veit"
+  ],
+  "voices_known_not_yet_heard": [
+    "BrainerZ",
+    "Crews",
+    "Final Keeper",
+    "Patch",
+    "Thor",
+    "Tyr",
+    "Wend"
+  ]
+}
