@@ -1,0 +1,29 @@
+{
+  "created": "2026-12-13",
+  "rounds": 5,
+  "last_round_date": "2026-12-19",
+  "brain": {
+    "name": "PhasE",
+    "look": "small pale round creature, cratered moon-disc belly that waxes and wanes true to the sky, big dark eyes, tiny careful hands, chalks the count on a slate",
+    "purpose": "keep the house's moon time: age, light, phase, nights to full and new, the full moon's old name; tell Ember how much light the sky gives her free",
+    "senses": {
+      "moonlight": 1.0,
+      "shadow": 0.9,
+      "counting": 0.9
+    },
+    "habit": "one round a day; the belly never lies about the sky",
+    "home": "the low light room window ledge, beside Ember",
+    "size": "small \u2014 fits the window ledge, the mouse hole, the nooks",
+    "born": "2026-12-13, Slip's daily house build"
+  },
+  "last_moon": {
+    "age_days": 9.69,
+    "illumination_pct": 73.5,
+    "phase": "waxing gibbous",
+    "waxing": true,
+    "days_to_full": 5.1,
+    "days_to_new": 19.8,
+    "next_full_date": "2026-12-24",
+    "next_full_name": "Cold Moon (the Yule moon)"
+  }
+}

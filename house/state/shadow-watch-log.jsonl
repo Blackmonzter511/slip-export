@@ -14,3 +14,9 @@
 {"time": "2026-12-12T03:37:58.111206+00:00", "who": "spider", "tried": "waited to see if it got caught", "shadow_did": "mirror", "finding": "spider waited to see if it got caught, and its shadow followed, flat on the floor."}
 {"time": "2026-12-13T10:33:04.522949+00:00", "who": "cricket", "tried": "sang at it", "shadow_did": "own", "finding": "cricket sang at it, and its shadow walked to the water on its own, then came back."}
 {"time": "2026-12-13T10:33:04.540695+00:00", "who": "Rocky", "tried": "tried to cache a bolt in it", "shadow_did": "own", "finding": "Rocky tried to cache a bolt in it, and its shadow stretched long across the floor and lay down flat."}
+{"time": "2026-12-14T06:06:28.570505+00:00", "who": "Pip", "tried": "tried to stack it", "shadow_did": "mirror", "finding": "Pip tried to stack it, and its shadow moved when Pip moved, and stopped when Pip stopped."}
+{"time": "2026-12-14T06:06:28.580161+00:00", "who": "Lou", "tried": "sat beside it", "shadow_did": "own", "finding": "Lou sat beside it, and its shadow walked to the water on its own, then came back."}
+{"time": "2026-12-16T10:32:01.448949+00:00", "who": "house crawler", "tried": "reached for it", "shadow_did": "mirror", "finding": "house crawler reached for it, and its shadow did the same thing, a step behind."}
+{"time": "2026-12-16T10:32:01.457982+00:00", "who": "GreY", "tried": "looked for it in the manual", "shadow_did": "answer", "finding": "GreY looked for it in the manual, and its shadow did it back a half-beat late."}
+{"time": "2026-12-18T03:00:27.685741+00:00", "who": "Patch", "tried": "sniffed it", "shadow_did": "mirror", "finding": "Patch sniffed it, and its shadow did the same thing, a step behind."}
+{"time": "2026-12-18T03:00:27.703589+00:00", "who": "mouse", "tried": "ran through it", "shadow_did": "mirror", "finding": "mouse ran through it, and its shadow did the same thing, a step behind."}

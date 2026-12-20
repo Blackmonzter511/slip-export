@@ -6,7 +6,7 @@
   "steps": [
     {
       "step": "snapshot",
-      "file": "/home/hatch/workspace/muse-notes/brain-house/state/state.json.bak-2026-11-06-scent-test",
+      "file": "workspace/muse-notes/brain-house/state/state.json.bak-2026-11-06-scent-test",
       "at": "2026-11-06T14:43:52.455951+00:00"
     },
     {

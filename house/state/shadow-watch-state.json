@@ -1,10 +1,10 @@
 {
   "created": "2026-12-06",
-  "runs": 8,
-  "index": 6,
+  "runs": 11,
+  "index": 2,
   "tally": {
-    "mirror": 11,
-    "answer": 1,
-    "own": 4
+    "mirror": 15,
+    "answer": 2,
+    "own": 5
   }
 }

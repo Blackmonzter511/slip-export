@@ -1,72 +1,72 @@
 {
   "fauna": {
-    "finds": 17,
+    "finds": 40,
     "next_idx": 10,
     "last_topics": [
-      "naked mole-rat",
-      "capybara",
-      "anglerfish",
-      "aye-aye",
-      "pangolin",
-      "shoebill",
-      "vampire squid",
-      "okapi"
+      "tuatara",
+      "Verreaux's sifaka",
+      "snow leopard",
+      "common potoo",
+      "saola",
+      "narwhal",
+      "muskrat",
+      "vaquita"
     ]
   },
   "flora": {
-    "finds": 15,
+    "finds": 38,
     "next_idx": 10,
     "last_topics": [
-      "strangler fig",
-      "wollemi pine",
-      "resurrection plant",
-      "dragon blood tree",
-      "ghost orchid",
-      "Welwitschia",
-      "Rafflesia arnoldii",
-      "Lithops (living stones)"
+      "devil's claw plant (Proboscidea)",
+      "Cuscuta dodder (Cuscuta campestris)",
+      "Myrothamnus flabellifolia resurrection bush",
+      "snow plant (Sarcodes sanguinea)",
+      "monkey puzzle tree (Araucaria araucana)",
+      "ginkgo (Ginkgo biloba)",
+      "Methuselah pine",
+      "Cytinus hypocistis"
     ]
   },
   "fossil": {
-    "finds": 15,
+    "finds": 37,
     "next_idx": 10,
     "last_topics": [
-      "Lepidodendron",
-      "giant ferns",
-      "Dunkleosteus",
-      "woolly mammoth",
-      "Lepidodendron",
-      "Tiktaalik",
-      "Anomalocaris",
-      "Helicoprion"
+      "Charnia masoni",
+      "Leanchoilia superlata",
+      "Mamenchisaurus",
+      "ammonite",
+      "Spriggina",
+      "Nectocaris pteryx",
+      "Arthropleura",
+      "Prototaxites"
     ]
   },
   "lore": {
-    "finds": 17,
+    "finds": 39,
     "next_idx": 10,
     "last_topics": [
-      "jabberwock",
-      "banshee (bean s\u00ed)",
-      "the Wild Hunt",
-      "kitsune",
-      "triffid",
-      "manticore",
-      "basilisk",
-      "wendigo"
+      "kappa",
+      "pukwudgie",
+      "vodyanoy",
+      "tengu",
+      "baku",
+      "amabie",
+      "leshy",
+      "Baba Yaga"
     ]
   },
   "comic": {
-    "finds": 13,
-    "next_idx": 9,
+    "finds": 35,
+    "next_idx": 10,
     "last_topics": [
-      "The Walking Dead",
-      "Lady Death",
-      "Sandman",
-      "Maus",
-      "Watchmen",
-      "The Walking Dead",
-      "Sandman",
-      "Watchmen"
+      "Saga",
+      "Calvin and Hobbes",
+      "A Contract with God",
+      "From Hell",
+      "Lone Wolf and Cub",
+      "Berserk",
+      "Preacher",
+      "Little Nemo in Slumberland"
     ]
   },
   "paranormal": {

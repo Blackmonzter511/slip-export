@@ -1,5 +1,5 @@
 {
-  "/home/hatch/workspace/muse-notes/brain-house/state/demoz-log.jsonl": [
+  "workspace/muse-notes/brain-house/state/demoz-log.jsonl": [
     "build",
     "demo",
     "fence",
@@ -22,7 +22,7 @@
     "void_trap",
     "void_travel"
   ],
-  "/home/hatch/workspace/muse-notes/brain-house/state/pest-log.jsonl": [
+  "workspace/muse-notes/brain-house/state/pest-log.jsonl": [
     "beat_latch_and_cache",
     "chirp_and_jump",
     "eat_edge",
@@ -32,22 +32,26 @@
     "try_latch",
     "wait_and_wrap"
   ],
-  "/home/hatch/workspace/muse-notes/brain-house/state/monster-lab-log.jsonl": [
+  "workspace/muse-notes/brain-house/state/monster-lab-log.jsonl": [
+    "ambush_river",
     "broke_machine",
     "climb_wall",
     "crawl_low",
     "dance_then_strike",
     "eyes_check",
+    "graze_and_stand",
+    "graze_by_moonlight",
     "hunt_close",
     "made_in_lab",
     "own_house",
     "own_walls",
     "pull_from_walls",
     "rise_and_wait",
+    "rise_to_moon",
     "rule_swamp",
     "scout_out"
   ],
-  "/home/hatch/workspace/muse-notes/slip-dog/dog-log.jsonl": [
+  "workspace/muse-notes/slip-dog/dog-log.jsonl": [
     "barked at a shadow until the shadow barked ba",
     "chewed a cord, then patched it with a strip f",
     "dug into a bag of notes and scattered three o",

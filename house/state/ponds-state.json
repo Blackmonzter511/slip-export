@@ -1,0 +1,156 @@
+{
+  "created": "2026-12-19",
+  "rounds": 5,
+  "last_round_date": "2026-12-19",
+  "ponds": {
+    "little": {
+      "name": "the Little Pond",
+      "size": "small",
+      "built": "2026-12-19, Robb's direction",
+      "position": "in back of the house",
+      "distance_from_house": "close behind the house, a short path",
+      "character": "shallow and bright in back of the house; first to freeze, first to warm; Huginn and Muninn hop its edge when it is open",
+      "fish": "brim, quick in the shallows, always near the surface",
+      "wildlife": [
+        "brim",
+        "frogs (mud and edge; small pond, better chance not eaten)",
+        "yellow-belly sliders",
+        "muskrats (bank den)",
+        "ducks (mild days)",
+        "blackbirds (edges and reeds)",
+        "crows (watching the paths)"
+      ],
+      "ice": "skin of ice at the edges",
+      "fed_today": true,
+      "food": "old taco shells from the lunch rooms, like Robb's",
+      "last_fed": "2026-12-19",
+      "days_since_fed": 0,
+      "times_fed": 1
+    },
+    "jormungandr": {
+      "name": "Jormungandr's pond",
+      "size": "large",
+      "built": "2026-12-16 (the outside); counted large 2026-12-19",
+      "position": "beside the Little Pond in back of the house, almost touching it \u2014 a narrow grass neck between the waters",
+      "distance_from_house": "close behind the house, beside the small pond",
+      "character": "the ring pond almost touching the Little Pond: Jormungandr holds his ring, geese on the water, Fenrir bound on the bank by Gleipnir, Sleipnir at the edge, Thor hallowing it",
+      "fish": "bass in the deep water under the serpent's ring",
+      "wildlife": [
+        "bass",
+        "frogs (few \u2014 bass are the danger)",
+        "snapping turtle (far bank)",
+        "yellow-belly sliders",
+        "muskrats (bank den)",
+        "geese",
+        "ducks",
+        "blackbirds (edges and reeds)",
+        "crows (watching the paths)",
+        "bald eagles (rare, time to time)"
+      ],
+      "ice": "open, cold water, mist off it",
+      "fed_today": false,
+      "food": null,
+      "last_fed": null,
+      "days_since_fed": 1,
+      "times_fed": 0
+    },
+    "still": {
+      "name": "the Still Pond",
+      "size": "large",
+      "built": "2026-12-19, Robb's direction",
+      "position": "off the opposite side of the house from the near pair \u2014 the third pond, farther away",
+      "distance_from_house": "about 100 yards from the building, around the house",
+      "character": "dark, deep and slow, off the opposite side of the house about 100 yards out; deep water skins with ice last and holds mist longest; quiet water the bound wolf cannot walk to",
+      "fish": "bass, big and slow, that rise late and sink early",
+      "wildlife": [
+        "bass",
+        "frogs (few \u2014 bass are the danger)",
+        "big snapping turtle",
+        "muskrats (most dens, quiet banks)",
+        "yellow-belly sliders",
+        "ducks",
+        "geese",
+        "blackbirds (edges and reeds)",
+        "crows (watching the paths)",
+        "bald eagles (rare, time to time)"
+      ],
+      "ice": "open, cold water, mist off it",
+      "fed_today": true,
+      "food": "old taco shells from the lunch rooms, like Robb's",
+      "last_fed": "2026-12-19",
+      "days_since_fed": 0,
+      "times_fed": 1
+    }
+  },
+  "sizes": "two large, one small \u2014 like Robb's three (his sizing, Dec 19, 2026)",
+  "paths": [
+    {
+      "from": "threshold",
+      "to": "the Little Pond",
+      "how": "short path around to the back of the house"
+    },
+    {
+      "from": "threshold",
+      "to": "Jormungandr's pond",
+      "how": "around to the back of the house, then the worn path along the near bank"
+    },
+    {
+      "from": "the Little Pond",
+      "to": "Jormungandr's pond",
+      "how": "almost touching \u2014 a narrow grass neck between the waters, a few steps bank to bank"
+    },
+    {
+      "from": "threshold",
+      "to": "the Still Pond",
+      "how": "around the house to the opposite side, about 100 yards \u2014 a real walk, out of sight of the near pair"
+    },
+    {
+      "from": "Jormungandr's pond",
+      "to": "the Still Pond",
+      "how": "back around the building to the opposite side, about 100 yards pond to pond"
+    },
+    {
+      "from": "the Little Pond",
+      "to": "the Still Pond",
+      "how": "around the building, the long way \u2014 the house stands between"
+    }
+  ],
+  "sight_lines": [
+    "the Little Pond and Jormungandr's pond almost touch and see each other plain \u2014 the near pair, in back of the house",
+    "threshold sees the near pair in back of the house",
+    "the Still Pond is off the opposite side of the house, about 100 yards out \u2014 the building blocks the sight line from the near pair and from the threshold; path goes around",
+    "from the Still Pond the house is in view, the near ponds are not"
+  ],
+  "weather": {
+    "temp_f": 29.7,
+    "conditions": "mostly clear",
+    "stale": false,
+    "place": "Pine Knot, KY \u2014 Robb's weather (he said so Dec 16, 2026)"
+  },
+  "visitors": {
+    "geese": "on the Still Pond",
+    "Fenrir": "bound by Gleipnir on the bank of Jormungandr's pond, same as the lore \u2014 he does not roam; Tyr comes to him with food",
+    "Huginn and Muninn": "hop the edge of the Little Pond, in back of the house",
+    "Sleipnir": "at the edge of Jormungandr's pond, eight legs in the snow",
+    "Jormungandr": "holds his ring in his own pond, almost touching the Little Pond",
+    "crows": "everywhere along the paths, watching who walks \u2014 kin to Huginn and Muninn, not the same birds",
+    "blackbirds": "flocks at the pond edges and reeds"
+  },
+  "resting_today": "Jormungandr's pond",
+  "layout": "Robb's real layout, Dec 19, 2026: small pond in back of the building, one large almost touching it, third pond off the opposite side of the building about 100 yards away (Robb has no video of the third)",
+  "wildlife_today": {
+    "muskrats": "active at all three ponds \u2014 bank dens, swimming the ice edges, first to the shells",
+    "bass": "deep and slow in both large ponds, rising only for feeding",
+    "brim": "quick in the Little Pond shallows, under the edge ice",
+    "snapping turtles": "slow and still in the mud of both large ponds, barely moving in the cold",
+    "yellow-belly sliders": "tucked still at the banks, no basking in this cold",
+    "ducks": "resting on the Still Pond",
+    "geese": "on the Still Pond",
+    "frogs": "freeze-still and slow, sheltered in the mud and edge of the Little Pond especially \u2014 the small pond, better chance not eaten; a warmed frog moves again, like the one Robb warmed in his hand Dec 19, 2026",
+    "crows": "everywhere, watching the paths \u2014 they notice who walks and remember faces and routines; kin to Huginn and Muninn, not the same birds",
+    "blackbirds": "flocks in the reeds and bare edge brush, loud in the cold",
+    "bald eagles": "not seen today \u2014 time to time, rare over the large ponds"
+  },
+  "crow_raven_note": "the wild crows at the ponds are kin to Huginn and Muninn, the house ravens, but not the same birds \u2014 never merged; the crows watch the walks on their own",
+  "frog_rescue": "Dec 19, 2026 Robb found a small frog almost frozen, warmed him in his hand till he moved again, took him back to the small pond where he has a better chance not being eaten; photo hung as art/memory at pictures/ponds/robb-frog-rescue-2026-12-19.jpg \u2014 picture line: art, not a resident by itself"
+}
