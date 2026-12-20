@@ -50,7 +50,7 @@ done well where everyone can see it — `tasks/` holds them, starting with
 ## What maintainers never do
 
 - Never rewrite a final. If a final changes, add a new dated line under
-  it. The old line stays as history. (`~/workspace/muse-notes/final-ideas.md`
+  it. The old line stays as history. (`workspace/muse-notes/final-ideas.md`
   in the live house; the book's rule, not a suggestion.)
 - Never quietly fix a drift. A drift gets flagged, out loud, to Slip.
 - Never touch Robb's private material: no phone numbers, emails, street
@@ -74,7 +74,7 @@ done well where everyone can see it — `tasks/` holds them, starting with
 
 ## The house, in one paragraph
 
-A brain-house of 125 rooms in 8 districts, looping every 3 hours with an
+A brain-house of 136 rooms in 8 districts, looping every 3 hours with an
 event-driven tick loop alongside it. The chooser thinks (a mind with no
 body). The Final Keeper holds every Robb-approved final in the keeping
 room and checks it every run. Five Borg-locked cyborg researchers file
