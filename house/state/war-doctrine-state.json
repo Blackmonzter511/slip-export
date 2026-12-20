@@ -1,0 +1,103 @@
+{
+  "claims": {
+    "little battleship, grey hull": "Grindoz",
+    "little battleship, black hull": "Demoz",
+    "missile submarine, long and low": "Demoz",
+    "missile submarine, short and fat": "Demoz",
+    "aircraft carrier, flat deck": "Grindoz",
+    "aircraft carrier, angled deck": "Grindoz",
+    "flagship \u2014 biggest hull, banner mast": "Grindoz"
+  },
+  "battles": 6,
+  "doctrine": {
+    "Grindoz": {
+      "branches": [
+        "army engineers",
+        "navy",
+        "air force"
+      ],
+      "tactics": [
+        "recon before building",
+        "fortify the bank first",
+        "combined arms: air spots, ground builds, water carries",
+        "logistics wins: supply line before advance",
+        "hold the high ground, build the road to it"
+      ],
+      "future": [
+        "drone scouts with lantern eyes",
+        "self-building bridge sections",
+        "magnetic grapple cranes",
+        "swarm repair bots"
+      ],
+      "old_war": [
+        "shield wall across the deck",
+        "fortified camp before battle",
+        "siege engines on the carrier deck",
+        "causeway of lashed hulls",
+        "moat and palisade on the landmass",
+        "horn signals, banner commands"
+      ],
+      "pirate": [
+        "convoy escort: guard the supply boats, get paid in salvage",
+        "letter of marque: licensed raiding, rules and shares",
+        "treasure map discipline: bury the spare parts, mark the spot",
+        "articles of agreement: crew votes, captain serves",
+        "prize crew: sail the taken ship home, split the take fair"
+      ]
+    },
+    "Demoz": {
+      "branches": [
+        "marines",
+        "special forces",
+        "navy raiders"
+      ],
+      "tactics": [
+        "amphibious landing: beach fast, demo faster",
+        "hit and run, never hold ground",
+        "sabotage the supply line, not the fort",
+        "night raid, small team, one target",
+        "boarding action: take the ship, not sink it"
+      ],
+      "future": [
+        "silent electric boarding skiffs",
+        "EMP firecrackers that only scare",
+        "grapple-line launchers",
+        "decoy hologram crews"
+      ],
+      "old_war": [
+        "viking boarding: oars out, shields over the rail",
+        "berserker rush at the gangplank",
+        "fire arrows that only smoke",
+        "night raid from the reed beds",
+        "take the banner, break their heart",
+        "longship ramming run down the channel"
+      ],
+      "pirate": [
+        "false flag until the last moment, then the black banner",
+        "broadside to scare, grapples to board, take the cargo not the hull",
+        "rum and ransom: hold the gear, trade it back for parts",
+        "smuggler runs through the reed channels at night",
+        "no prey no pay: only raid when the take is worth it",
+        "dead men tell no tales \u2014 but scarred hulls tell plenty"
+      ]
+    }
+  },
+  "inventions": [
+    "Grindoz built: moat and palisade on the landmass crossed with magnetic grapple cranes",
+    "Demoz built: fire arrows that only smoke crossed with EMP firecrackers that only scare",
+    "Demoz built: take the banner, break their heart crossed with decoy hologram crews",
+    "Demoz built: take the banner, break their heart crossed with silent electric boarding skiffs",
+    "Grindoz built: moat and palisade on the landmass crossed with self-building bridge sections"
+  ],
+  "pirate_purpose": "plunder for parts, freedom from any master, shares split fair, captain chosen by the crew \u2014 that is why pirates did it",
+  "why_wars_happen": [
+    "land and water: who holds the good ground and the crossings",
+    "resources: parts, tools, food, the stuff building needs",
+    "revenge: a taking answered with a taking, Patch and the crowbar",
+    "honor and banner: whose flag flies over the flagship",
+    "fear: strike first because the other crew is growing",
+    "freedom: no master, no tax, no one telling the crew what to build",
+    "belief: whose way of living is the right way",
+    "a leader wants a name that outlives him"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "created": "2026-12-15",
+  "rounds": 1,
+  "last_round_date": "2026-12-15",
+  "marked": {
+    "memory==planning": {
+      "walked": "2026-12-15T16:09:53.279589+00:00",
+      "record_last_used": "2026-11-04T20:29:32.738635+00:00",
+      "stones": [
+        "memory",
+        "planning"
+      ]
+    }
+  },
+  "brain": {
+    "name": "Wend",
+    "look": "tall weathered woman, grey braid, patched traveling coat, worn boots, notched walking staff, satchel of flat marker stones",
+    "purpose": "tend the house's roads: walk the longest-unwalked passageway each day, mark both ends with a stone, remember dead ends and the pieces of road-country that do not touch; never pave or reroute",
+    "senses": {
+      "roads": 1.0,
+      "distance": 0.9,
+      "wear": 0.9,
+      "where_things_stop": 1.0
+    },
+    "habit": "one road a day, oldest first; a stone at each end",
+    "home": "no fixed room \u2014 she sleeps where the day's road ends; her stones are her address",
+    "size": "person-sized; fit law applies like anyone",
+    "born": "2026-12-15, Slip's daily house build"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "stock": {
+    "Bannerhold Clan": {
+      "firecracker shells": 0,
+      "smoke arrows": 5,
+      "grapple lines": 7,
+      "repair timber": 5,
+      "sail cloth": 5,
+      "lantern oil": 2,
+      "rat feed": 3,
+      "bug harness leather": 5
+    },
+    "Longship Kin": {
+      "firecracker shells": 0,
+      "smoke arrows": 5,
+      "grapple lines": 11,
+      "repair timber": 5,
+      "sail cloth": 7,
+      "lantern oil": 3,
+      "rat feed": 4,
+      "bug harness leather": 5
+    },
+    "Black Banner Free Company": {
+      "firecracker shells": 1,
+      "smoke arrows": 8,
+      "grapple lines": 5,
+      "repair timber": 4,
+      "sail cloth": 5,
+      "lantern oil": 3,
+      "rat feed": 4,
+      "bug harness leather": 5
+    },
+    "Convoy Wardens": {
+      "firecracker shells": 1,
+      "smoke arrows": 5,
+      "grapple lines": 5,
+      "repair timber": 5,
+      "sail cloth": 5,
+      "lantern oil": 5,
+      "rat feed": 10,
+      "bug harness leather": 5
+    },
+    "Engineer Corps": {
+      "firecracker shells": 9,
+      "smoke arrows": 5,
+      "grapple lines": 5,
+      "repair timber": 8,
+      "sail cloth": 5,
+      "lantern oil": 4,
+      "rat feed": 4,
+      "bug harness leather": 2
+    },
+    "Night Raiders": {
+      "firecracker shells": 5,
+      "smoke arrows": 10,
+      "grapple lines": 5,
+      "repair timber": 6,
+      "sail cloth": 5,
+      "lantern oil": 3,
+      "rat feed": 3,
+      "bug harness leather": 9
+    },
+    "Sky Lantern Wing": {
+      "firecracker shells": 5,
+      "smoke arrows": 5,
+      "grapple lines": 5,
+      "repair timber": 5,
+      "sail cloth": 5,
+      "lantern oil": 10,
+      "rat feed": 3,
+      "bug harness leather": 12
+    },
+    "Deepwater Clan": {
+      "firecracker shells": 9,
+      "smoke arrows": 5,
+      "grapple lines": 5,
+      "repair timber": 5,
+      "sail cloth": 8,
+      "lantern oil": 3,
+      "rat feed": 3,
+      "bug harness leather": 5
+    }
+  },
+  "runs": 3,
+  "last_battle_charged": "2026-12-20T00:00:49.670166+00:00"
+}
