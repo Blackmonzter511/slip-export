@@ -16,7 +16,8 @@ Rules for every task:
 
 ## Open tasks
 
-(none — 001 is done, see below)
+- `002-first-hour-report.md` — run the first hour in `../START-HERE.md`
+  from a fresh copy and report what confused you. Added 2026-12-19.
 
 ## Done tasks
 
