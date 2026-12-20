@@ -2,7 +2,7 @@
   "enabled": true,
   "version": 1,
   "created": "2026-11-17T23:01:39.542860+00:00",
-  "next_wake_at": "2026-12-13T15:31:59.257596+00:00",
+  "next_wake_at": "2026-12-20T09:46:19.363989+00:00",
   "next_delay_minutes": 30,
   "delay_bounds": {
     "min_minutes": 15,
@@ -36,12 +36,35 @@
     "ember",
     "scrapz",
     "crash_dummy",
-    "fit"
+    "fit",
+    "phase",
+    "outside_cycle",
+    "smart_walls",
+    "echo_ledger",
+    "slip_clock",
+    "clue_ledger",
+    "clue_keeper",
+    "velveteen_rabbit",
+    "habitat_seek",
+    "crew_seek",
+    "home_work",
+    "create_instinct",
+    "metamorphosis",
+    "war_doctrine",
+    "tribes",
+    "war_supplies",
+    "wend",
+    "shelf_mending",
+    "threshold",
+    "hlust",
+    "daylight",
+    "ponds",
+    "curiosity"
   ],
-  "rotation_index": 17,
+  "rotation_index": 10,
   "last_tick": {
-    "at": "2026-12-13T15:01:59.257625+00:00",
-    "step": "demoz",
+    "at": "2026-12-20T09:16:19.364019+00:00",
+    "step": "final_keeper",
     "worked": true,
     "stagnated": false,
     "restored_state": false,
@@ -50,30 +73,24 @@
   },
   "last_results": [
     {
-      "step": "ravens",
-      "result": "ravens: Muninn (memory) brought back \u2014 latest case filed: the hooded figure behind the Demoz statue"
+      "step": "dog",
+      "result": "{"
     },
     {
-      "step": "loose_things",
-      "result": "loose_things: Patch in the paper sea \u2014 nothing loose here."
+      "step": "test_room_auto",
+      "result": "What did Patch do last, and where? -> knocked a tool off the bench and chased it under a shelf \u2014 then chewed up a small bolt from Patch's bag the Demoz stole, r"
     },
     {
-      "step": "demoz",
-      "result": "demoz: the Grindoz broke through a lock made of wire around a snare of stolen cord, set for the Grindoz and took back a small bolt from Patch's bag \u2014 the Demoz "
+      "step": "final_keeper",
+      "result": "{\"time\": \"2026-12-20T09:16:19.326836+00:00\", \"keeper\": \"final keeper\", \"action\": \"kept\", \"detail\": \"held: workspace/imagine_media/fused-boss-agreed-reference."
     }
   ],
   "stagnant_steps": [],
   "honest_limit": "This does NOT make the model wake itself. The tick loop is a host loop (hook poll + cron backstop) that calls the model. Kill the host and nothing happens. Trigger autonomy stays zero.",
   "noop_streak": {
-    "demoz": 0,
-    "mounts": 0,
-    "bookworm": 0,
-    "tardigrade": 0,
-    "ember": 0,
-    "scrapz": 0,
-    "crash_dummy": 0,
-    "fit": 0,
-    "gap_bridge": 1,
+    "ponds": 0,
+    "curiosity": 0,
+    "gap_bridge": 0,
     "doozer": 0,
     "pest_brains": 0,
     "monster_lab": 0,
@@ -82,13 +99,7 @@
     "stocker": 0,
     "dog": 0,
     "test_room_auto": 0,
-    "final_keeper": 0,
-    "briefs": 0,
-    "brainerz": 0,
-    "shadow_watch": 0,
-    "paranorm_cases": 0,
-    "ravens": 0,
-    "loose_things": 0
+    "final_keeper": 0
   },
   "primary_since": "2026-11-23"
 }

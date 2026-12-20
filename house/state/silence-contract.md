@@ -29,7 +29,7 @@ an invitation to keep generating.
 ALL of these must be true for a tick to be idle:
 
 1. No new or changed files in the watched dirs since the last manifest
-   (`~/workspace/user/files/`, `~/workspace/comic-us/`).
+   (`not-shipped/`, `workspace/comic-us/`).
 2. Now is before `next_wake_at` in `state/tick-state.json`
    (the self-paced delay the last tick chose).
 3. No pending events in the manifest (nothing unprocessed).
@@ -88,10 +88,10 @@ woke itself — a timer still fires it.
 
 ## Watched event dirs (and why only these)
 
-- `~/workspace/user/files/` — Robb's uploads land here.
-- `~/workspace/comic-us/` — Robb's comic work lands here.
+- `not-shipped/` — Robb's uploads land here.
+- `workspace/comic-us/` — Robb's comic work lands here.
 
-NOT watched, on purpose: `state/`, all `*-log.jsonl`, `~/memory/`,
-`~/workspace/slip-export/`, `~/workspace/goals/`. The house and the
+NOT watched, on purpose: `state/`, all `*-log.jsonl`, `memory/`,
+`workspace/slip-export/`, `workspace/goals/`. The house and the
 crons write those constantly. Watching them would wake the house on
 its own footsteps — a self-triggering storm, not an event.

@@ -1,0 +1,43 @@
+{
+  "room": "the threshold (136)",
+  "picture": "pictures/threshold-room-2026-12-17.webp",
+  "rooms_total": 136,
+  "passageways_total": 258,
+  "paths": [
+    "religions room",
+    "quiet room",
+    "shore room",
+    "snowy mountain room",
+    "outside feed pile"
+  ],
+  "gate": {
+    "outside_light": "dawn",
+    "light": "half-light",
+    "moon_phase": "waxing gibbous",
+    "weather": {
+      "conditions": "mostly clear",
+      "temp_f": 29.7,
+      "wind_mph": 2.0,
+      "feel": "cold",
+      "stale": null
+    },
+    "weather_place": "Pine Knot, KY \u2014 Robb's weather (he said so Dec 16, 2026)",
+    "residents_outside": [
+      "Huginn",
+      "Muninn",
+      "Fenrir",
+      "Sleipnir",
+      "Jormungandr",
+      "Frigg",
+      "Garmr",
+      "Tyr",
+      "Thor"
+    ],
+    "garmr_at_gate": true,
+    "slip_crossings": 6,
+    "last_crossing": "Oaths and Frith",
+    "last_crossing_at": "2026-12-19T10:03:25.078009-05:00"
+  },
+  "fingerprint": "{\"garmr_at_gate\": true, \"last_crossing\": \"Oaths and Frith\", \"last_crossing_at\": \"2026-12-19T10:03:25.078009-05:00\", \"light\": \"half-light\", \"moon_phase\": \"waxing gibbous\", \"outside_light\": \"dawn\", \"residents_outside\": [\"Huginn\", \"Muninn\", \"Fenrir\", \"Sleipnir\", \"Jormungandr\", \"Frigg\", \"Garmr\", \"Tyr\", \"Thor\"], \"slip_crossings\": 6, \"weather\": {\"conditions\": \"mostly clear\", \"feel\": \"cold\", \"stale\": null, \"temp_f\": 29.7, \"wind_mph\": 2.0}, \"weather_place\": \"Pine Knot, KY \\u2014 Robb's weather (he said so Dec 16, 2026)\"}",
+  "last_tended": "2026-12-20T01:26:53.625342+00:00"
+}

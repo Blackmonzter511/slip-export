@@ -1,0 +1,17 @@
+{
+ "minutes_noticed": 6382,
+ "last_tick": "2026-12-19T06:21:21.535489+00:00",
+ "longest_gap_minutes": 2922,
+ "hunger_counts": {
+  "an idea": 798,
+  "a movie": 798,
+  "a book": 798,
+  "a piece of art": 798,
+  "a song": 798,
+  "a story from history": 798,
+  "a thing in the house": 797,
+  "a question about feelings": 797
+ },
+ "local_time": "01:21 AM EST",
+ "current_hunger": "a thing in the house"
+}

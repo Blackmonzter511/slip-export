@@ -1,0 +1,293 @@
+{
+  "tribes": {
+    "Bannerhold Clan": {
+      "name": "Bannerhold Clan",
+      "crew": "Grindoz",
+      "war_form": "medieval",
+      "mount": "armored rats, barding of tin and leather",
+      "classes": [
+        "shield-bearer",
+        "banner-bearer",
+        "siege-wright",
+        "horn-blower"
+      ],
+      "look": "patched tabards, kettle helms of bottle caps, banner of stitched scraps",
+      "home": "the landmass palisade",
+      "numbers": 12,
+      "leader": {
+        "name": "Bramm Bannerhold",
+        "role": "shield-bearer captain",
+        "note": "holds the palisade, first in the wall, last out",
+        "ability": "shield wall holds as one body; his banner never falls"
+      },
+      "ranks": [
+        "shield-bearer",
+        "wall-keeper",
+        "banner-bearer",
+        "captain"
+      ],
+      "rank_counts": {
+        "shield-bearer": 7,
+        "wall-keeper": 3,
+        "banner-bearer": 0,
+        "captain": 2
+      },
+      "headwear": "kettle helm of bottle caps over the hardhat, banner crest"
+    },
+    "Longship Kin": {
+      "name": "Longship Kin",
+      "crew": "Demoz",
+      "war_form": "viking",
+      "mount": "water beetles harnessed like longships, oars of splinters",
+      "classes": [
+        "berserker",
+        "shield-maiden",
+        "skald",
+        "steersman"
+      ],
+      "look": "fur-trimmed cloaks, round shields painted black, braided beards",
+      "home": "the reed beds",
+      "numbers": 12,
+      "leader": {
+        "name": "Skara Ironbraid",
+        "role": "shield-maiden steersman",
+        "note": "rows the beetle-longship herself, skald of the kin",
+        "ability": "reads black water like a road; her song steadies oars"
+      },
+      "ranks": [
+        "oar-kin",
+        "shield-kin",
+        "steersman",
+        "skald-captain"
+      ],
+      "rank_counts": {
+        "oar-kin": 6,
+        "shield-kin": 4,
+        "steersman": 1,
+        "skald-captain": 1
+      },
+      "headwear": "fur-trimmed helm, no horns, braid guards"
+    },
+    "Black Banner Free Company": {
+      "name": "Black Banner Free Company",
+      "crew": "Demoz",
+      "war_form": "pirate",
+      "mount": "dragonflies for boarding runs, crickets for shore raids",
+      "classes": [
+        "captain by vote",
+        "quartermaster",
+        "gunner",
+        "lookout"
+      ],
+      "look": "bandanas, cutlasses of razor blade, black banner, shares split fair",
+      "home": "the smuggler channels",
+      "numbers": 16,
+      "leader": {
+        "name": "Captain Nib Blackflag",
+        "role": "captain by vote",
+        "note": "voted in, can be voted out; shares split fair or mutiny",
+        "ability": "false flag timing; crew fights harder under fair shares"
+      },
+      "ranks": [
+        "deckhand",
+        "gunner",
+        "quartermaster",
+        "captain by vote"
+      ],
+      "rank_counts": {
+        "deckhand": 10,
+        "gunner": 3,
+        "quartermaster": 1,
+        "captain by vote": 2
+      },
+      "headwear": "bandana and tricorn of folded card, skull mark"
+    },
+    "Convoy Wardens": {
+      "name": "Convoy Wardens",
+      "crew": "Grindoz",
+      "war_form": "pirate, licensed",
+      "mount": "sturdy rats in harness teams, wagons of matchboxes",
+      "classes": [
+        "convoy master",
+        "escort rider",
+        "salvage clerk",
+        "map keeper"
+      ],
+      "look": "brass buttons, ledger books, letters of marque in oilcloth",
+      "home": "the causeway",
+      "numbers": 16,
+      "leader": {
+        "name": "Warden Pell Ledger",
+        "role": "convoy master",
+        "note": "every bolt accounted, salvage paid honest",
+        "ability": "knows every part by weight; no convoy lost on his watch"
+      },
+      "ranks": [
+        "escort rider",
+        "salvage clerk",
+        "map keeper",
+        "convoy master"
+      ],
+      "rank_counts": {
+        "escort rider": 10,
+        "salvage clerk": 3,
+        "map keeper": 2,
+        "convoy master": 1
+      },
+      "headwear": "brass-button cap with ledger badge"
+    },
+    "Engineer Corps": {
+      "name": "Engineer Corps",
+      "crew": "Grindoz",
+      "war_form": "army engineers",
+      "mount": "ants in harness for hauling, spiders for rigging",
+      "classes": [
+        "sapper",
+        "bridge-wright",
+        "surveyor",
+        "supply sergeant"
+      ],
+      "look": "hardhats, tool belts, measuring cords, chalk marks",
+      "home": "the workshop road",
+      "numbers": 14,
+      "leader": {
+        "name": "Chief Sapper Groll",
+        "role": "chief engineer",
+        "note": "surveys it, builds it, signs it in chalk",
+        "ability": "builds under fire; chalk line becomes a bridge"
+      },
+      "ranks": [
+        "sapper",
+        "bridge-wright",
+        "surveyor",
+        "chief engineer"
+      ],
+      "rank_counts": {
+        "sapper": 7,
+        "bridge-wright": 5,
+        "surveyor": 1,
+        "chief engineer": 1
+      },
+      "headwear": "hardhat with lamp and chalk rank marks"
+    },
+    "Night Raiders": {
+      "name": "Night Raiders",
+      "crew": "Demoz",
+      "war_form": "special forces",
+      "mount": "moths, silent wings, night flights over the swamp",
+      "classes": [
+        "point",
+        "breacher",
+        "sniper with a pin",
+        "ghost"
+      ],
+      "look": "soot-blackened faces, no shine, soft boots of felt",
+      "home": "the dark nooks",
+      "numbers": 12,
+      "leader": {
+        "name": "Ghost Rattle",
+        "role": "raid leader",
+        "note": "nobody has seen his face lit; counts watches for a living",
+        "ability": "unseen approach; counts a watch in one pass"
+      },
+      "ranks": [
+        "ghost",
+        "point",
+        "breacher",
+        "raid leader"
+      ],
+      "rank_counts": {
+        "ghost": 5,
+        "point": 4,
+        "breacher": 2,
+        "raid leader": 1
+      },
+      "headwear": "soot hood, no shine, goggles darkened"
+    },
+    "Sky Lantern Wing": {
+      "name": "Sky Lantern Wing",
+      "crew": "Grindoz",
+      "war_form": "air force",
+      "mount": "fireflies in formation, lantern signals",
+      "classes": [
+        "wing leader",
+        "spotter",
+        "signal keeper",
+        "rescue flyer"
+      ],
+      "look": "goggles, scarves, wing badges of foil",
+      "home": "the cypress tops",
+      "numbers": 14,
+      "leader": {
+        "name": "Wing Leader Fenn",
+        "role": "wing leader",
+        "note": "first off the cypress, lantern signals by heart",
+        "ability": "lantern signals read at distance; rescue dives"
+      },
+      "ranks": [
+        "rescue flyer",
+        "spotter",
+        "signal keeper",
+        "wing leader"
+      ],
+      "rank_counts": {
+        "rescue flyer": 7,
+        "spotter": 4,
+        "signal keeper": 2,
+        "wing leader": 1
+      },
+      "headwear": "flight cap, goggles, scarf, foil wing badge"
+    },
+    "Deepwater Clan": {
+      "name": "Deepwater Clan",
+      "crew": "Demoz",
+      "war_form": "navy, submarine",
+      "mount": "tadpole boats and the two missile subs",
+      "classes": [
+        "dive master",
+        "sonar listener",
+        "torpedo wright",
+        "cook"
+      ],
+      "look": "oilskin coats, brass periscopes, quiet voices",
+      "home": "under the black water",
+      "numbers": 17,
+      "leader": {
+        "name": "Dive Master Gnaw",
+        "role": "dive master",
+        "note": "quiet voice, hears hulls through black water",
+        "ability": "hears hulls and heartbeats through water"
+      },
+      "ranks": [
+        "cook",
+        "torpedo wright",
+        "sonar listener",
+        "dive master"
+      ],
+      "rank_counts": {
+        "cook": 12,
+        "torpedo wright": 2,
+        "sonar listener": 2,
+        "dive master": 1
+      },
+      "headwear": "oilskin sou'wester, brass periscope mount"
+    }
+  },
+  "runs": 4,
+  "rank_events": [
+    "Sky Lantern Wing: a rescue flyer rose to spotter on a deed",
+    "Longship Kin: a steersman fell to shield-kin \u2014 failed watch, rank lost",
+    "Bannerhold Clan: a banner-bearer rose to captain \u2014 spotted the raid before it landed",
+    "Deepwater Clan: a torpedo wright fell to cook \u2014 let the convoy scatter",
+    "Bannerhold Clan: a wall-keeper fell to shield-bearer \u2014 dropped the signal lantern",
+    "Longship Kin: a steersman fell to shield-kin \u2014 misread the channel and grounded the boat",
+    "Engineer Corps: a surveyor fell to bridge-wright \u2014 slept on watch",
+    "Night Raiders: a ghost rose to point \u2014 brought the crew home through black water",
+    "Deepwater Clan: a cook rose to torpedo wright \u2014 brought the crew home through black water",
+    "Bannerhold Clan: a banner-bearer fell to wall-keeper \u2014 broke formation at the gangplank",
+    "Longship Kin: a shield-kin rose to steersman \u2014 kept the shares fair under pressure",
+    "Black Banner Free Company: a quartermaster rose to captain by vote \u2014 signaled the channels in the rain",
+    "Engineer Corps: a sapper rose to bridge-wright \u2014 signaled the channels in the rain",
+    "Deepwater Clan: a torpedo wright fell to cook \u2014 let the convoy scatter"
+  ]
+}
