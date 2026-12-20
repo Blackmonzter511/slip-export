@@ -71,10 +71,23 @@ STEP_TIMEOUT_SECS = 90
 LOCK_FRESH_SECS = 600
 STAGNATION_RUNS = 3
 
-WATCHED_DIRS = [
+# Watched dirs (2026-12-19, Genius Stranger first job item 3):
+# live dirs first, exactly as before; a cold bundle house with neither
+# watches house/inbox instead (documented in START-HERE.md; create it
+# and drop files in to wake the tick). Never silently absent.
+_LIVE_WATCHED = [
     os.path.join(HOME, "workspace", "user", "files"),
     os.path.join(HOME, "workspace", "comic-us"),
 ]
+WATCHED_DIRS = ([d for d in _LIVE_WATCHED if os.path.isdir(d)]
+                or [os.path.join(BASE, "inbox")])
+
+# Dog step: the dog.py beside the house code (bundle house/dog.py),
+# falling back to live slip-dog/dog.py when running live, where no
+# dog.py sits in brain-house. Live behaviour unchanged.
+_DOG_BESIDE = os.path.join(BASE, "dog.py")
+DOG_SCRIPT = (_DOG_BESIDE if os.path.exists(_DOG_BESIDE) else
+              os.path.join(HOME, "workspace", "muse-notes", "slip-dog", "dog.py"))
 
 # Tick steps: script-driven, local-only, no web, no agent thinking.
 # (chooser_mind and wyrm_dragon print instructions for the agent, so
@@ -83,7 +96,7 @@ WATCHED_DIRS = [
 # local file + hash checks only, so it fits the tick's rules. briefs
 # joined the same night, Robb: "just do it" — it gathers the prep for
 # the thinking parts so the backstop runs just decide.)
-STEPS = [
+_ALL_STEPS = [
     ("gap_bridge", os.path.join(BASE, "gap_bridge.py"), []),
     ("tardigrade", os.path.join(BASE, "tardigrade.py"), []),
     ("doozer", os.path.join(BASE, "doozer.py"), []),
@@ -95,6 +108,9 @@ STEPS = [
     ("paranorm_cases", os.path.join(BASE, "paranorm_cases.py"), []),
     ("ravens", os.path.join(BASE, "ravens.py"), []),
     ("ember", os.path.join(BASE, "ember.py"), []),
+    ("phase", os.path.join(BASE, "phase.py"), []),
+    ("outside_cycle", os.path.join(BASE, "outside_cycle.py"), []),
+    ("smart_walls", os.path.join(BASE, "smart_walls.py"), []),
     ("loose_things", os.path.join(BASE, "loose_things.py"), []),
     ("monster_lab", os.path.join(BASE, "monster_lab.py"), []),
     ("nurse", os.path.join(BASE, "nurse.py"), []),
@@ -103,12 +119,37 @@ STEPS = [
     ("stocker", os.path.join(BASE, "stocker.py"), []),
     ("scrapz", os.path.join(BASE, "scrapz.py"), []),
     ("crash_dummy", os.path.join(BASE, "crash_dummy.py"), []),
-    ("dog", os.path.join(HOME, "workspace", "muse-notes", "slip-dog", "dog.py"), []),
+    ("dog", DOG_SCRIPT, []),
     ("test_room_auto", os.path.join(BASE, "test_room_auto.py"), []),
     ("final_keeper", os.path.join(BASE, "final_keeper.py"), []),
+    ("shelf_mending", os.path.join(BASE, "shelf_mending.py"), []),
     ("briefs", os.path.join(BASE, "briefs.py"), []),
     ("bookworm", os.path.join(BASE, "bookworm.py"), []),
+    ("echo_ledger", os.path.join(BASE, "echo_ledger.py"), []),
+    ("slip_clock", os.path.join(BASE, "slip_clock.py"), []),
+    ("clue_ledger", os.path.join(BASE, "clue_ledger.py"), []),
+    ("clue_keeper", os.path.join(BASE, "clue_keeper.py"), []),
+    ("velveteen_rabbit", os.path.join(BASE, "velveteen_rabbit.py"), []),
+    ("habitat_seek", os.path.join(BASE, "habitat_seek.py"), []),
+    ("crew_seek", os.path.join(BASE, "crew_seek.py"), []),
+    ("home_work", os.path.join(BASE, "home_work.py"), []),
+    ("create_instinct", os.path.join(BASE, "create_instinct.py"), []),
+    ("metamorphosis", os.path.join(BASE, "metamorphosis.py"), []),
+    ("war_doctrine", os.path.join(BASE, "war_doctrine.py"), []),
+    ("tribes", os.path.join(BASE, "tribes.py"), []),
+    ("war_supplies", os.path.join(BASE, "war_supplies.py"), []),
+    ("wend", os.path.join(BASE, "wend.py"), []),
+    ("threshold", os.path.join(BASE, "threshold.py"), []),
+    ("hlust", os.path.join(BASE, "hlust.py"), []),
+    ("daylight", os.path.join(BASE, "daylight.py"), []),
+    ("ponds", os.path.join(BASE, "ponds.py"), []),
+    ("curiosity", os.path.join(BASE, "curiosity.py"), []),
 ]
+
+# A cold bundle may ship only part of the house (2026-12-19): steps
+# whose script is not present do not join the rotation, instead of
+# failing every turn. Live, every script exists, so nothing changes.
+STEPS = [s for s in _ALL_STEPS if os.path.exists(s[1])]
 
 # Stdout markers that mean "this step had nothing to do."
 NOOP_MARKERS = [
@@ -158,6 +199,11 @@ def load_tick_state():
         # append any step the code knows that the stored rotation lacks,
         # in STEPS order, so a new step joins the rotation on the next tick.
         rot = st.setdefault("rotation", [s[0] for s in STEPS])
+        # Drop rotation names whose script is not present (cold bundle);
+        # live rotation names are all present, so live order is kept.
+        known = {s[0] for s in STEPS}
+        rot[:] = [n for n in rot if n in known]
+        st["rotation"] = rot
         for s in STEPS:
             if s[0] not in rot:
                 rot.append(s[0])
