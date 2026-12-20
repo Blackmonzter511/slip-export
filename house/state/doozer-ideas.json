@@ -743,6 +743,66 @@
       "gap": "Rooms with no passageway at all",
       "target": "fact or fiction room \u2014 where claims get tested by doing them, like the TV show; the crash dummy breaks himself on the question and rebuilds",
       "built": "a passageway frame from fact or fiction room \u2014 where claims get tested by doing them, like the TV show; the crash dummy breaks himself on the question and rebuilds to the expanding hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-14T22:58:37.987615+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "clue room \u2014 where clues, directions and thoughts laid out in the house are read and kept, shelved by theme by the Clue Keeper",
+      "built": "a passageway frame from clue room \u2014 where clues, directions and thoughts laid out in the house are read and kept, shelved by theme by the Clue Keeper to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T04:55:14.373317+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "swamp room \u2014 a room with a swamp in it: black still water, cypress knees, mist, reeds, mud that holds a footprint. No creatures put in it. Left for them to find their own way. Robb, Dec 14 2026: the baits weren't working, so make it easier for ideas to be created.",
+      "built": "a passageway frame from swamp room \u2014 a room with a swamp in it: black still water, cypress knees, mist, reeds, mud that holds a footprint. No creatures put in it. Left for them to find their own way. Robb, Dec 14 2026: the baits weren't working, so make it easier for ideas to be created. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T04:55:14.544070+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "rainforest room \u2014 a room with a rainforest in it: dripping canopy, vines, orchids, warm rain that falls inside, frogsong-sized silence between drips, green on green. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from rainforest room \u2014 a room with a rainforest in it: dripping canopy, vines, orchids, warm rain that falls inside, frogsong-sized silence between drips, green on green. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T07:56:29.975488+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "grassland room \u2014 a room with a grassland in it: tall grass to the waist, wind making waves, wide sky, seed heads, a single standing stone. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from grassland room \u2014 a room with a grassland in it: tall grass to the waist, wind making waves, wide sky, seed heads, a single standing stone. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T07:56:30.112708+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "snowy mountain room \u2014 a room with a snowy mountain in it: a real peak indoors, snowfields, wind-carved cornices, thin cold air, a frozen tarn, silence that rings. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from snowy mountain room \u2014 a room with a snowy mountain in it: a real peak indoors, snowfields, wind-carved cornices, thin cold air, a frozen tarn, silence that rings. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T10:55:36.340508+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "cave room \u2014 a room with a cave in it: limestone dark, stalactites, a cold underground river, crystals in the walls, echoes that come back changed. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from cave room \u2014 a room with a cave in it: limestone dark, stalactites, a cold underground river, crystals in the walls, echoes that come back changed. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T10:55:36.481184+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "desert room \u2014 a room with a desert in it: sand dunes, cracked earth, bleached bones, a dry wind, heat shimmer, one stubborn cactus, stars hard and close at night. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from desert room \u2014 a room with a desert in it: sand dunes, cracked earth, bleached bones, a dry wind, heat shimmer, one stubborn cactus, stars hard and close at night. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T13:56:50.427884+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "shore room \u2014 a room with a shore in it: sand and shingle, tide pools, salt wind, gull cries from nowhere, a wrecked rowboat. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from shore room \u2014 a room with a shore in it: sand and shingle, tide pools, salt wind, gull cries from nowhere, a wrecked rowboat. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T13:57:03.750535+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "volcanic room \u2014 a room with a volcano in it: black rock, slow lava seams glowing, sulfur smell, ash falling soft, heat from below. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from volcanic room \u2014 a room with a volcano in it: black rock, slow lava seams glowing, sulfur smell, ash falling soft, heat from below. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
+    },
+    {
+      "at": "2026-12-15T16:56:05.533186+00:00",
+      "gap": "Rooms with no passageway at all",
+      "target": "forest room \u2014 a room with a forest in it: tall pines and oaks, moss, fern understory, a deer trail, woodsmoke smell, light falling in shafts. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+      "built": "a passageway frame from forest room \u2014 a room with a forest in it: tall pines and oaks, moss, fern understory, a deer trail, woodsmoke smell, light falling in shafts. No creatures put in it. Let them find their own way. Robb, Dec 14 2026. to the seeing hall, a road waiting for feet"
     }
   ]
 }

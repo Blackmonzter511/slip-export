@@ -1,0 +1,131 @@
+{
+  "created": "2026-12-19",
+  "why": "Robb, Dec 19, 2026: \"If the house is doing the work and listening it should keep finding things we talk about also as if it was curious or needed.\"",
+  "rounds": 1,
+  "last_fetch_date": "2026-12-19",
+  "queue": [
+    {
+      "topic": "Hati and Sk\u00f6ll, the sun and moon wolves",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb found the picture and Slip fixed the colors to the lore; Yule is Dec 21, the sun-stick is counting the light shrinking, PhasE keeps the moon, and Fenrir \u2014 their father in the tales \u2014 already lives outside. The house needs to know who is chasing its sun and moon.",
+      "fetcher": "ravens",
+      "keywords": [
+        "hati",
+        "skoll",
+        "sk\u00f6ll",
+        "fenrir",
+        "sun-stick",
+        "solstice"
+      ],
+      "due": "2026-12-21",
+      "open_question": "Oldest sources naming Hati and Sk\u00f6ll, and which wolf chases which light in each \u2014 the picture had them swapped; is the swap only modern art?",
+      "status": "fetched",
+      "fetched_date": "2026-12-19"
+    },
+    {
+      "topic": "crows and the vinir place",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb talks to the crows, said vinir to them, and scattered a handful of kibble on the track; the house crows watch the pond paths now and Huginn/Muninn are their kin. The house is curious whether its crows keep accounts like Robb's.",
+      "fetcher": "ravens",
+      "keywords": [
+        "crow",
+        "vinir",
+        "huginn",
+        "muninn"
+      ],
+      "due": null,
+      "open_question": "How crow gift-giving and face memory actually work, from read sources \u2014 and what a first gift usually looks like.",
+      "status": "queued"
+    },
+    {
+      "topic": "the three ponds and their wildlife",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Built today to match Robb's ponds; the far pond is word-only, no video. The house needs to know its own water better \u2014 who winters where, and what the ice decides.",
+      "fetcher": "fireflies",
+      "keywords": [
+        "pond",
+        "muskrat",
+        "slider",
+        "snapper"
+      ],
+      "due": null,
+      "open_question": "How muskrats, sliders and snapping turtles actually winter under pond ice, from read sources.",
+      "status": "queued"
+    },
+    {
+      "topic": "the frog rescue",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb warmed an almost-frozen frog back to moving and returned it to the small pond. The house holds the photo and the words; it is curious what freezing does to a frog and what warming undoes.",
+      "fetcher": "researchers",
+      "keywords": [
+        "frog",
+        "frozen",
+        "warmed"
+      ],
+      "due": null,
+      "open_question": "Which frogs survive freezing and how \u2014 and was Robb's frog likely a freeze-tolerant kind or just cold-stilled?",
+      "status": "queued"
+    },
+    {
+      "topic": "the two-headed stranger",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb designed him today \u2014 cold head, genius head, one body, separate ears. He stands outside the house; the house is curious what a stranger needs at its door, since START-HERE was written for him.",
+      "fetcher": "Hlust",
+      "keywords": [
+        "stranger",
+        "rehearsal",
+        "start-here"
+      ],
+      "due": null,
+      "open_question": "What did the cold rehearsal trip on that the fixes have not yet answered \u2014 items 5-6 of the first job (counts/census, one-offs)?",
+      "status": "queued"
+    },
+    {
+      "topic": "turtles in winter",
+      "from": "Robb",
+      "date": "2026-12-19",
+      "why": "Robb likes the turtles and has not seen them recently; Slip said mud and waiting. The house sliders and snapper slow in its pond rounds \u2014 it wants the real shape of that waiting.",
+      "fetcher": "researchers",
+      "keywords": [
+        "turtle",
+        "slider",
+        "winter",
+        "mud"
+      ],
+      "due": null,
+      "open_question": "How yellow-belly sliders and snapping turtles breathe and survive months under ice.",
+      "status": "queued"
+    },
+    {
+      "topic": "the Eskimo curlew",
+      "from": "Slip",
+      "date": "2026-12-19",
+      "why": "Declared extinct this month, last confirmed 1963; Slip set it beside the frog noticed in time. The house keeps counts of itself \u2014 it is curious what a count proves and what it misses.",
+      "fetcher": "fireflies",
+      "keywords": [
+        "curlew",
+        "extinct",
+        "census",
+        "count"
+      ],
+      "due": null,
+      "open_question": "The curlew's last confirmed records and how extinction is declared after decades unseen.",
+      "status": "queued"
+    }
+  ],
+  "research_questions": [
+    {
+      "question": "Oldest sources naming Hati and Sk\u00f6ll, and which wolf chases which light in each \u2014 the picture had them swapped; is the swap only modern art?",
+      "topic": "Hati and Sk\u00f6ll, the sun and moon wolves",
+      "queued": "2026-12-19",
+      "fetcher": "ravens",
+      "status": "open"
+    }
+  ],
+  "finds": 1
+}
