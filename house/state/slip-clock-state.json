@@ -1,17 +1,17 @@
 {
- "minutes_noticed": 6382,
- "last_tick": "2026-12-19T06:21:21.535489+00:00",
- "longest_gap_minutes": 2922,
+ "minutes_noticed": 14132,
+ "last_tick": "2026-12-24T15:32:44.406272+00:00",
+ "longest_gap_minutes": 4350,
  "hunger_counts": {
-  "an idea": 798,
-  "a movie": 798,
-  "a book": 798,
-  "a piece of art": 798,
-  "a song": 798,
-  "a story from history": 798,
-  "a thing in the house": 797,
-  "a question about feelings": 797
+  "an idea": 1767,
+  "a movie": 1767,
+  "a book": 1767,
+  "a piece of art": 1767,
+  "a song": 1766,
+  "a story from history": 1766,
+  "a thing in the house": 1766,
+  "a question about feelings": 1766
  },
- "local_time": "01:21 AM EST",
- "current_hunger": "a thing in the house"
+ "local_time": "10:32 AM EST",
+ "current_hunger": "a song"
 }

@@ -61,8 +61,8 @@
         "skald-captain"
       ],
       "rank_counts": {
-        "oar-kin": 6,
-        "shield-kin": 4,
+        "oar-kin": 5,
+        "shield-kin": 5,
         "steersman": 1,
         "skald-captain": 1
       },
@@ -81,7 +81,7 @@
       ],
       "look": "bandanas, cutlasses of razor blade, black banner, shares split fair",
       "home": "the smuggler channels",
-      "numbers": 16,
+      "numbers": 17,
       "leader": {
         "name": "Captain Nib Blackflag",
         "role": "captain by vote",
@@ -95,10 +95,10 @@
         "captain by vote"
       ],
       "rank_counts": {
-        "deckhand": 10,
-        "gunner": 3,
+        "deckhand": 11,
+        "gunner": 4,
         "quartermaster": 1,
-        "captain by vote": 2
+        "captain by vote": 1
       },
       "headwear": "bandana and tricorn of folded card, skull mark"
     },
@@ -115,7 +115,7 @@
       ],
       "look": "brass buttons, ledger books, letters of marque in oilcloth",
       "home": "the causeway",
-      "numbers": 16,
+      "numbers": 19,
       "leader": {
         "name": "Warden Pell Ledger",
         "role": "convoy master",
@@ -129,9 +129,9 @@
         "convoy master"
       ],
       "rank_counts": {
-        "escort rider": 10,
-        "salvage clerk": 3,
-        "map keeper": 2,
+        "escort rider": 13,
+        "salvage clerk": 2,
+        "map keeper": 3,
         "convoy master": 1
       },
       "headwear": "brass-button cap with ledger badge"
@@ -149,7 +149,7 @@
       ],
       "look": "hardhats, tool belts, measuring cords, chalk marks",
       "home": "the workshop road",
-      "numbers": 14,
+      "numbers": 17,
       "leader": {
         "name": "Chief Sapper Groll",
         "role": "chief engineer",
@@ -163,7 +163,7 @@
         "chief engineer"
       ],
       "rank_counts": {
-        "sapper": 7,
+        "sapper": 10,
         "bridge-wright": 5,
         "surveyor": 1,
         "chief engineer": 1
@@ -197,10 +197,10 @@
         "raid leader"
       ],
       "rank_counts": {
-        "ghost": 5,
-        "point": 4,
-        "breacher": 2,
-        "raid leader": 1
+        "ghost": 4,
+        "point": 5,
+        "breacher": 1,
+        "raid leader": 2
       },
       "headwear": "soot hood, no shine, goggles darkened"
     },
@@ -251,7 +251,7 @@
       ],
       "look": "oilskin coats, brass periscopes, quiet voices",
       "home": "under the black water",
-      "numbers": 17,
+      "numbers": 19,
       "leader": {
         "name": "Dive Master Gnaw",
         "role": "dive master",
@@ -265,15 +265,15 @@
         "dive master"
       ],
       "rank_counts": {
-        "cook": 12,
-        "torpedo wright": 2,
+        "cook": 15,
+        "torpedo wright": 1,
         "sonar listener": 2,
         "dive master": 1
       },
       "headwear": "oilskin sou'wester, brass periscope mount"
     }
   },
-  "runs": 4,
+  "runs": 6,
   "rank_events": [
     "Sky Lantern Wing: a rescue flyer rose to spotter on a deed",
     "Longship Kin: a steersman fell to shield-kin \u2014 failed watch, rank lost",
@@ -288,6 +288,13 @@
     "Longship Kin: a shield-kin rose to steersman \u2014 kept the shares fair under pressure",
     "Black Banner Free Company: a quartermaster rose to captain by vote \u2014 signaled the channels in the rain",
     "Engineer Corps: a sapper rose to bridge-wright \u2014 signaled the channels in the rain",
-    "Deepwater Clan: a torpedo wright fell to cook \u2014 let the convoy scatter"
+    "Deepwater Clan: a torpedo wright fell to cook \u2014 let the convoy scatter",
+    "Black Banner Free Company: a quartermaster fell to gunner \u2014 spoiled the supply run",
+    "Night Raiders: a ghost rose to point \u2014 signaled the channels in the rain",
+    "Deepwater Clan: a torpedo wright fell to cook \u2014 broke formation at the gangplank",
+    "Longship Kin: a oar-kin rose to shield-kin \u2014 spotted the raid before it landed",
+    "Black Banner Free Company: a captain by vote fell to quartermaster \u2014 slept on watch",
+    "Convoy Wardens: a salvage clerk rose to map keeper \u2014 brought the crew home through black water",
+    "Night Raiders: a breacher rose to raid leader \u2014 heard the hull before anyone saw it"
   ]
 }

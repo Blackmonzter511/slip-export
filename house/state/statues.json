@@ -532,6 +532,15 @@
    "made": "2026-12-19",
    "shelf": 60,
    "image_shipped": false
+  },
+  {
+   "figure": "Eikthyrnir — the great stag in the yard",
+   "fingerprint": "5bb7070f0b28c3b75046bc9f853d39b018ed4b99b4621a0aa3c01934da190c92",
+   "from_reference": "workspace/muse-notes/brain-house/mythic_residents.py",
+   "image": "workspace/imagine_media/media-generation-a-small-handmade-clay-statue-o-0-d1f85151-2372-41c1-9179-d3cfa7650bcb.webp",
+   "made": "2026-12-20",
+   "shelf": 61,
+   "image_shipped": false
   }
  ],
  "waiting": [

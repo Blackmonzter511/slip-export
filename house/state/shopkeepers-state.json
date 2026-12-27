@@ -1,0 +1,1081 @@
+{
+  "keepers": {
+    "Saltmaw": {
+      "till": 35,
+      "stock": {
+        "powder and shot, keg": 2,
+        "medicine chest": 2,
+        "rum, cask": 3,
+        "sugar, sack": 2,
+        "cloth, bolt": 2
+      },
+      "sold": 3,
+      "restocked": 3
+    },
+    "Flintjaw": {
+      "till": 0,
+      "stock": {
+        "common cutlass": 2,
+        "officer cutlass": 2,
+        "captain cutlass, brass guard": 2,
+        "common pistol": 2,
+        "officer pistol, rifled": 2,
+        "captain pistol pair": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Keelgut": {
+      "till": 0,
+      "stock": {
+        "hull tier work": 2,
+        "cannons tier work": 2,
+        "ram tier work": 2,
+        "sails tier work": 2,
+        "crew quarters tier work": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Rumhollow": {
+      "till": 7,
+      "stock": {
+        "rum, mug": 2,
+        "salt pork plate": 1,
+        "ship biscuit and lime": 2
+      },
+      "sold": 4,
+      "restocked": 3
+    },
+    "Tideledger": {
+      "till": 5,
+      "stock": {
+        "harbor dues, a day": 3,
+        "chart, corrected": 2,
+        "pilot through the banks": 2
+      },
+      "sold": 1,
+      "restocked": 1
+    },
+    "Stitchsail": {
+      "till": 0,
+      "stock": {
+        "shark hide coat, fitted": 2,
+        "iguana gloves": 2,
+        "macaw plume hat": 2,
+        "sailcloth trousers": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Emberfist": {
+      "till": 50,
+      "stock": {
+        "common seax": 3,
+        "war axe": 2,
+        "round shield": 2,
+        "bow and arrows": 2
+      },
+      "sold": 1,
+      "restocked": 1
+    },
+    "Peltwise": {
+      "till": 0,
+      "stock": {
+        "wolf pelt hood": 2,
+        "fox trim cap": 2,
+        "bear pelt cloak": 2,
+        "antler comb": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Hoofcalm": {
+      "till": 0,
+      "stock": {
+        "riding horse": 2,
+        "pack horse": 2,
+        "saddle and tack": 2,
+        "oats, sack": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Silverthumb": {
+      "till": 0,
+      "stock": {
+        "silver arm ring, bought": 2,
+        "timber, bundle": 2,
+        "cloth, bolt": 2,
+        "fish, smoked bundle": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Longkeel": {
+      "till": 0,
+      "stock": {
+        "hull strake work": 2,
+        "wool sail, red stripes": 2,
+        "shield row": 2,
+        "dragon head prow": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Tillman Grin": {
+      "till": 0,
+      "stock": {
+        "canned beans, case": 2,
+        "coffee, sack": 2,
+        "tonic, bottle": 2,
+        "ammunition, box": 2,
+        "tent canvas": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Cylinder": {
+      "till": 0,
+      "stock": {
+        "cattleman revolver": 2,
+        "schofield revolver": 2,
+        "volcanic pistol": 2,
+        "carbine repeater": 2,
+        "lancaster repeater": 2,
+        "bolt action rifle": 2,
+        "pump shotgun": 2,
+        "gun oil and cleaning": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Trapline": {
+      "till": 0,
+      "stock": {
+        "deer pelt coat": 2,
+        "wolf pelt gloves": 2,
+        "gator skin boots": 2,
+        "bison pelt blanket": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Gentlehands": {
+      "till": 0,
+      "stock": {
+        "saddle horse": 2,
+        "work horse": 2,
+        "saddle and tack": 2,
+        "horse brush and feed": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Gaslight": {
+      "till": 0,
+      "stock": {
+        "whiskey, shot": 2,
+        "poker chips, stack": 2,
+        "bath and a bed": 2,
+        "piano song, requested": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Doc Bitterroot": {
+      "till": 0,
+      "stock": {
+        "medicine, bottle": 2,
+        "snake oil, dubious": 2,
+        "bandages and laudanum": 2,
+        "quinine": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Deltamaw": {
+      "till": 20,
+      "stock": {
+        "linen armor, bought": 2,
+        "grain, sack": 3,
+        "olive oil, jar": 2,
+        "papyrus, bundle": 2,
+        "dates and figs, basket": 1
+      },
+      "sold": 3,
+      "restocked": 2
+    },
+    "Bronzebrow": {
+      "till": 0,
+      "stock": {
+        "bronze makhaira sword": 2,
+        "composite bow, bought": 2,
+        "round shield, bronze boss": 2,
+        "khopesh, old shape (game dressing)": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Lateen": {
+      "till": 0,
+      "stock": {
+        "hull tier work": 2,
+        "lateen sail tier work": 2,
+        "rudder oars tier work": 2,
+        "cargo bench tier work": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Hideledger": {
+      "till": 0,
+      "stock": {
+        "crocodile hide bracers": 2,
+        "gazelle hide quiver": 2,
+        "lion pelt cloak": 2,
+        "hippo ivory pendant": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Oasishoof": {
+      "till": 98,
+      "stock": {
+        "camel, caravan trained": 2,
+        "riding horse": 2,
+        "saddle and tack": 2,
+        "dates and fodder, sack": 2
+      },
+      "sold": 4,
+      "restocked": 4
+    },
+    "Bittermyrrh": {
+      "till": 0,
+      "stock": {
+        "medicine, jar": 2,
+        "myrrh, lump": 2,
+        "frankincense, lump": 2,
+        "bandages and linen": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Owlmaw": {
+      "till": 0,
+      "stock": {
+        "linen linothorax, bought": 2,
+        "olive oil, jar": 2,
+        "wine, amphora": 2,
+        "grain, sack": 2,
+        "honey, jar": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Spearjaw": {
+      "till": 0,
+      "stock": {
+        "bronze xiphos sword": 2,
+        "dory spear, bought": 2,
+        "hoplite aspis shield": 2,
+        "Spear of Leonidas, replica (game dressing)": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Ramgut": {
+      "till": 0,
+      "stock": {
+        "hull tier work": 2,
+        "bronze ram tier work": 2,
+        "sail tier work": 2,
+        "oar benches tier work": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Boartusk": {
+      "till": 60,
+      "stock": {
+        "boar hide cuirass lining": 2,
+        "deer hide quiver": 1,
+        "wolf pelt cloak": 2,
+        "bear pelt captain cloak": 2
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Manecomb": {
+      "till": 9,
+      "stock": {
+        "war horse, Thessalian": 2,
+        "riding horse": 2,
+        "saddle and tack": 2,
+        "barley and fodder, sack": 1
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Ashledger": {
+      "till": 6,
+      "stock": {
+        "obsidian blade": 2,
+        "obsidian, bundle": 2,
+        "pumice, sack": 1,
+        "sulfur, lump": 2,
+        "medicine, jar": 2
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Dirhamgrin": {
+      "till": 8,
+      "stock": {
+        "linen robe, white": 2,
+        "olive oil, jar": 2,
+        "dates, sack": 1,
+        "grain, sack": 2,
+        "honey, jar": 2
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Steelbrow": {
+      "till": 0,
+      "stock": {
+        "Damascus steel sword, bought": 2,
+        "mail shirt": 2,
+        "Damascus steel short blade": 2,
+        "hidden blade, replica (game dressing)": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Hayledger": {
+      "till": 0,
+      "stock": {
+        "Arabian horse": 2,
+        "riding horse": 2,
+        "saddle and tack": 2,
+        "barley and fodder, sack": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Pigeonmaw": {
+      "till": 25,
+      "stock": {
+        "feather marker, dyed": 1,
+        "message tubes, set": 2,
+        "maps of the Kingdom, copy": 2,
+        "glass vial set": 2
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Myrrhledger": {
+      "till": 10,
+      "stock": {
+        "medicine, jar": 2,
+        "glass, bundle": 2,
+        "myrrh, lump": 2,
+        "bandage linen, roll": 1
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Saltjaw": {
+      "till": 12,
+      "stock": {
+        "olive oil, jar": 1,
+        "glass, bundle": 2,
+        "sugar, sack": 2,
+        "cedar, bundle": 2
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Floringrin": {
+      "till": 0,
+      "stock": {
+        "olive oil, jar": 2,
+        "wine, cask": 2,
+        "grain, sack": 2,
+        "honey, jar": 2,
+        "wool cloak, dyed": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Milanbrow": {
+      "till": 0,
+      "stock": {
+        "Milanese steel sword, bought": 2,
+        "plate cuirass": 2,
+        "steel stiletto": 2,
+        "hidden blade, replica (game dressing)": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Silkledger": {
+      "till": 54,
+      "stock": {
+        "silk sash": 2,
+        "wool cloak, dyed": 2,
+        "deer hide gloves": 1,
+        "fox trim hood": 2
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Haygrin": {
+      "till": 0,
+      "stock": {
+        "riding horse": 2,
+        "saddle and tack": 2,
+        "barley and fodder, sack": 2,
+        "wine, cask": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Glassmaw": {
+      "till": 0,
+      "stock": {
+        "glass, bundle": 2,
+        "marble cameo": 2,
+        "medicine, jar": 2,
+        "olive oil, jar": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Tiberjaw": {
+      "till": 0,
+      "stock": {
+        "wine, cask": 2,
+        "grain, sack": 2,
+        "olive oil, jar": 2,
+        "marble, block": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Akcegrin": {
+      "till": 8,
+      "stock": {
+        "olive oil, jar": 2,
+        "spice, pouch": 2,
+        "grain, sack": 2,
+        "honey, jar": 2,
+        "silk kaftan sash": 2
+      },
+      "sold": 1,
+      "restocked": 1
+    },
+    "Kilijbrow": {
+      "till": 49,
+      "stock": {
+        "kilij, bought": 2,
+        "mail shirt": 2,
+        "copper ewer": 2,
+        "hookblade, replica (game dressing)": 2
+      },
+      "sold": 1,
+      "restocked": 1
+    },
+    "Iznikmaw": {
+      "till": 0,
+      "stock": {
+        "Iznik tile plaque": 2,
+        "ceramic, bundle": 2,
+        "medicine, jar": 2,
+        "olive oil, jar": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Ferryjaw": {
+      "till": 0,
+      "stock": {
+        "caique, hired season": 2,
+        "wool ferry cloak": 2,
+        "barley and fodder, sack": 2,
+        "olive oil, jar": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Spiceledger": {
+      "till": 0,
+      "stock": {
+        "spice pouch": 2,
+        "silk kaftan sash": 2,
+        "spice, pouch": 2,
+        "honey, jar": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Cartgrin": {
+      "till": 49,
+      "stock": {
+        "riding horse": 2,
+        "saddle and tack": 1,
+        "wolf pelt cloak": 2,
+        "barley and fodder, sack": 3
+      },
+      "sold": 2,
+      "restocked": 1
+    },
+    "Poundgrin": {
+      "till": 0,
+      "stock": {
+        "tea, chest (taxed)": 2,
+        "maple sugar, sack": 2,
+        "powder and ball": 2,
+        "linen shirt, homespun": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Flintbrow": {
+      "till": 0,
+      "stock": {
+        "flintlock musket, bought": 2,
+        "powder and ball": 2,
+        "iron tomahawk, forged": 2,
+        "rope dart, replica (game dressing)": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Deerskinledger": {
+      "till": 16,
+      "stock": {
+        "deerskin leggings": 2,
+        "beaver felt hat": 2,
+        "bear pelt cloak": 2,
+        "maple sugar cakes": 1
+      },
+      "sold": 1,
+      "restocked": 0
+    },
+    "Sloopjaw": {
+      "till": 0,
+      "stock": {
+        "sloop, hired season": 2,
+        "wool militia coat": 2,
+        "powder and ball": 2,
+        "maple sugar, sack": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Homespunmaw": {
+      "till": 0,
+      "stock": {
+        "linen shirt, homespun": 2,
+        "wool militia coat": 2,
+        "deerskin leggings": 2,
+        "powder horn, carved": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    },
+    "Stablegrin": {
+      "till": 0,
+      "stock": {
+        "riding horse": 2,
+        "powder and ball": 2,
+        "bear pelt cloak": 2,
+        "maple sugar cakes": 2
+      },
+      "sold": 0,
+      "restocked": 0
+    }
+  },
+  "last_round": "2026-12-26",
+  "rounds": 7,
+  "roster": [
+    {
+      "name": "Saltmaw",
+      "era": "Black Flag Caribbean",
+      "role": "general store keeper",
+      "room": 133,
+      "shop": "Nassau shore general store",
+      "look": "squat green crew, tarred tricorn over goggles, brass scales for earrings, ink-stained apron, grin full of gold caps",
+      "coin": "reales"
+    },
+    {
+      "name": "Flintjaw",
+      "era": "Black Flag Caribbean",
+      "role": "gunstore keeper \u2014 swords and pistols",
+      "room": 133,
+      "shop": "Nassau arms wall, back of the general store",
+      "look": "squat brown crew, bandolier of pistol flints, one goggle lens cracked like a sight, cutlass-sharp grin, powder-black fingers",
+      "coin": "reales"
+    },
+    {
+      "name": "Keelgut",
+      "era": "Black Flag Caribbean",
+      "role": "shipyard wright",
+      "room": 116,
+      "shop": "Great Inagua cove shipyard",
+      "look": "broadest squat crew in the cove, adze over one shoulder, oakum in the beard, tarred canvas cap, arms like capstan bars",
+      "coin": "reales"
+    },
+    {
+      "name": "Rumhollow",
+      "era": "Black Flag Caribbean",
+      "role": "tavern keeper",
+      "room": 133,
+      "shop": "Nassau tavern, shore room",
+      "look": "round squat crew, stained waistcoat, mug permanently in one claw, sea-shanty grin, parrot feather in the headscarf",
+      "coin": "reales"
+    },
+    {
+      "name": "Tideledger",
+      "era": "Black Flag Caribbean",
+      "role": "harbormaster",
+      "room": 108,
+      "shop": "chart room harbor desk",
+      "look": "lean squat crew, brass spyglass on a chain, tide tables tattooed up one arm, ink on every claw, squint that reads weather",
+      "coin": "reales"
+    },
+    {
+      "name": "Stitchsail",
+      "era": "Black Flag Caribbean",
+      "role": "tailor \u2014 crafted clothes",
+      "room": 116,
+      "shop": "cove sail loft and tailor bench",
+      "look": "nimble squat crew, sail needle behind one ear, patchwork coat of prize cloth, measuring cord for a belt",
+      "coin": "reales"
+    },
+    {
+      "name": "Emberfist",
+      "era": "Valhalla",
+      "role": "blacksmith of the forge",
+      "room": 129,
+      "shop": "settlement forge, Mercian grassland",
+      "look": "squat crew blackened to the elbows, leather apron, iron arm ring hammered by his own hand, beard braided back from the sparks",
+      "coin": "silver"
+    },
+    {
+      "name": "Peltwise",
+      "era": "Valhalla",
+      "role": "fur trader",
+      "room": 135,
+      "shop": "forest-edge fur post",
+      "look": "squat crew in layered pelts, fox-trim cap, wolf teeth on a cord, nose that prices a pelt by smell",
+      "coin": "silver"
+    },
+    {
+      "name": "Hoofcalm",
+      "era": "Valhalla",
+      "role": "stable keeper \u2014 horse trader",
+      "room": 129,
+      "shop": "settlement stable",
+      "look": "squat crew, hay in the headwear, curry comb in the belt, calm hands, horsehair braided into the coat hem",
+      "coin": "silver"
+    },
+    {
+      "name": "Silverthumb",
+      "era": "Valhalla",
+      "role": "trading post keeper",
+      "room": 129,
+      "shop": "settlement trading post",
+      "look": "squat crew, balance scales at the belt, silver arm rings up both arms, thumb worn smooth testing coin",
+      "coin": "silver"
+    },
+    {
+      "name": "Longkeel",
+      "era": "Valhalla",
+      "role": "shipwright",
+      "room": 129,
+      "shop": "settlement shipyard",
+      "look": "tall-for-a-crew squat, oak shavings in the beard, adze and drawknife crossed on the back, dragon-head offcut for a hat brim",
+      "coin": "silver"
+    },
+    {
+      "name": "Tillman Grin",
+      "era": "RDR2 old west",
+      "role": "general store keeper",
+      "room": 129,
+      "shop": "Valentine general store, Heartlands",
+      "look": "squat crew in sleeve garters and a green eyeshade, pencil behind the ear, apron pockets full of change, catalog grin",
+      "coin": "dollars"
+    },
+    {
+      "name": "Cylinder",
+      "era": "RDR2 old west",
+      "role": "gunsmith \u2014 gunstore",
+      "room": 129,
+      "shop": "Valentine gunsmith",
+      "look": "squat crew, magnifier loupe on one goggle, oil-black apron, six chambers tattooed round one wrist, quietest grin in town",
+      "coin": "dollars"
+    },
+    {
+      "name": "Trapline",
+      "era": "RDR2 old west",
+      "role": "fur trader \u2014 trapper",
+      "room": 135,
+      "shop": "Tall Trees trapper post",
+      "look": "squat crew wrapped in his own merchandise, bison blanket coat, traps clanking soft at the belt, weathered grin",
+      "coin": "dollars"
+    },
+    {
+      "name": "Gentlehands",
+      "era": "RDR2 old west",
+      "role": "stable keeper \u2014 horse trader",
+      "room": 129,
+      "shop": "Valentine stable",
+      "look": "squat crew, brush in one claw, oats in the pocket, hat tipped back, grin a spooked horse trusts",
+      "coin": "dollars"
+    },
+    {
+      "name": "Gaslight",
+      "era": "RDR2 old west",
+      "role": "saloon keeper",
+      "room": 127,
+      "shop": "Saint Denis saloon, bayou edge",
+      "look": "squat crew in a brocade vest, brass key ring at the belt, polished grin, sleeves rolled for trouble",
+      "coin": "dollars"
+    },
+    {
+      "name": "Doc Bitterroot",
+      "era": "RDR2 old west",
+      "role": "apothecary \u2014 medicine",
+      "room": 132,
+      "shop": "Armadillo apothecary, desert room",
+      "look": "squat crew, spectacles over goggles, herb bundles in the hatband, mortar in one claw, careful grin",
+      "coin": "dollars"
+    },
+    {
+      "name": "Deltamaw",
+      "era": "Origins Egypt",
+      "role": "general store keeper \u2014 market stall",
+      "room": 133,
+      "shop": "Alexandria market stall, harbor end",
+      "look": "squat crew in a linen headcloth over the goggles, balance scales at the belt, kohl-lined grin, papyrus ledger under one claw",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Bronzebrow",
+      "era": "Origins Egypt",
+      "role": "bronzesmith \u2014 arms wall",
+      "room": 133,
+      "shop": "Memphis smithy by the white walls",
+      "look": "squat crew blackened to the elbows like every smith, bronze brow-band over the goggles, hammer grin, scale-mail offcuts for an apron",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Lateen",
+      "era": "Origins Egypt",
+      "role": "felucca wright \u2014 boat keeper",
+      "room": 133,
+      "shop": "Nile bank boat yard",
+      "look": "lean squat crew, sailcloth headwrap, cedar shavings in the grin, steering oar taller than he is",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Hideledger",
+      "era": "Origins Egypt",
+      "role": "hide trader \u2014 fur and feather",
+      "room": 132,
+      "shop": "Thebes desert-edge hide post",
+      "look": "squat crew wrapped in gazelle hide, ibis feathers in the headband, crocodile teeth on a cord, nose that prices a hide by smell",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Oasishoof",
+      "era": "Origins Egypt",
+      "role": "stable keeper \u2014 camel and horse trader",
+      "room": 132,
+      "shop": "Siwa oasis stable",
+      "look": "squat crew, date-palm shade hat over goggles, oats and dates in the pocket, calm hands, caravan grin",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Bittermyrrh",
+      "era": "Origins Egypt",
+      "role": "apothecary \u2014 herbs and resins",
+      "room": 133,
+      "shop": "Alexandria apothecary, Mouseion street",
+      "look": "squat crew, spectacles over goggles, myrrh and frankincense in the hatband, mortar in one claw, careful grin",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Owlmaw",
+      "era": "Odyssey Greece",
+      "role": "general store keeper \u2014 agora stall",
+      "room": 133,
+      "shop": "Athens agora stall, owl money only",
+      "look": "squat crew in a short chiton over the goggles, owl tetradrachm on a cord, balance scales at the belt, ink-stained grin",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Spearjaw",
+      "era": "Odyssey Greece",
+      "role": "bronzesmith \u2014 arms wall",
+      "room": 133,
+      "shop": "Sparta smithy on the Eurotas",
+      "look": "squat crew blackened to the elbows, bronze crest over the goggles, hammer grin, no wasted words",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Ramgut",
+      "era": "Odyssey Greece",
+      "role": "trireme wright \u2014 boat keeper",
+      "room": 133,
+      "shop": "Piraeus ship sheds",
+      "look": "broad squat crew, adze over one shoulder, tar in the grin, painted eyes on his cap like a bow",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Boartusk",
+      "era": "Odyssey Greece",
+      "role": "hide trader \u2014 pelt and tusk",
+      "room": 116,
+      "shop": "Kephallonia island hide post",
+      "look": "squat crew wrapped in boar hide, tusks on a cord, goat horn in the headband, nose that prices a pelt by smell",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Manecomb",
+      "era": "Odyssey Greece",
+      "role": "stable keeper \u2014 horse trader",
+      "room": 133,
+      "shop": "Corinth isthmus stable",
+      "look": "squat crew, broad hat over goggles, curry comb in one claw, oats in the pocket, calm hands",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Ashledger",
+      "era": "Odyssey Greece",
+      "role": "volcanic goods \u2014 obsidian and sulfur",
+      "room": 134,
+      "shop": "Thera caldera shore stall",
+      "look": "squat crew dusted grey with ash, black obsidian shard for a grin tooth, sulfur-yellow scarf over the goggles",
+      "coin": "drachmae"
+    },
+    {
+      "name": "Dirhamgrin",
+      "era": "AC1 Holy Land",
+      "role": "general store keeper \u2014 souk stall",
+      "room": 132,
+      "shop": "Damascus souk stall, dirhams and bezants both weighed",
+      "look": "squat crew in a striped robe over the goggles, silver dirham on a cord, balance scales at the belt, saffron-stained grin",
+      "coin": "dirhams"
+    },
+    {
+      "name": "Steelbrow",
+      "era": "AC1 Holy Land",
+      "role": "Damascus smith \u2014 arms wall",
+      "room": 132,
+      "shop": "Damascus smithy, watered steel on the wall",
+      "look": "squat crew blackened to the elbows, mail coif over the goggles, hammer grin, blade patterns inked up one arm",
+      "coin": "dirhams"
+    },
+    {
+      "name": "Hayledger",
+      "era": "AC1 Holy Land",
+      "role": "stable keeper \u2014 hay carts and horses",
+      "room": 132,
+      "shop": "Masyaf stable yard, hay carts kept full below the viewpoints",
+      "look": "squat crew, straw in the grin, curry comb in one claw, ledger of every leap landing under one arm",
+      "coin": "dirhams"
+    },
+    {
+      "name": "Pigeonmaw",
+      "era": "AC1 Holy Land",
+      "role": "bureau pigeon keeper \u2014 courier desk",
+      "room": 131,
+      "shop": "bureau desk by the cistern shafts, pigeons overhead",
+      "look": "squat crew in bureau white over the goggles, feather in the grin, message tubes on a bandolier, ink on every claw",
+      "coin": "dirhams"
+    },
+    {
+      "name": "Myrrhledger",
+      "era": "AC1 Holy Land",
+      "role": "apothecary \u2014 herbs and glass",
+      "room": 131,
+      "shop": "Jerusalem apothecary by the cistern stair",
+      "look": "squat crew dusted with herb powder, glass vials on a cord over the goggles, careful grin, ledger chained to the counter",
+      "coin": "dirhams"
+    },
+    {
+      "name": "Saltjaw",
+      "era": "AC1 Holy Land",
+      "role": "harbor trader \u2014 Acre quay",
+      "room": 133,
+      "shop": "Acre harbor stall, ships in from Cyprus and Italy",
+      "look": "squat crew salt-crusted, harbor rope belt over the goggles, gull feather in the grin, eyes on every sail",
+      "coin": "dirhams"
+    },
+    {
+      "name": "Floringrin",
+      "era": "AC2 Italy",
+      "role": "general store keeper \u2014 Florence market stall",
+      "room": 129,
+      "shop": "Florence market stall, florins weighed true",
+      "look": "squat crew in a wool cap over the goggles, gold florin on a cord, balance scales at the belt, olive-oil grin",
+      "coin": "florins"
+    },
+    {
+      "name": "Milanbrow",
+      "era": "AC2 Italy",
+      "role": "smith \u2014 arms wall",
+      "room": 129,
+      "shop": "Monteriggioni smithy by the villa gate",
+      "look": "squat crew blackened to the elbows, steel pauldron over the goggles, hammer grin, blade patterns inked up one arm",
+      "coin": "florins"
+    },
+    {
+      "name": "Silkledger",
+      "era": "AC2 Italy",
+      "role": "tailor \u2014 wool and silk",
+      "room": 129,
+      "shop": "Florence tailor shop off the Arno",
+      "look": "squat crew, measuring cord over the goggles, pins in the grin, silk sash worn loud, ledger chained to the counter",
+      "coin": "florins"
+    },
+    {
+      "name": "Haygrin",
+      "era": "AC2 Italy",
+      "role": "stable keeper \u2014 hay carts and horses",
+      "room": 129,
+      "shop": "Monteriggioni stable yard, hay carts and leaf piles kept full below the towers",
+      "look": "squat crew, straw in the grin, curry comb in one claw, ledger of every leap landing under one arm",
+      "coin": "florins"
+    },
+    {
+      "name": "Glassmaw",
+      "era": "AC2 Italy",
+      "role": "glass trader \u2014 Murano stall",
+      "room": 133,
+      "shop": "Venice stall by the canal, Murano glass in the window",
+      "look": "squat crew salt-crusted, glass bead on a cord over the goggles, careful grin, eyes on every gondola",
+      "coin": "florins"
+    },
+    {
+      "name": "Tiberjaw",
+      "era": "AC2 Italy",
+      "role": "harbor trader \u2014 Tiber bank",
+      "room": 133,
+      "shop": "Rome stall under Castel Sant'Angelo, river freight",
+      "look": "squat crew in a Borgia-red scarf over the goggles worn loose, rope belt, grin that prices a cargo by smell",
+      "coin": "florins"
+    },
+    {
+      "name": "Akcegrin",
+      "era": "AC Revelations Constantinople",
+      "role": "general store keeper \u2014 Grand Bazaar stall",
+      "room": 133,
+      "shop": "Grand Bazaar vaulted stall, akce weighed true",
+      "look": "squat crew in a bazaar cap over the goggles, silver akce on a cord, balance scales at the belt, spice grin",
+      "coin": "akce"
+    },
+    {
+      "name": "Kilijbrow",
+      "era": "AC Revelations Constantinople",
+      "role": "smith \u2014 arms wall",
+      "room": 133,
+      "shop": "Galata smithy under the tower",
+      "look": "squat crew blackened to the elbows, mail pauldron over the goggles, hammer grin, blade curves inked up one arm",
+      "coin": "akce"
+    },
+    {
+      "name": "Iznikmaw",
+      "era": "AC Revelations Constantinople",
+      "role": "ceramics trader \u2014 tile stall",
+      "room": 133,
+      "shop": "bazaar tile stall, Iznik blue in the window",
+      "look": "squat crew, blue tile shard on a cord over the goggles, careful grin, clay under every claw",
+      "coin": "akce"
+    },
+    {
+      "name": "Ferryjaw",
+      "era": "AC Revelations Constantinople",
+      "role": "ferry keeper \u2014 Golden Horn caiques",
+      "room": 133,
+      "shop": "Galata ferry dock, caiques and hay carts kept ready",
+      "look": "squat crew salt-crusted, oar over one shoulder, straw in the grin, ledger of every leap landing under one arm",
+      "coin": "akce"
+    },
+    {
+      "name": "Spiceledger",
+      "era": "AC Revelations Constantinople",
+      "role": "spice and silk trader \u2014 caravan counter",
+      "room": 131,
+      "shop": "Cappadocia caravanserai counter, silk and spice weighed",
+      "look": "squat crew, measuring cord over the goggles, pepper in the grin, ledger chained to the counter in three alphabets",
+      "coin": "akce"
+    },
+    {
+      "name": "Cartgrin",
+      "era": "AC Revelations Constantinople",
+      "role": "stable keeper \u2014 hay carts and horses",
+      "room": 131,
+      "shop": "Cappadocia stable yard, hay piles kept deep below the chimneys",
+      "look": "squat crew, straw in the grin, curry comb in one claw, wolf-pelt cloak against the steppe cold",
+      "coin": "akce"
+    },
+    {
+      "name": "Poundgrin",
+      "era": "AC3 colonial America",
+      "role": "general store keeper \u2014 Boston wharf store",
+      "room": 133,
+      "shop": "Boston wharf general store, pounds and pieces of eight weighed true",
+      "look": "squat crew in a tricorn over the goggles, piece of eight on a cord, balance scales at the belt, tea grin",
+      "coin": "pounds"
+    },
+    {
+      "name": "Flintbrow",
+      "era": "AC3 colonial America",
+      "role": "gunsmith \u2014 arms wall",
+      "room": 133,
+      "shop": "Boston gunsmithy under the Old North steeple",
+      "look": "squat crew blackened to the elbows, powder horn over the goggles, hammer grin, flint chips in every pocket",
+      "coin": "pounds"
+    },
+    {
+      "name": "Deerskinledger",
+      "era": "AC3 colonial America",
+      "role": "fur trader \u2014 frontier counter",
+      "room": 135,
+      "shop": "frontier trading counter at the forest edge, pelts graded true",
+      "look": "squat crew in deerskin over the goggles, beaver pelt on one shoulder, ledger chained to the counter, careful grin",
+      "coin": "pounds"
+    },
+    {
+      "name": "Sloopjaw",
+      "era": "AC3 colonial America",
+      "role": "harbor keeper \u2014 Boston sloops",
+      "room": 133,
+      "shop": "Boston harbor dock, sloops and hay carts kept ready",
+      "look": "squat crew salt-crusted, oar over one shoulder, straw in the grin, ledger of every leap landing under one arm",
+      "coin": "pounds"
+    },
+    {
+      "name": "Homespunmaw",
+      "era": "AC3 colonial America",
+      "role": "tailor \u2014 homespun counter",
+      "room": 135,
+      "shop": "homestead tailor counter, wool and linen in the window",
+      "look": "squat crew, needle case on a cord over the goggles, homespun grin, thread under every claw",
+      "coin": "pounds"
+    },
+    {
+      "name": "Stablegrin",
+      "era": "AC3 colonial America",
+      "role": "stable keeper \u2014 hay carts and horses",
+      "room": 135,
+      "shop": "post road stable yard, hay piles kept deep below the cliff",
+      "look": "squat crew, straw in the grin, curry comb in one claw, bear pelt cloak against the frontier cold",
+      "coin": "pounds"
+    }
+  ]
+}
