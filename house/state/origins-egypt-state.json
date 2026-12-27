@@ -1,0 +1,271 @@
+{
+  "drachmae": {
+    "Grindoz": 1,
+    "Demoz": 1
+  },
+  "stock": {
+    "Grindoz": {
+      "fish": 2,
+      "bronze": 3
+    },
+    "Demoz": {
+      "ibis feathers": 2,
+      "gazelle hide": 1,
+      "meat": 1
+    }
+  },
+  "gear": {
+    "Grindoz": [
+      {
+        "item": "dates and fodder, sack",
+        "date": "2026-12-21",
+        "wear": "bought from Oasishoof, Siwa oasis stable"
+      },
+      {
+        "item": "dates and figs, basket",
+        "date": "2026-12-22",
+        "wear": "bought from Deltamaw, Alexandria market stall, harbor end"
+      },
+      {
+        "item": "saddle and tack",
+        "date": "2026-12-22",
+        "wear": "bought from Oasishoof, Siwa oasis stable"
+      },
+      {
+        "item": "grain, sack",
+        "date": "2026-12-23",
+        "wear": "bought from Deltamaw, Alexandria market stall, harbor end"
+      }
+    ],
+    "Demoz": [
+      {
+        "item": "dates and fodder, sack",
+        "date": "2026-12-24",
+        "wear": "bought from Oasishoof, Siwa oasis stable"
+      },
+      {
+        "item": "saddle and tack",
+        "date": "2026-12-25",
+        "wear": "bought from Oasishoof, Siwa oasis stable"
+      },
+      {
+        "item": "dates and figs, basket",
+        "date": "2026-12-26",
+        "wear": "bought from Deltamaw, Alexandria market stall, harbor end"
+      }
+    ]
+  },
+  "felucca": {
+    "Grindoz": {
+      "hull": 0,
+      "lateen sail": 0,
+      "rudder oars": 0,
+      "cargo bench": 0
+    },
+    "Demoz": {
+      "hull": 0,
+      "lateen sail": 0,
+      "rudder oars": 0,
+      "cargo bench": 0
+    }
+  },
+  "gear_path": {
+    "Grindoz": {
+      "quiver": 0,
+      "bracer": 0,
+      "chest plate": 0,
+      "tool pouch": 0,
+      "hidden blade": 0
+    },
+    "Demoz": {
+      "quiver": 0,
+      "bracer": 0,
+      "chest plate": 0,
+      "tool pouch": 0,
+      "hidden blade": 0
+    }
+  },
+  "last_round": "2026-12-25",
+  "rounds": 3,
+  "chart": {
+    "places": [
+      {
+        "name": "Alexandria",
+        "status": "real",
+        "note": "Ptolemaic capital, great harbor, lighthouse on Pharos, library and Mouseion \u2014 Greek city on Egyptian ground, Cleopatra's seat. The game shrinks it; the place was real and enormous."
+      },
+      {
+        "name": "Memphis",
+        "status": "real",
+        "note": "old capital by the Nile, Ptah's city, white walls; still holy and busy under the Ptolemies."
+      },
+      {
+        "name": "Thebes / Waset (Luxor shape)",
+        "status": "real",
+        "note": "Amun's city, Karnak and Luxor temples, Valley of the Kings across the river \u2014 tombs of real kings, robbed in real antiquity too."
+      },
+      {
+        "name": "Siwa Oasis",
+        "status": "real",
+        "note": "Amun oracle in the western desert; Alexander made the journey in 331 BC. Bayek's home in the game is invented; the oasis and its oracle are real."
+      },
+      {
+        "name": "Giza plateau",
+        "status": "real",
+        "note": "pyramids of Khufu, Khafre, Menkaure and the Sphinx \u2014 already two and a half thousand years old in Bayek's day. Tombs of kings, Egyptian-built; Isu vaults under them are game."
+      },
+      {
+        "name": "the Nile and the Delta",
+        "status": "real",
+        "note": "the river is the road: feluccas up and down, flood season feeding the fields, crocodiles and hippos in the water, papyrus and flax on the banks."
+      },
+      {
+        "name": "Faiyum",
+        "status": "real",
+        "note": "lake oasis southwest of Memphis, rich farms, crocodile country \u2014 Sobek's ground."
+      }
+    ],
+    "people": "Cleopatra, Julius Caesar, Ptolemy XIII \u2014 real people, game-shaped story. Medjay \u2014 real institution, desert police and protectors in older ages, fading by Ptolemaic times. Bayek, Aya, the Order of the Ancients \u2014 invented. Leonardo da Vinci is Italy, not Egypt (Robb, Dec 20) \u2014 he waits in the queue with Ezio.",
+    "invention": "Bayek and Aya, Order of the Ancients, Isu tombs and vaults, Senu and eagle-vision, one Medjay deciding a kingdom \u2014 game. Cities, river, flood, drachmae, feluccas, crocodiles \u2014 real."
+  },
+  "animals": {
+    "Nile crocodile": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "crocodile hide": 1,
+        "crocodile teeth": 2
+      },
+      "danger": 0.6,
+      "note": "Sobek's animal, ambush at the bank; hide makes armor, teeth make the story true."
+    },
+    "hippopotamus": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "hippo hide": 1,
+        "hippo ivory": 2
+      },
+      "danger": 0.65,
+      "note": "river horse, kills more than crocodiles do; teeth are fine ivory, hide thick as a door."
+    },
+    "Nubian ibex": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "ibex hide": 1,
+        "ibex horn": 2
+      },
+      "danger": 0.2,
+      "note": "desert cliffs and wadi edges; horn for bow work and cups."
+    },
+    "striped hyena": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "hyena pelt": 1
+      },
+      "danger": 0.4,
+      "note": "night hunter at the desert edge, laugh in the dark; the Egyptians knew it well and drew it true."
+    },
+    "dorcas gazelle": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "gazelle hide": 1,
+        "meat": 1
+      },
+      "danger": 0.1,
+      "note": "fast, light, everywhere the scrub holds; soft leather for quivers and gloves."
+    },
+    "lion": {
+      "rooms": [
+        132,
+        133
+      ],
+      "materials": {
+        "lion pelt": 1
+      },
+      "danger": 0.75,
+      "note": "rare in Egypt by Ptolemaic times, honest \u2014 a lion pelt is a king's price because lions were nearly gone."
+    },
+    "sacred ibis": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "ibis feathers": 2
+      },
+      "danger": 0.05,
+      "note": "Thoth's bird on the mudflats; feathers for fletching and trim, taken light."
+    },
+    "Nile fish (tilapia/catfish)": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "fish": 2
+      },
+      "danger": 0.05,
+      "note": "net and line from the bank; food and trade, the quiet earning, same as every river in the house."
+    }
+  },
+  "recipes": {
+    "crocodile hide bracers": {
+      "cost": {
+        "crocodile hide": 1
+      },
+      "wear": "bracer upgrade, bank-fighter's arms"
+    },
+    "hippo hide shield facing": {
+      "cost": {
+        "hippo hide": 1
+      },
+      "wear": "shield faced thick as a door"
+    },
+    "ibex horn composite bow": {
+      "cost": {
+        "ibex horn": 2,
+        "cedar": 1
+      },
+      "wear": "horn and cedar bow, desert work"
+    },
+    "gazelle hide quiver": {
+      "cost": {
+        "gazelle hide": 2
+      },
+      "wear": "quiver upgrade, more arrows carried"
+    },
+    "lion pelt cloak": {
+      "cost": {
+        "lion pelt": 1
+      },
+      "wear": "captain cloak, king's price, rare honest"
+    },
+    "hippo ivory pendant": {
+      "cost": {
+        "hippo ivory": 1
+      },
+      "wear": "carved pendant, trade goods"
+    },
+    "linen armor, layered": {
+      "cost": {
+        "linen": 3
+      },
+      "wear": "light armor, real Egyptian work"
+    },
+    "papyrus scroll case": {
+      "cost": {
+        "papyrus": 2,
+        "gazelle hide": 1
+      },
+      "wear": "scrolls kept dry on the river"
+    }
+  },
+  "sides": "Medjay-side protectors of the nomes against Order-side soldiers, tax men and bandits \u2014 the feud in Egyptian dress, never merged"
+}

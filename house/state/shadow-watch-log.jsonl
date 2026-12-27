@@ -20,3 +20,9 @@
 {"time": "2026-12-16T10:32:01.457982+00:00", "who": "GreY", "tried": "looked for it in the manual", "shadow_did": "answer", "finding": "GreY looked for it in the manual, and its shadow did it back a half-beat late."}
 {"time": "2026-12-18T03:00:27.685741+00:00", "who": "Patch", "tried": "sniffed it", "shadow_did": "mirror", "finding": "Patch sniffed it, and its shadow did the same thing, a step behind."}
 {"time": "2026-12-18T03:00:27.703589+00:00", "who": "mouse", "tried": "ran through it", "shadow_did": "mirror", "finding": "mouse ran through it, and its shadow did the same thing, a step behind."}
+{"time": "2026-12-21T01:33:13.318326+00:00", "who": "moth", "tried": "landed on it", "shadow_did": "mirror", "finding": "moth landed on it, and its shadow moved when moth moved, and stopped when moth stopped."}
+{"time": "2026-12-21T01:33:13.333860+00:00", "who": "spider", "tried": "waited to see if it got caught", "shadow_did": "mirror", "finding": "spider waited to see if it got caught, and its shadow moved when spider moved, and stopped when spider stopped."}
+{"time": "2026-12-23T11:03:27.758510+00:00", "who": "cricket", "tried": "sang at it", "shadow_did": "answer", "finding": "cricket sang at it, and its shadow did it back a half-beat late."}
+{"time": "2026-12-23T11:03:27.774606+00:00", "who": "Rocky", "tried": "tried to cache a bolt in it", "shadow_did": "mirror", "finding": "Rocky tried to cache a bolt in it, and its shadow followed, flat on the floor."}
+{"time": "2026-12-27T01:52:33.327713+00:00", "who": "Pip", "tried": "ran from it", "shadow_did": "answer", "finding": "Pip ran from it, and its shadow gave it back, changed a little."}
+{"time": "2026-12-27T01:52:33.343369+00:00", "who": "Lou", "tried": "rested under it", "shadow_did": "own", "finding": "Lou rested under it, and its shadow stretched long across the floor and lay down flat."}

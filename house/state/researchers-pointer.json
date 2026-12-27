@@ -1,72 +1,72 @@
 {
   "fauna": {
-    "finds": 40,
+    "finds": 62,
     "next_idx": 10,
     "last_topics": [
-      "tuatara",
-      "Verreaux's sifaka",
-      "snow leopard",
-      "common potoo",
-      "saola",
-      "narwhal",
-      "muskrat",
-      "vaquita"
+      "harpy eagle (Harpia harpyja)",
+      "markhor (Capra falconeri)",
+      "Javan rhinoceros (Rhinoceros sondaicus)",
+      "West Indian manatee (Trichechus manatus)",
+      "pygmy hippopotamus (Choeropsis liberiensis)",
+      "jaguarundi (Herpailurus yagouaroundi)",
+      "oilbird (Steatornis caripensis)",
+      "Komodo dragon (Varanus komodoensis)"
     ]
   },
   "flora": {
-    "finds": 38,
+    "finds": 61,
     "next_idx": 10,
     "last_topics": [
-      "devil's claw plant (Proboscidea)",
-      "Cuscuta dodder (Cuscuta campestris)",
-      "Myrothamnus flabellifolia resurrection bush",
-      "snow plant (Sarcodes sanguinea)",
-      "monkey puzzle tree (Araucaria araucana)",
-      "ginkgo (Ginkgo biloba)",
-      "Methuselah pine",
-      "Cytinus hypocistis"
+      "bucket orchid (Coryanthes)",
+      "Dracula vampira (vampire orchid)",
+      "saffron crocus (Crocus sativus)",
+      "frankincense tree (Boswellia sacra)",
+      "sand dollar cactus (Astrophytum asterias)",
+      "sago palm (Cycas revoluta)",
+      "Encephalartos woodii (Wood's cycad)",
+      "bladderwort (Utricularia)"
     ]
   },
   "fossil": {
-    "finds": 37,
+    "finds": 59,
     "next_idx": 10,
     "last_topics": [
-      "Charnia masoni",
-      "Leanchoilia superlata",
-      "Mamenchisaurus",
-      "ammonite",
-      "Spriggina",
-      "Nectocaris pteryx",
-      "Arthropleura",
-      "Prototaxites"
+      "Parvancorina minchami",
+      "Sanctacaris uncata",
+      "Pachyrhinosaurus lakustai",
+      "Vetulicola cuneata",
+      "Nesonektris aldridgei",
+      "Therizinosaurus cheloniformis",
+      "Dimetrodon",
+      "Archaeopteryx lithographica"
     ]
   },
   "lore": {
-    "finds": 39,
+    "finds": 60,
     "next_idx": 10,
     "last_topics": [
-      "kappa",
-      "pukwudgie",
-      "vodyanoy",
-      "tengu",
-      "baku",
-      "amabie",
-      "leshy",
-      "Baba Yaga"
+      "redcap (Robin Redcap)",
+      "mokele-mbembe",
+      "mapinguari",
+      "taniwha",
+      "nurikabe (plastered wall yokai)",
+      "kongamato (overwhelmer of boats)",
+      "Dzunu\u1e35wa (Wild Woman of the Woods)",
+      "akhlut (Inuit/Yup'ik wolf-orca)"
     ]
   },
   "comic": {
-    "finds": 35,
+    "finds": 59,
     "next_idx": 10,
     "last_topics": [
-      "Saga",
-      "Calvin and Hobbes",
-      "A Contract with God",
-      "From Hell",
-      "Lone Wolf and Cub",
-      "Berserk",
-      "Preacher",
-      "Little Nemo in Slumberland"
+      "Prince Valiant (Hal Foster)",
+      "Bringing Up Father",
+      "Bone (Jeff Smith)",
+      "Scott Pilgrim (Bryan Lee O'Malley)",
+      "Akira (Katsuhiro Otomo)",
+      "V for Vendetta",
+      "xkcd (Randall Munroe)",
+      "Persepolis (Marjane Satrapi)"
     ]
   },
   "paranormal": {

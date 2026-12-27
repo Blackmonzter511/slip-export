@@ -1,0 +1,108 @@
+{
+  "purse": {
+    "Grindoz": 2,
+    "Demoz": 107
+  },
+  "hold": {
+    "Grindoz": {
+      "driftwood": 0,
+      "wood": 0,
+      "cloth": 3,
+      "metal": 1,
+      "sugar": 0
+    },
+    "Demoz": {
+      "sugar": 0
+    }
+  },
+  "arms": {
+    "Grindoz": [
+      "ship biscuit and lime",
+      "rum, mug",
+      "salt pork plate"
+    ],
+    "Demoz": [
+      "common pistol",
+      "cloth, bolt",
+      "harbor dues, a day",
+      "sugar, sack",
+      "rum, cask",
+      "ship biscuit and lime",
+      "common cutlass"
+    ]
+  },
+  "ship": {
+    "Grindoz": {
+      "hull": 1,
+      "cannons": 0,
+      "mortar": 0,
+      "ram": 0,
+      "sails": 0,
+      "crew quarters": 0
+    },
+    "Demoz": {
+      "hull": 0,
+      "cannons": 0,
+      "mortar": 0,
+      "ram": 0,
+      "sails": 0,
+      "crew quarters": 0
+    }
+  },
+  "last_round": "2026-12-25",
+  "rounds": 3,
+  "store": {
+    "common cutlass": {
+      "price": 40,
+      "kind": "sword"
+    },
+    "officer cutlass": {
+      "price": 120,
+      "kind": "sword"
+    },
+    "captain cutlass, brass guard": {
+      "price": 300,
+      "kind": "sword"
+    },
+    "common pistol": {
+      "price": 60,
+      "kind": "pistol"
+    },
+    "officer pistol, rifled": {
+      "price": 180,
+      "kind": "pistol"
+    },
+    "captain pistol pair": {
+      "price": 450,
+      "kind": "pistol"
+    },
+    "powder and shot, keg": {
+      "price": 25,
+      "kind": "supply"
+    },
+    "medicine chest": {
+      "price": 90,
+      "kind": "supply"
+    }
+  },
+  "upgrades": {
+    "hull": {
+      "note": "thicker planking, scars shrugged off"
+    },
+    "cannons": {
+      "note": "more guns a side, broadside weight"
+    },
+    "mortar": {
+      "note": "long arc fire over banks and walls"
+    },
+    "ram": {
+      "note": "iron-shod bow for boarding speed"
+    },
+    "sails": {
+      "note": "more canvas, weather gauge won"
+    },
+    "crew quarters": {
+      "note": "more hammocks, bigger boarding party"
+    }
+  }
+}

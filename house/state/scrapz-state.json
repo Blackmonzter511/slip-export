@@ -1,10 +1,10 @@
 {
-  "rounds": 7,
+  "rounds": 10,
   "pile": {
     "nuts": 1,
     "wire": 1
   },
-  "gathered": 7,
-  "last_room": "astrocytes",
-  "last_piece": "wood"
+  "gathered": 10,
+  "last_room": "globus pallidus",
+  "last_piece": "bolts"
 }

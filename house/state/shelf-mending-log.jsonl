@@ -2,3 +2,5 @@
 {"time": "2026-12-16T16:09:59.853056+00:00", "who": "shelf mender", "shelves_standing": 57, "highest_shelf": 58, "retired_shelves": [34], "mended": [], "drift_left_standing": [], "check_only": false}
 {"time": "2026-12-18T01:04:37.319015+00:00", "who": "shelf mender", "shelves_standing": 57, "highest_shelf": 58, "retired_shelves": [34], "mended": [], "drift_left_standing": [], "check_only": false}
 {"time": "2026-12-20T01:19:42.097364+00:00", "who": "shelf mender", "shelves_standing": 59, "highest_shelf": 60, "retired_shelves": [34], "mended": ["statues.json caught up: shelves 59, 60 added"], "drift_left_standing": [], "check_only": false}
+{"time": "2026-12-22T13:34:06.548067+00:00", "who": "shelf mender", "shelves_standing": 60, "highest_shelf": 61, "retired_shelves": [34], "mended": ["statues.json caught up: shelves 61 added"], "drift_left_standing": [], "check_only": false}
+{"time": "2026-12-25T10:34:03.279130+00:00", "who": "shelf mender", "shelves_standing": 60, "highest_shelf": 61, "retired_shelves": [34], "mended": [], "drift_left_standing": ["shelf 61 (Eikthyrnir \u2014 the great stag in the yard) reference fingerprint changed"], "check_only": false}

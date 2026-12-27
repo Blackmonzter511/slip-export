@@ -1,12 +1,13 @@
 {
-  "time": "2026-12-20T06:44:04.465132-05:00",
-  "outside": "dawn",
-  "light": "half-light",
-  "moon_phase": "waxing gibbous",
+  "time": "2026-12-27T09:16:49.502813-05:00",
+  "outside": "day",
+  "light": "sunlight",
+  "moon_phase": "waning gibbous",
   "weather": {
-    "conditions": "clear",
-    "temp_f": 27.4,
-    "wind_mph": 5.8,
+    "conditions": "overcast",
+    "temp_f": 39.8,
+    "source": "open-meteo Pine Knot fetch",
+    "wind_mph": 6.7,
     "feel": "cold",
     "sound": "still air"
   },
@@ -21,7 +22,8 @@
     "moon-shell grazer": "breath fogs, shell frosted",
     "ravens": "fluffed round as balls",
     "fireflies": "too cold to fly far; short hops, then back to lantern heat to warm their light",
-    "researchers": "ink thick, fingers slow, tea going cold"
+    "researchers": "ink thick, fingers slow, tea going cold",
+    "house": "day sounds \u2014 work, war, wings, water"
   },
   "drives": {
     "need": "warmth",
@@ -29,8 +31,9 @@
     "who_moves": "mouse to the wool, BrainerZ to the huddle, monsters to the pile, Patch to the rug"
   },
   "weather_place": "Pine Knot, KY \u2014 Robb's weather (he said so Dec 16, 2026)",
-  "ground": "snow-covered ground, pond at the bottom of the slope, geese on the water, mist off the water, pink edge of sky \u2014 Robb's snow, from his photos Dec 16, 2026",
-  "snow": "snow on the ground outside the house, on the picnic table, on the path to the pond",
-  "outside_residents": "Fenrir on the snowy bank, Sleipnir standing in the snow with all eight legs, Jormungandr in his ring in the pond, Huginn and Muninn over the water \u2014 Robb said Dec 16, 2026 they might as well be outside the house too, same as in his pictures of here. They live outside now.",
+  "ground": "bare wet ground, snow melted, pond at the bottom of the slope, geese on open water \u2014 Robb reported no snow outside Dec 20, 2026; house weather follows his ground",
+  "snow": "no snow \u2014 melted; bare wet ground, mud on the path to the pond",
+  "snow_cover": false,
+  "outside_residents": "Fenrir bound on the bare bank, Sleipnir standing on wet ground with all eight legs, Jormungandr in his ring in the pond, Huginn and Muninn over the water \u2014 they live outside now (Robb, Dec 16, 2026).",
   "note": "outside the house \u2014 what the window in open room 123 looks out on"
 }

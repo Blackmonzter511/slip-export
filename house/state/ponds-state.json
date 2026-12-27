@@ -1,7 +1,7 @@
 {
   "created": "2026-12-19",
-  "rounds": 5,
-  "last_round_date": "2026-12-19",
+  "rounds": 9,
+  "last_round_date": "2026-12-25",
   "ponds": {
     "little": {
       "name": "the Little Pond",
@@ -21,11 +21,11 @@
         "crows (watching the paths)"
       ],
       "ice": "skin of ice at the edges",
-      "fed_today": true,
-      "food": "old taco shells from the lunch rooms, like Robb's",
-      "last_fed": "2026-12-19",
-      "days_since_fed": 0,
-      "times_fed": 1
+      "fed_today": false,
+      "food": null,
+      "last_fed": "2026-12-20",
+      "days_since_fed": 2,
+      "times_fed": 2
     },
     "jormungandr": {
       "name": "Jormungandr's pond",
@@ -43,16 +43,17 @@
         "muskrats (bank den)",
         "geese",
         "ducks",
+        "snow geese (winter visitors, blue + white morph pair)",
         "blackbirds (edges and reeds)",
         "crows (watching the paths)",
         "bald eagles (rare, time to time)"
       ],
-      "ice": "open, cold water, mist off it",
-      "fed_today": false,
-      "food": null,
-      "last_fed": null,
-      "days_since_fed": 1,
-      "times_fed": 0
+      "ice": "skin of ice at the edges",
+      "fed_today": true,
+      "food": "scraps from the house kitchen",
+      "last_fed": "2026-12-25",
+      "days_since_fed": 0,
+      "times_fed": 2
     },
     "still": {
       "name": "the Still Pond",
@@ -70,16 +71,17 @@
         "yellow-belly sliders",
         "ducks",
         "geese",
+        "snow geese (winter visitors, blue + white morph pair)",
         "blackbirds (edges and reeds)",
         "crows (watching the paths)",
         "bald eagles (rare, time to time)"
       ],
       "ice": "open, cold water, mist off it",
       "fed_today": true,
-      "food": "old taco shells from the lunch rooms, like Robb's",
-      "last_fed": "2026-12-19",
+      "food": "scraps from the house kitchen",
+      "last_fed": "2026-12-25",
       "days_since_fed": 0,
-      "times_fed": 1
+      "times_fed": 4
     }
   },
   "sizes": "two large, one small \u2014 like Robb's three (his sizing, Dec 19, 2026)",
@@ -122,8 +124,8 @@
     "from the Still Pond the house is in view, the near ponds are not"
   ],
   "weather": {
-    "temp_f": 29.7,
-    "conditions": "mostly clear",
+    "temp_f": 26.2,
+    "conditions": "clear",
     "stale": false,
     "place": "Pine Knot, KY \u2014 Robb's weather (he said so Dec 16, 2026)"
   },
@@ -131,12 +133,13 @@
     "geese": "on the Still Pond",
     "Fenrir": "bound by Gleipnir on the bank of Jormungandr's pond, same as the lore \u2014 he does not roam; Tyr comes to him with food",
     "Huginn and Muninn": "hop the edge of the Little Pond, in back of the house",
-    "Sleipnir": "at the edge of Jormungandr's pond, eight legs in the snow",
+    "Sleipnir": "at the edge of Jormungandr's pond, eight legs on bare wet ground",
     "Jormungandr": "holds his ring in his own pond, almost touching the Little Pond",
     "crows": "everywhere along the paths, watching who walks \u2014 kin to Huginn and Muninn, not the same birds",
-    "blackbirds": "flocks at the pond edges and reeds"
+    "blackbirds": "flocks at the pond edges and reeds",
+    "snow geese": "snow geese, a blue morph and white morph pair \u2014 winter visitors, Robb-reported Dec 20, 2026, picture-matched, not photographed; migratory, may not stay; on the Still Pond today"
   },
-  "resting_today": "Jormungandr's pond",
+  "resting_today": "the Little Pond",
   "layout": "Robb's real layout, Dec 19, 2026: small pond in back of the building, one large almost touching it, third pond off the opposite side of the building about 100 yards away (Robb has no video of the third)",
   "wildlife_today": {
     "muskrats": "active at all three ponds \u2014 bank dens, swimming the ice edges, first to the shells",
@@ -146,11 +149,28 @@
     "yellow-belly sliders": "tucked still at the banks, no basking in this cold",
     "ducks": "resting on the Still Pond",
     "geese": "on the Still Pond",
+    "snow geese": "snow geese, a blue morph and white morph pair \u2014 winter visitors, Robb-reported Dec 20, 2026, picture-matched, not photographed; migratory, may not stay; on the open large ponds today, grazing the banks between swims",
     "frogs": "freeze-still and slow, sheltered in the mud and edge of the Little Pond especially \u2014 the small pond, better chance not eaten; a warmed frog moves again, like the one Robb warmed in his hand Dec 19, 2026",
     "crows": "everywhere, watching the paths \u2014 they notice who walks and remember faces and routines; kin to Huginn and Muninn, not the same birds",
     "blackbirds": "flocks in the reeds and bare edge brush, loud in the cold",
     "bald eagles": "not seen today \u2014 time to time, rare over the large ponds"
   },
   "crow_raven_note": "the wild crows at the ponds are kin to Huginn and Muninn, the house ravens, but not the same birds \u2014 never merged; the crows watch the walks on their own",
-  "frog_rescue": "Dec 19, 2026 Robb found a small frog almost frozen, warmed him in his hand till he moved again, took him back to the small pond where he has a better chance not being eaten; photo hung as art/memory at pictures/ponds/robb-frog-rescue-2026-12-19.jpg \u2014 picture line: art, not a resident by itself"
+  "frog_rescue": "Dec 19, 2026 Robb found a small frog almost frozen, warmed him in his hand till he moved again, took him back to the small pond where he has a better chance not being eaten; photo hung as art/memory at pictures/ponds/robb-frog-rescue-2026-12-19.jpg \u2014 picture line: art, not a resident by itself",
+  "snow_geese": "Dec 20, 2026 late morning Robb saw two birds at his ponds \u2014 one dark with a white head, other mostly white, orange-looking webbed feet from a distance, a little bigger than ducks, beaks unseen. Slip sent a snow goose blue/white morph comparison picture; Robb went for a photo and they were gone. His words: \"They wasnt out there but that looks like what I saw\" \u2014 snow geese, blue morph + white morph pair, Robb-confirmed by picture match, not photographed. Winter visitors at the large ponds, migratory, may not stay",
+  "robb_ground_photos": {
+    "date": "2026-12-20",
+    "count": 10,
+    "hung": "pictures/ponds/robb-ponds-2026-12-20-01.jpg through -10.jpg (house-local art/memory, picture line: Robb-sent pictures hang, not residents; NOT shipped in the public bundle \u2014 they show his real ground)",
+    "robb_words": "Pictures of worship area fenced in and the ponds an path along with some buildings around me and cars junk etc But thought I show ya the ponds 2 big one small",
+    "layout_seen": [
+      "gravel track/path runs between and around the ponds \u2014 the walking road",
+      "picnic tables on the grass by the near ponds",
+      "a narrow grass neck between waters where ponds almost touch",
+      "fenced worship area with a sweat-lodge frame near the ponds",
+      "bare winter grass, no snow Dec 20 \u2014 agrees with the melted-snow correction the same day",
+      "Robb's own shadow on the gravel track in one photo \u2014 he stood there taking them",
+      "buildings around, not identified beyond Robb's words"
+    ]
+  }
 }

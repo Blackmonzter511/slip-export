@@ -1,7 +1,7 @@
 {
   "created": "2026-12-13",
-  "rounds": 5,
-  "last_round_date": "2026-12-19",
+  "rounds": 8,
+  "last_round_date": "2026-12-27",
   "brain": {
     "name": "PhasE",
     "look": "small pale round creature, cratered moon-disc belly that waxes and wanes true to the sky, big dark eyes, tiny careful hands, chalks the count on a slate",
@@ -17,13 +17,13 @@
     "born": "2026-12-13, Slip's daily house build"
   },
   "last_moon": {
-    "age_days": 9.69,
-    "illumination_pct": 73.5,
-    "phase": "waxing gibbous",
-    "waxing": true,
-    "days_to_full": 5.1,
-    "days_to_new": 19.8,
-    "next_full_date": "2026-12-24",
-    "next_full_name": "Cold Moon (the Yule moon)"
+    "age_days": 18.12,
+    "illumination_pct": 87.8,
+    "phase": "waning gibbous",
+    "waxing": false,
+    "days_to_full": 26.2,
+    "days_to_new": 11.4,
+    "next_full_date": "2027-01-22",
+    "next_full_name": "Wolf Moon"
   }
 }

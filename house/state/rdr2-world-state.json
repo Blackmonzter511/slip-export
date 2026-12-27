@@ -1,0 +1,210 @@
+{
+  "dollars": {
+    "Grindoz": 0,
+    "Demoz": 0
+  },
+  "stock": {
+    "Grindoz": {
+      "bison pelt": 0,
+      "meat": 3
+    },
+    "Demoz": {}
+  },
+  "gear": {
+    "Grindoz": [
+      {
+        "item": "bison pelt blanket",
+        "date": "2026-12-20",
+        "wear": "camp blanket, warmest there is"
+      }
+    ],
+    "Demoz": []
+  },
+  "honor": {
+    "Grindoz": 2,
+    "Demoz": 0
+  },
+  "bounty": {
+    "Grindoz": 0,
+    "Demoz": 0
+  },
+  "camp": {
+    "Grindoz": {
+      "tents": 0,
+      "provision wagon": 0,
+      "ammo wagon": 0,
+      "horse station": 0,
+      "campfire circle": 0
+    },
+    "Demoz": {
+      "tents": 0,
+      "provision wagon": 0,
+      "ammo wagon": 0,
+      "horse station": 0,
+      "campfire circle": 0
+    }
+  },
+  "horses": {
+    "Grindoz": {
+      "bond": 1
+    },
+    "Demoz": {
+      "bond": 1
+    }
+  },
+  "last_round": "2026-12-25",
+  "rounds": 3,
+  "chart": {
+    "states": [
+      {
+        "name": "New Hanover \u2014 Heartlands, Valentine",
+        "status": "mixed",
+        "note": "fictional state on real plains ground; Valentine a livestock and rail town, mud, saloons, cattle money."
+      },
+      {
+        "name": "Lemoyne \u2014 Saint Denis, bayou",
+        "status": "mixed",
+        "note": "Saint Denis is New Orleans in shape and spirit; bayou, gators, old money, law with long memory."
+      },
+      {
+        "name": "Ambarino \u2014 the Grizzlies",
+        "status": "mixed",
+        "note": "snowy Rockies shape; Colter a mining ghost town; weather kills the careless."
+      },
+      {
+        "name": "New Austin \u2014 Blackwater, Armadillo",
+        "status": "mixed",
+        "note": "desert Texas/New Mexico shape; Blackwater is where the ferry job went wrong, game story on real ground."
+      },
+      {
+        "name": "West Elizabeth \u2014 Tall Trees",
+        "status": "mixed",
+        "note": "redwood-dark forest, bears and old grudges."
+      }
+    ],
+    "systems": "honor (choices move it, world answers), bounties (rob and the law prices your head), camp building (tents, wagons, provisions, morale), horses (bond, feed, brush, they carry you or they throw you), trains (rob them and pay in bounty), gunsmiths (buy, customize, clean your iron), weather (snow, storm, heat \u2014 dress for it or suffer).",
+    "invention": "Arthur Morgan, Van der Linde gang, fictional states and towns, honor meter \u2014 game. Dying frontier, railroads, cattle towns, bayou and desert \u2014 real."
+  },
+  "animals": {
+    "whitetail deer": {
+      "rooms": [
+        129,
+        135
+      ],
+      "materials": {
+        "deer pelt": 1,
+        "venison": 2
+      },
+      "danger": 0.1
+    },
+    "bison": {
+      "rooms": [
+        129
+      ],
+      "materials": {
+        "bison pelt": 1,
+        "meat": 3
+      },
+      "danger": 0.4
+    },
+    "grizzly bear": {
+      "rooms": [
+        130,
+        135
+      ],
+      "materials": {
+        "bear pelt": 1,
+        "bear fat": 1
+      },
+      "danger": 0.7
+    },
+    "grey wolf": {
+      "rooms": [
+        130,
+        129
+      ],
+      "materials": {
+        "wolf pelt": 1
+      },
+      "danger": 0.45
+    },
+    "alligator": {
+      "rooms": [
+        127
+      ],
+      "materials": {
+        "gator skin": 1,
+        "gator meat": 1
+      },
+      "danger": 0.5
+    },
+    "pronghorn": {
+      "rooms": [
+        132,
+        129
+      ],
+      "materials": {
+        "pronghorn hide": 1,
+        "meat": 1
+      },
+      "danger": 0.15
+    },
+    "river fish (bass/catfish)": {
+      "rooms": [
+        127,
+        129
+      ],
+      "materials": {
+        "fish": 2
+      },
+      "danger": 0.05
+    },
+    "wild horse": {
+      "rooms": [
+        129,
+        132
+      ],
+      "materials": {},
+      "danger": 0.35
+    }
+  },
+  "recipes": {
+    "deer pelt coat": {
+      "cost": {
+        "deer pelt": 2
+      },
+      "wear": "winter coat"
+    },
+    "bear pelt rug": {
+      "cost": {
+        "bear pelt": 1
+      },
+      "wear": "camp rug, story told on it"
+    },
+    "wolf pelt gloves": {
+      "cost": {
+        "wolf pelt": 1
+      },
+      "wear": "cold-weather gloves"
+    },
+    "gator skin boots": {
+      "cost": {
+        "gator skin": 1
+      },
+      "wear": "bayou boots"
+    },
+    "bison pelt blanket": {
+      "cost": {
+        "bison pelt": 1
+      },
+      "wear": "camp blanket, warmest there is"
+    },
+    "camp stew": {
+      "cost": {
+        "venison": 1,
+        "fish": 1
+      },
+      "wear": "morale, bellies full"
+    }
+  }
+}
