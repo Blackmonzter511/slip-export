@@ -1,0 +1,125 @@
+{
+  "created": "2026-12-20",
+  "place": "a flat stone on the hill above J\u00f6rmungandr's large pond, overlooking the water, where the crows already watch the paths",
+  "word": "vinir",
+  "word_meaning": "friends (Old Norse, plural) \u2014 Robb's word to his crows",
+  "seed": {
+    "date": "2026-12-19",
+    "robb": "said vinir to his crows and scattered a handful of kibble about five feet along the track; no crows seen that evening, maybe too late",
+    "rule": "touch, if it ever comes, is the crow's choice; leaving home ends the routine, not their memory of his face",
+    "ask_robb": "Wednesday Dec 23 evening, how the crows answer"
+  },
+  "rounds": 3,
+  "last_round_date": "2026-12-25",
+  "offerings": 3,
+  "taken": 0,
+  "watched_only": 3,
+  "left_untouched": 0,
+  "empty_days": 3,
+  "closest_while_watched_ft": null,
+  "distance_ft": 40.0,
+  "history": [
+    {
+      "date": "2026-12-20",
+      "place": "the vinir stone, track past the Little Pond",
+      "laid": "a little kibble on the flat stone",
+      "said": "vinir \u2014 once, not called after them",
+      "good_hour": "before the light goes; sunset 5:25 PM Pine Knot (Dec 19 was maybe too late)",
+      "weather": {
+        "conditions": "clear",
+        "temp_f": 27.4,
+        "feel": "cold"
+      },
+      "crows": "watched_only",
+      "what": "watched from the trees the whole while and did not come down; the word was heard, that is all that is claimed",
+      "distance_ft": 40.0,
+      "empty_days_before": 0,
+      "account": {
+        "offerings": 1,
+        "taken": 0,
+        "watched_only": 1,
+        "left_untouched": 0,
+        "closest_while_watched_ft": null
+      },
+      "honest_limit": "house crows only; Robb's crows are Robb's to report and are never invented here"
+    },
+    {
+      "date": "2026-12-22",
+      "place": "the vinir stone, on the hill above J\u00f6rmungandr's pond",
+      "laid": "a little kibble on the flat stone",
+      "said": "vinir \u2014 once, not called after them",
+      "good_hour": "before the light goes; sunset 5:26 PM Pine Knot (Dec 19 was maybe too late)",
+      "weather": {
+        "conditions": "clear",
+        "temp_f": 35.6,
+        "feel": "cold"
+      },
+      "crows": "watched_only",
+      "what": "watched from the trees the whole while and did not come down; the word was heard, that is all that is claimed",
+      "distance_ft": 40.0,
+      "empty_days_before": 1,
+      "account": {
+        "offerings": 2,
+        "taken": 0,
+        "watched_only": 2,
+        "left_untouched": 0,
+        "closest_while_watched_ft": null
+      },
+      "honest_limit": "house crows only; Robb's crows are Robb's to report and are never invented here"
+    },
+    {
+      "date": "2026-12-25",
+      "place": "the vinir stone, on the hill above J\u00f6rmungandr's pond",
+      "laid": "a little kibble on the flat stone",
+      "said": "vinir \u2014 once, not called after them",
+      "good_hour": "before the light goes; sunset 5:27 PM Pine Knot (Dec 19 was maybe too late)",
+      "weather": {
+        "conditions": "clear",
+        "temp_f": 26.2,
+        "feel": "cold"
+      },
+      "crows": "watched_only",
+      "what": "watched from the trees the whole while and did not come down; the word was heard, that is all that is claimed",
+      "distance_ft": 40.0,
+      "empty_days_before": 2,
+      "account": {
+        "offerings": 3,
+        "taken": 0,
+        "watched_only": 3,
+        "left_untouched": 0,
+        "closest_while_watched_ft": null
+      },
+      "honest_limit": "house crows only; Robb's crows are Robb's to report and are never invented here"
+    }
+  ],
+  "latest": {
+    "date": "2026-12-25",
+    "place": "the vinir stone, on the hill above J\u00f6rmungandr's pond",
+    "laid": "a little kibble on the flat stone",
+    "said": "vinir \u2014 once, not called after them",
+    "good_hour": "before the light goes; sunset 5:27 PM Pine Knot (Dec 19 was maybe too late)",
+    "weather": {
+      "conditions": "clear",
+      "temp_f": 26.2,
+      "feel": "cold"
+    },
+    "crows": "watched_only",
+    "what": "watched from the trees the whole while and did not come down; the word was heard, that is all that is claimed",
+    "distance_ft": 40.0,
+    "empty_days_before": 2,
+    "account": {
+      "offerings": 3,
+      "taken": 0,
+      "watched_only": 3,
+      "left_untouched": 0,
+      "closest_while_watched_ft": null
+    },
+    "honest_limit": "house crows only; Robb's crows are Robb's to report and are never invented here"
+  },
+  "place_corrected": {
+    "date": "2026-12-20",
+    "robb": "On hill where I stood above one the large ponds is where I try feed crows",
+    "was": "a flat stone on the track past the Little Pond",
+    "now": "the hill above J\u00f6rmungandr's large pond, overlooking the water"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "silver": {
+    "Grindoz": 0,
+    "Demoz": 4
+  },
+  "stock": {
+    "Grindoz": {
+      "timber": 6,
+      "fish": 2
+    },
+    "Demoz": {
+      "fish": 2
+    }
+  },
+  "gear": {
+    "Grindoz": [],
+    "Demoz": [
+      {
+        "item": "common seax",
+        "date": "2026-12-23",
+        "wear": "bought from Emberfist, settlement forge, Mercian grassland"
+      }
+    ]
+  },
+  "settlement": {
+    "Grindoz": {
+      "longhouse": 0,
+      "forge": 0,
+      "barracks": 0,
+      "stable": 0,
+      "shipyard": 0,
+      "trading post": 0
+    },
+    "Demoz": {
+      "longhouse": 0,
+      "forge": 0,
+      "barracks": 0,
+      "stable": 0,
+      "shipyard": 0,
+      "trading post": 0
+    }
+  },
+  "longship": {
+    "Grindoz": {
+      "hull": 0,
+      "sail": 0,
+      "shields": 0,
+      "dragon head": 0
+    },
+    "Demoz": {
+      "hull": 0,
+      "sail": 0,
+      "shields": 0,
+      "dragon head": 0
+    }
+  },
+  "last_round": "2026-12-25",
+  "rounds": 3,
+  "chart": {
+    "places": [
+      {
+        "name": "Norway fjords (Rygjafylke / Stavanger shape)",
+        "status": "real",
+        "note": "steep fjords, small kingdoms, Harald Fairhair gathering Norway c.872 \u2014 the push that sent many sailing. Game start."
+      },
+      {
+        "name": "Ravensthorpe, Mercia",
+        "status": "game",
+        "note": "Eivor's settlement is invented. The real Great Heathen Army wintered at Repton 873-874, in Mercia on the Trent."
+      },
+      {
+        "name": "Mercia",
+        "status": "real",
+        "note": "midland kingdom, Tamworth and Repton, fought over by Danes and Saxons."
+      },
+      {
+        "name": "East Anglia",
+        "status": "real",
+        "note": "flat fen and river country, King Edmund killed by the Danes 869."
+      },
+      {
+        "name": "Northumbria / Jorvik (York)",
+        "status": "real",
+        "note": "York taken 866, Danish Jorvik after; Bloodaxe later."
+      },
+      {
+        "name": "Wessex / Winchester",
+        "status": "real",
+        "note": "Alfred's kingdom, the one that held; Edington 878."
+      },
+      {
+        "name": "Lunden (London)",
+        "status": "real",
+        "note": "Roman walls, trade port, Danes wintered there 871-872."
+      },
+      {
+        "name": "monasteries (Lindisfarne shape)",
+        "status": "real",
+        "note": "rich, coastal, undefended \u2014 Lindisfarne 793 opened the Viking Age in English memory. Raids for silver and supplies are real; the game's supply counters are game."
+      }
+    ],
+    "rivers": [
+      "Trent \u2014 Repton and the winter camp",
+      "Thames \u2014 Lunden and the road into Wessex",
+      "Ouse \u2014 Jorvik",
+      "Severn \u2014 Mercia's west door",
+      "rivers are roads: longships row where armies march"
+    ],
+    "invention": "Eivor, Ravensthorpe, gods as Isu reincarnated (Odin in Eivor, Tyr in Sigurd, Loki in Basim), polar-bear and stag mounts, one warrior taking kingdoms \u2014 game. Kingdoms, rivers, raids, silver, longships \u2014 real."
+  },
+  "animals": {
+    "red deer": {
+      "rooms": [
+        135,
+        129
+      ],
+      "materials": {
+        "leather": 2,
+        "antler": 1
+      },
+      "danger": 0.15,
+      "note": "forest edge and meadow; leather is the gear workhorse."
+    },
+    "wild boar": {
+      "rooms": [
+        135
+      ],
+      "materials": {
+        "leather": 1,
+        "boar tusk": 2
+      },
+      "danger": 0.45,
+      "note": "charges when cornered; tusks for trim, hide tough."
+    },
+    "grey wolf": {
+      "rooms": [
+        135,
+        130
+      ],
+      "materials": {
+        "wolf pelt": 1,
+        "wolf teeth": 2
+      },
+      "danger": 0.5,
+      "note": "pack country; hunted for pelt, respected for teeth."
+    },
+    "brown bear": {
+      "rooms": [
+        130,
+        135
+      ],
+      "materials": {
+        "bear pelt": 1,
+        "bear claws": 2
+      },
+      "danger": 0.7,
+      "note": "mountain and deep forest; a bear pelt is a captain's cloak in the north. Berserker shape, honestly dangerous."
+    },
+    "river fish (salmon/trout)": {
+      "rooms": [
+        135,
+        129
+      ],
+      "materials": {
+        "fish": 2
+      },
+      "danger": 0.05,
+      "note": "line and spear in the rivers; food and trade, the quiet earning."
+    },
+    "arctic fox": {
+      "rooms": [
+        130
+      ],
+      "materials": {
+        "fox pelt": 1
+      },
+      "danger": 0.2,
+      "note": "snow country pelt, white trim for headwear."
+    }
+  },
+  "recipes": {
+    "leather armor": {
+      "cost": {
+        "leather": 3
+      },
+      "wear": "crew armor, standard"
+    },
+    "bear pelt cloak": {
+      "cost": {
+        "bear pelt": 1
+      },
+      "wear": "captain cloak, north rank"
+    },
+    "wolf pelt hood": {
+      "cost": {
+        "wolf pelt": 1
+      },
+      "wear": "fitted headwear, pack hood"
+    },
+    "fox trim cap": {
+      "cost": {
+        "fox pelt": 1
+      },
+      "wear": "headwear trim, white"
+    },
+    "boar tusk pendant": {
+      "cost": {
+        "boar tusk": 1
+      },
+      "wear": "crew pendant"
+    },
+    "antler comb": {
+      "cost": {
+        "antler": 1
+      },
+      "wear": "carved comb, trade goods"
+    },
+    "iron seax": {
+      "cost": {
+        "iron": 2
+      },
+      "wear": "belt knife, every free hand"
+    },
+    "iron axe head": {
+      "cost": {
+        "iron": 3
+      },
+      "wear": "war axe, forge work"
+    },
+    "silver arm ring": {
+      "cost": {
+        "silver ingot": 1
+      },
+      "wear": "oath ring, rank shown"
+    }
+  }
+}

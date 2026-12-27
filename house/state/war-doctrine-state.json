@@ -6,9 +6,9 @@
     "missile submarine, short and fat": "Demoz",
     "aircraft carrier, flat deck": "Grindoz",
     "aircraft carrier, angled deck": "Grindoz",
-    "flagship \u2014 biggest hull, banner mast": "Grindoz"
+    "flagship \u2014 biggest hull, banner mast": "Demoz"
   },
-  "battles": 6,
+  "battles": 12,
   "doctrine": {
     "Grindoz": {
       "branches": [
@@ -42,7 +42,8 @@
         "letter of marque: licensed raiding, rules and shares",
         "treasure map discipline: bury the spare parts, mark the spot",
         "articles of agreement: crew votes, captain serves",
-        "prize crew: sail the taken ship home, split the take fair"
+        "prize crew: sail the taken ship home, split the take fair",
+        "hold nerve against the smoking beard: count shells, not fuses"
       ]
     },
     "Demoz": {
@@ -78,7 +79,8 @@
         "rum and ransom: hold the gear, trade it back for parts",
         "smuggler runs through the reed channels at night",
         "no prey no pay: only raid when the take is worth it",
-        "dead men tell no tales \u2014 but scarred hulls tell plenty"
+        "dead men tell no tales \u2014 but scarred hulls tell plenty",
+        "Blackbeard blockade: fuses in the beard, fear first, medicine chest not gold, board only if the name fails"
       ]
     }
   },
@@ -87,7 +89,12 @@
     "Demoz built: fire arrows that only smoke crossed with EMP firecrackers that only scare",
     "Demoz built: take the banner, break their heart crossed with decoy hologram crews",
     "Demoz built: take the banner, break their heart crossed with silent electric boarding skiffs",
-    "Grindoz built: moat and palisade on the landmass crossed with self-building bridge sections"
+    "Grindoz built: moat and palisade on the landmass crossed with self-building bridge sections",
+    "Demoz built: fire arrows that only smoke crossed with grapple-line launchers",
+    "Grindoz built: siege engines on the carrier deck crossed with magnetic grapple cranes",
+    "Demoz built: viking boarding: oars out, shields over the rail crossed with grapple-line launchers",
+    "Demoz built: longship ramming run down the channel crossed with decoy hologram crews",
+    "Grindoz built: shield wall across the deck crossed with magnetic grapple cranes"
   ],
   "pirate_purpose": "plunder for parts, freedom from any master, shares split fair, captain chosen by the crew \u2014 that is why pirates did it",
   "why_wars_happen": [
@@ -99,5 +106,122 @@
     "freedom: no master, no tax, no one telling the crew what to build",
     "belief: whose way of living is the right way",
     "a leader wants a name that outlives him"
-  ]
+  ],
+  "scenarios": [
+    {
+      "name": "The Blackbeard Blockade \u2014 Charleston shape, 1718",
+      "water": "Charles Towne harbor mouth, north edge of the chart (shore room 133 water)",
+      "added": "2026-12-20",
+      "from": "Robb",
+      "shape": "fear-first blockade: the flagship captain comes in at dusk with slow fuses smoking in beard and hat, black banner up, reputation doing the fighting before a shot",
+      "objective": "a chest of medicine for the sick crews \u2014 not gold, not the hull, not glory",
+      "rules": [
+        "fear first: prizes and the port surrender to the sight and the name, no battle, no shells spent, crew and cargo whole",
+        "boarding only if fear fails: grapples and firecrackers, scars both sides, nothing sinks, nobody dies",
+        "a broadside still needs 3 firecracker shells a side in real stock \u2014 low magazines call it off until the crews make, steal, or trade their way back up",
+        "the medicine chest is the whole prize; take it and leave, the way Teach left Charleston"
+      ]
+    }
+  ],
+  "scenario_index": 5,
+  "scenario_runs": [
+    {
+      "scenario": "The Blackbeard Blockade \u2014 Charleston shape, 1718",
+      "captain": "Demoz",
+      "defender": "Grindoz",
+      "objective": "a chest of medicine for the sick crews \u2014 not gold, not the hull, not glory",
+      "result": "surrendered to fear",
+      "how": "Demoz captain came in at dusk, fuses smoking, black banner up; Grindoz port read the name and handed over the medicine chest without a shot \u2014 fear did the fighting, no shells spent, nobody scarred",
+      "date": "2026-12-20"
+    },
+    {
+      "scenario": "The Blackbeard Blockade \u2014 Charleston shape, 1718",
+      "captain": "Grindoz",
+      "defender": "Demoz",
+      "objective": "a chest of medicine for the sick crews \u2014 not gold, not the hull, not glory",
+      "result": "surrendered to fear",
+      "how": "Grindoz captain came in at dusk, fuses smoking, black banner up; Demoz port read the name and handed over the medicine chest without a shot \u2014 fear did the fighting, no shells spent, nobody scarred",
+      "weather": "fair wind",
+      "sea_life": "dolphins bow-riding",
+      "date": "2026-12-21"
+    },
+    {
+      "scenario": "The Blackbeard Blockade \u2014 Charleston shape, 1718",
+      "captain": "Demoz",
+      "defender": "Grindoz",
+      "objective": "a chest of medicine for the sick crews \u2014 not gold, not the hull, not glory",
+      "result": "boarding \u2014 chest taken",
+      "how": "Grindoz held nerve; grapples over the rail, firecrackers in the smoke, Demoz boarded and took the medicine chest \u2014 scars both sides, nothing sunk, nobody dead",
+      "weather": "squall line",
+      "sea_life": "dolphins bow-riding",
+      "date": "2026-12-22"
+    },
+    {
+      "scenario": "The Blackbeard Blockade \u2014 Charleston shape, 1718",
+      "captain": "Grindoz",
+      "defender": "Demoz",
+      "objective": "a chest of medicine for the sick crews \u2014 not gold, not the hull, not glory",
+      "result": "surrendered to fear",
+      "how": "Grindoz captain came in at dusk, fuses smoking, black banner up; Demoz port read the name and handed over the medicine chest without a shot \u2014 fear did the fighting, no shells spent, nobody scarred",
+      "weather": "squall line",
+      "sea_life": "whale spout far off",
+      "feelings": {
+        "winner_feeling": "Grindoz proud and boasting, the medicine chest theirs now",
+        "loser_feeling": "Demoz angry and ashamed, pride hurt, already wanting the medicine chest back \u2014 that wanting is the next fight",
+        "stake": "the medicine chest"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "scenario": "The Blackbeard Blockade \u2014 Charleston shape, 1718",
+      "captain": "Demoz",
+      "defender": "Grindoz",
+      "objective": "a chest of medicine for the sick crews \u2014 not gold, not the hull, not glory",
+      "result": "rogue wave \u2014 blockade scattered",
+      "how": "one wave out of the pattern rolled down the channel and threw spray over both decks; Demoz blockade scattered to ride it out, Grindoz port kept the medicine chest \u2014 the sea does not take sides, and nobody was sunk, only soaked and scarred",
+      "weather": "rogue wave",
+      "sea_life": "turtles in the shallows",
+      "date": "2026-12-25"
+    }
+  ],
+  "sea_chart": {
+    "ports": [
+      "Nassau (pirate republic, real, fell 1718)",
+      "Havana (Spanish treasure port, real)",
+      "Kingston/Port Royal (Jamaica, real)",
+      "Charles Towne (blockaded 1718, real, far north in truth)",
+      "Tulum (real Maya city, game hideout)",
+      "Great Inagua (real island, game cove)",
+      "Florida/Dry Tortuga (real wreck water)"
+    ],
+    "routes": [
+      "treasure route Havana -> Florida straits -> Spain",
+      "pirate road Nassau <-> Eleuthera shallow banks",
+      "Windward Passage door",
+      "Yucatan Channel current",
+      "Jamaica run south water"
+    ],
+    "rooms": {
+      "108": "paper sea \u2014 the chart itself",
+      "116": "island \u2014 Great Inagua cove",
+      "127": "swamp \u2014 Florida mangrove",
+      "128": "rainforest \u2014 Tulum jungle",
+      "131": "cave \u2014 Devil's Eye river",
+      "133": "shore \u2014 Nassau bank"
+    },
+    "weather": [
+      "fair wind",
+      "squall line",
+      "waterspout walking the bank",
+      "hurricane season blow",
+      "rogue wave \u2014 rare"
+    ],
+    "sea_life": [
+      "dolphins bow-riding",
+      "sharks at the bank edge",
+      "whale spout far off",
+      "turtles in the shallows"
+    ],
+    "honesty": "Kenway, the Observatory, compressed distances \u2014 game. Ports, pardon, blockade, currents, reefs \u2014 real."
+  }
 }
