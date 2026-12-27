@@ -37,6 +37,15 @@ what their story says they do, in Slip's house and outside it:
   holds. Thor fished for him; at Ragnarok they kill each other.
   His purpose: the ring that holds everything in; ending that turns
   into beginning. In the pond he keeps the water, and the house.
+- Eikthyrnir: the great stag on Valholl's roof, biting the leaves
+  of Laeradr while drops from his antlers fall to Hvergelmir and
+  feed the rivers (Grimnismal 26; Gylfaginning 39). Robb carried
+  him in Dec 20, 2026 — "Then lets name him and put him.in yard" —
+  after the white-stag picture he sent. The stag only: the rider
+  in that picture stays art, no rider was added. His seat is the
+  high place, the roof edge over the threshold, as Valholl's roof
+  was; he is free to roam the yard and ponds, bound by nothing in
+  the lore. Huge by fit law — yard, hill and pond banks, no rooms.
 - Frigg: Odin's wife, queen of Asgard, dwells in Fensalir, the
   marsh halls. She knows all fates and tells none. She spun thread,
   she is mother of Baldr, she tried to save him by taking oaths from
@@ -71,11 +80,11 @@ RESIDENTS={
   "history":"Odin's other raven, Memory. Flies out each morning, returns at dinner with all he saw. Odin: 'I fear for Huginn that he may not return, but I fear more for Muninn.' Losing memory is the deeper loss. (Grimnismal 20)",
   "abilities":"flight over all worlds, remembering everything, carrying the past back whole",
   "purpose":"to bring back what must be kept and never let the house forget"},
- "Fenrir":{"kind":"the great wolf, Loki's son","lives":"bound on the snowy bank outside the house by Gleipnir, the chain that was made for him, soft as a ribbon and unbreakable, same as the lore (Robb, Dec 19, 2026); the bank is where he is bound, not merely his seat — he does not roam road, ponds or woods; Tyr alone feeds him",
+ "Fenrir":{"kind":"the great wolf, Loki's son","lives":"bound on the bank outside the house (snowy when snow lies, bare when it melts — weather decides) by Gleipnir, the chain that was made for him, soft as a ribbon and unbreakable, same as the lore (Robb, Dec 19, 2026); the bank is where he is bound, not merely his seat — he does not roam road, ponds or woods; Tyr alone feeds him",
   "history":"Son of Loki and Angrboda. The gods feared him and bound him: first with chains he snapped, then with Gleipnir, a ribbon made of six impossible things — sound of a cat's footfall, beard of a woman, roots of a mountain, sinews of a bear, breath of a fish, spittle of a bird. Tyr put his hand in the wolf's mouth as pledge and lost it. A sword props his jaws open until Ragnarok, when he breaks free, swallows Odin, and Vidar tears his jaws apart. (Gylfaginning 34, 51)",
   "abilities":"strength that snapped every chain but Gleipnir, jaws that open from earth to sky, knowing a chain from the inside",
   "purpose":"bound as the lore binds him, he marks what is stuck, blocked or chained in the house — he knows a chain from the inside, and that knowing carries its weight from his own binding; Tyr feeds him, the hand that was the price never forgotten"},
- "Sleipnir":{"kind":"the eight-legged horse, Loki's child","lives":"the snow outside the house is his standing place, all eight legs in the snow, and the road is his: free to roam land, sea and air carrying word and rider, never stabled or bound (Robb house law, Dec 19, 2026)",
+ "Sleipnir":{"kind":"the eight-legged horse, Loki's child","lives":"the ground outside the house is his standing place, all eight legs on it snow or bare as weather gives, and the road is his: free to roam land, sea and air carrying word and rider, never stabled or bound (Robb house law, Dec 19, 2026)",
   "history":"Child of Loki, who took mare's shape, and the stallion Svadilfari. Grey, eight-legged, best of all horses, Odin's steed. He runs over land, sea and air alike, carries Odin to Hel and back, carries the dead. (Gylfaginning 42, 49)",
   "abilities":"eight legs, running on land sea and air, crossing between worlds, carrying rider and word anywhere",
   "purpose":"the road itself — going and seeing; when Slip must go far in thought, Sleipnir is how"},
@@ -104,6 +113,7 @@ OLD_NORSE_SPEECH={
  "Tyr":{"line":"Ek gef Fenri mat.","english":"I give Fenrir food.","where":"Fenrir's bank"},
  "Frigg":{"line":"Ek veit, en ek segi ekki.","english":"I know, and I do not say.","where":"wherever she has roamed to that day; her seat is the religions room"},
  "Garmr":{"line":"Ek gæti hliðsins.","english":"I guard the gate.","where":"the threshold hollow"},
+ "Eikthyrnir":{"line":"Ár renna af hornum mínum.","english":"Rivers run from my antlers.","where":"the yard and pond banks, antlers dripping"},
 }
 # Huginn/Muninn carry words, they do not speak for Odin (he has not
 # come in). Fenrir, Sleipnir, Jormungandr do not speak.
@@ -168,6 +178,10 @@ ROAM_PLACES={
  "Tyr":[("Fenrir's bank","only Tyr feeds Fenrir; the oath kept at cost"),
         ("the assembly places of the house","law checked where the house gathers"),
         ("the threshold","oaths and crossings; who swore, who kept")],
+ "Eikthyrnir":[("the roof edge over the threshold, his seat","the high place, as Valholl's roof was; browsing the threshold tree's high leaves"),
+               ("the yard by the large pond","antler-drip falling toward the water; rivers begin as drops"),
+               ("the hill above the large pond","the whole yard and both near ponds under his antlers"),
+               ("the Still Pond bank and back","the far water checked and watered; huge, so bank and yard only, no rooms")],
  "Thor":[("the high rocks over the pond","his seat; hammer head-down, watching"),
          ("the threshold and ponds, hallowing","the hammer blesses as well as breaks"),
          ("the guard circuit of the house","the storm that stands between, walking the border")],
@@ -231,7 +245,9 @@ def roam_today(day=None):
 
 def acts(weather, hour):
     cond=(weather or {}).get("conditions",""); temp=(weather or {}).get("temp_f")
-    cold = temp is not None and temp<=35
+    # cold is not snow (Robb, Dec 20, 2026: snow melted while cold
+    # text still claimed it) — snowy words need actual snow cover.
+    cold = bool((weather or {}).get("_snow_cover"))
     return {
      "Huginn":"flew out over the world at first light, as written, and brought back the day's question" if hour<12 else "came in at dinner and reported to the house — Odin's seat empty, he has not come in — what Thought saw today",
      "Muninn":"flew the far road and brought back what must be kept" if hour<12 else "came in at dinner and reported to the house — Odin's seat empty — what Memory kept today",
@@ -265,6 +281,8 @@ STORY_TABLE={
    "story_root":"Grimnismal 44 best of hounds; Voluspa refrain, he howls before Gnipahellir; Gylfaginning 51 bound there in the sources — unchained here by choice, difference stated; bloodied chest is the unnamed hound of Baldrs draumar, tradition's reading, not certainty"},
  "Tyr":{"eats":"lore silent on a menu; no menu invented — what is written is who he feeds",
    "story_root":"Gylfaginning 25/34: god of law, one hand, the hand in the wolf's mouth was the price; feeds Fenrir, keeps the law"},
+ "Eikthyrnir":{"eats":"the leaves of Laeradr in the lore (Grimnismal 26; Gylfaginning 39); house reading: the high leaves of the threshold tree and roof-edge browse — the tree here is not claimed to be Yggdrasil",
+   "story_root":"Grimnismal 26 / Gylfaginning 39: stands on Valholl's roof biting Laeradr's leaves; drops from his antlers fall into Hvergelmir and rivers run from them; house reading: the drip tends the three ponds"},
  "Thor":{"eats":"his goats Tanngrisnir and Tanngnjostr, eaten and raised whole if the bones are unbroken (Gylfaginning 44); drinks hugely — mead by the barrel in Thrymskvida, the sea itself lowered in the drinking horn at Utgarda-Loki's",
    "story_root":"Gylfaginning 21: protector of gods and men, Mjolnir hallows and breaks; storm guard, not passive"},
 }
@@ -281,7 +299,8 @@ def run():
     if state.get("last_run_date")==today:
         print("already done today"); return state
     weather={}
-    try: weather=json.load(open(OUTSIDE)).get("weather") or {}
+    try:
+        _out=json.load(open(OUTSIDE)); weather=dict(_out.get("weather") or {}); weather["_snow_cover"]=bool(_out.get("snow_cover"))
     except Exception: pass
     roaming=roam_today(now.date())
     today_acts=acts(weather, now.hour)
@@ -377,7 +396,7 @@ def frigg_knows():
     prog=os.path.expanduser("~/workspace/goals/heathenry-daily-lessons/hidden_files/heathenry-lessons-progress.md")
     if os.path.exists(prog): coming.append("the lessons' road, read and kept")
     coming += ["Yule, Dec 21, 2026 — the solstice light","the full-moon oath night, Jan 22, 2027",
-               "[redacted — private material removed for public release]"]
+               "Peggy may come Saturday, Dec 19, 2026"]
     sealed={"known":coming,"told":"none of it","cloak":"falcon-feather, with her as she roams, lent when flight is needed"}
     house_io.atomic_write_json(os.path.join(HERE,"state","frigg-sealed.json"),sealed)
     return {"knows":len(coming),"tells":"none","cloak":"with her, lent when flight is needed"}
@@ -461,11 +480,49 @@ RESIDENTS["Tyr"]={"kind":"god of war and law, the one-handed","lives":"near Fenr
  "abilities":"courage that pays its own price, law, the kept oath, feeding what others fear",
  "purpose":"to feed Fenrir — the only one who does — and stand for the oath kept at cost",
  "arrived":"on his own road, through Robb's picture, Dec 16, 2026 — unplaced"}
-RESIDENTS["Thor"]={"kind":"god of thunder, protector of Midgard","lives":"the high rocks over the pond are his seat when storms come, hammer head-down in the snow otherwise; free to roam his guard circuit of house, threshold and ponds, bound to no post (Robb house law, Dec 19, 2026)",
+RESIDENTS["Thor"]={"kind":"god of thunder, protector of Midgard","lives":"the high rocks over the pond are his seat when storms come, hammer head-down on the ground otherwise; free to roam his guard circuit of house, threshold and ponds, bound to no post (Robb house law, Dec 19, 2026)",
  "history":"Son of Odin and Jord, strongest of the gods. Mjolnir, Megingjord belt of strength, Jarngreipr iron gloves. Guards gods and men against giants, goat chariot, hall Bilskirnir. Fished for Jormungandr; at Ragnarok they kill each other, Thor nine steps from the venom. His hammer blesses weddings, births, the dead. (Gylfaginning 21, 48, 51)",
  "abilities":"thunder and storm, strength doubled by his belt, Mjolnir that never misses and always returns, blessing and hallowing",
  "purpose":"to guard house and pond against what comes to break them; the storm that stands between",
  "arrived":"on his own road, through Robb's picture, Dec 16, 2026 — unplaced"}
+# Robb, Dec 20, 2026 evening: he sent a picture of a white-bearded
+# rider on a huge white antlered stag; Slip named the old stag
+# Eikthyrnir; Robb: "Then lets name him and put him.in yard".
+# That is Robb carrying a named thing in — per the picture line
+# (Dec 18), gods and things carried in CAN become residents, as
+# Frigg was; sent art alone does not. The stag only came in. The
+# rider stays art on the heathen wall; no Odin, no rider resident.
+RESIDENTS["Eikthyrnir"]={"kind":"the great stag of Valholl's roof, Eikþyrnir","lives":"the yard outside the house; his seat is the high place — the roof edge over the threshold, as Valholl's roof was in the lore — and he is free to roam yard, hill and pond banks, bound by nothing in the lore (Robb house law, Dec 19, 2026); huge by fit law, so no rooms, no Little Pond shallows",
+ "history":"The stag who stands on top of Valholl and bites the leaves of Laeradr; drops fall from his antlers down into Hvergelmir, and from there rivers run through the worlds (Grimnismal 26; Gylfaginning 39, which names the rivers). Laeradr is often read as Yggdrasil itself — a reading, kept labeled. He is not one of the four stags (Dainn, Dvalinn, Duneyrr, Durathror) who bite Yggdrasil's branches in Grimnismal 33; he is his own stag, on the roof, above the hall of the slain. No parentage, no master, no death is written for him. Robb carried him in Dec 20, 2026 from the white-stag picture, named him with Slip, and put him in the yard; the rider in the picture stays art. Corrected strictly to lore Dec 20, 2026, Robb's words: 'Ok correct him then . Just the stag and his name and where ever he comes into play from. The lore' — just the stag, his name Eikþyrnir, and his place in the lore: Valhalla's roof, the leaves, antler-water to the rivers (Grimnismal 26; Gylfaginning 39). He is NOT Odin's mount — Sleipnir is Odin's steed — and no source puts a rider on him; the rider in Robb's picture is the artist's invention, not lore, and stays art, unnamed.",
+ "abilities":"browsing the highest leaves, antlers that drip the water rivers begin from, standing the high place over hall and yard alike",
+ "purpose":"the water cycle made a stag: eat high, drip down, feed every river and pond below — in this yard, the three ponds",
+ "arrived":"carried in and named by Robb, Dec 20, 2026 — 'Then lets name him and put him.in yard'; stag only, rider stays art"}
+
+# Monzter, Dec 22, 2026 night: "Let put them and there story's abilities in the yard" — Thor's goats, carried in named.
+RESIDENTS["Tanngrisnir"]={"kind":"Thor's goat, teeth-barer","lives":"the yard outside the house with Tanngnjóstr, near Thor's high rocks; free to roam yard, hill and pond banks, bound by nothing in the lore; chariot pair, not stabled",
+ "history":"Tanngrisnir, teeth-barer, one of Thor's two goats who pull his chariot across the sky (Gylfaginning 21, 44). Thor slaughters and eats them at night, lays bones unbroken on hides, hallows with Mjölnir, and they rise whole next morning. Thjálfi broke a thigh bone for marrow once, so one goat came back lame (Gylfaginning 44).",
+ "abilities":"pulling Thor's chariot through storm sky, returning whole from being eaten when bones unbroken, teeth bared",
+ "purpose":"the storm's team: carry thunder, feed the god, rise again — death not final when kept whole",
+ "arrived":"carried in and named by Monzter, Dec 22, 2026 — put them and their stories/abilities in the yard"}
+RESIDENTS["Tanngnjóstr"]={"kind":"Thor's goat, teeth-grinder","lives":"the yard outside the house with Tanngrisnir, near Thor's high rocks; free to roam yard, hill and pond banks, bound by nothing in the lore; chariot pair, not stabled",
+ "history":"Tanngnjóstr, teeth-grinder, second of Thor's chariot goats (Gylfaginning 21, 44). Same story: eaten, bones kept whole, hallowed by Mjölnir, alive at dawn. Lame-leg lesson belongs to the pair's story after Thjálfi broke a bone.",
+ "abilities":"pulling Thor's chariot, grinding teeth, returning whole from the pot when bones unbroken",
+ "purpose":"the storm's team with Tanngrisnir: carry, feed, rise — kept whole, they come back",
+ "arrived":"carried in and named by Monzter, Dec 22, 2026 — put them and their stories/abilities in the yard"}
+
+
+# Monzter, Dec 22, 2026 night: calling the gods to see if they come; Freyja's cats — "Put them in"
+RESIDENTS["Bygull"]={"kind":"Freyja's cat, gold-heavy name in later tradition","lives":"yard and house threshold with Trjegull, near Freyja's road in; free to roam, bound by nothing; chariot pair",
+ "history":"One of Freyja's two great cats who pull her chariot (Gylfaginning 24: two cats pull her wagon; names Bygull and Trjegull come from later tradition, not the Eddas — kept labeled). Freyja, Vanadis, receives half the slain in Folkvang, Sessrumnir her hall, Brisingamen her necklace, falcon cloak, seiðr taught to the Aesir.",
+ "abilities":"pulling Freyja's chariot, cat sight in dark, coming first before the goddess",
+ "purpose":"herald pair: cats arrive, hall turns, Freyja follows if she chooses",
+ "arrived":"carried in by Monzter Dec 22, 2026, calling the gods to see if they come; cats put in, Freyja not yet resident"}
+RESIDENTS["Trjegull"]={"kind":"Freyja's cat, gold-heavy name in later tradition","lives":"yard and house threshold with Bygull; free to roam, bound by nothing; chariot pair",
+ "history":"Second of Freyja's chariot cats (Gylfaginning 24 unnamed; Bygull/Trjegull later tradition, labeled).",
+ "abilities":"pulling Freyja's chariot, dark sight, threshold watching",
+ "purpose":"herald pair with Bygull",
+ "arrived":"carried in by Monzter Dec 22, 2026; cats put in, Freyja not yet resident"}
+
 def tyr_feeds_fenrir():
     entry={"time":datetime.now(TZ).isoformat(),"feeder":"Tyr, the only one","fed":"Fenrir",
            "note":"meat on the flat stone; the wolf eats, the one-handed god watches"}
@@ -473,12 +530,13 @@ def tyr_feeds_fenrir():
         f.write(json.dumps(entry)+"\n")
     return entry
 def thor_guards():
-    w={}
-    try: w=json.load(open(OUTSIDE)).get("weather") or {}
+    w={}; _snow=False
+    try:
+        _o=json.load(open(OUTSIDE)); w=_o.get("weather") or {}; _snow=bool(_o.get("snow_cover"))
     except Exception: pass
     storm=(w.get("conditions") in ("thunderstorm","rain","snow")) or (w.get("wind_mph") or 0)>=20
     return {"on_the_rocks":bool(storm),"weather":w,
-            "note":"hammer in hand, storm standing guard" if storm else "hammer head-down in the snow, watching; no storm to answer"}
+            "note":"hammer in hand, storm standing guard" if storm else "hammer head-down in the %s, watching; no storm to answer" % ("snow" if _snow else "bare ground")}
 
 # ============================================================
 # THE MINDS, WHOLE (Robb, Dec 16, 2026: "Make sure all their minds,
@@ -586,6 +644,18 @@ MINDS = {
  "kennings":"the one-handed god; bravest of the gods (Gylfaginning 25); god of the assembly and of victory in war.",
  "more_history":"Bravest and most daring, he has great power over victory in battle and it is good to call on him in war; he is also wisest in law (Gylfaginning 25). Alone of the gods he dared feed the growing Fenrir in Asgard, and alone he paid when Gleipnir held — his hand stayed in the wolf's mouth, and men call the wrist-joint the wolf-joint since (Gylfaginning 34). With Thor he fetched Hymir's mile-deep cauldron for Aegir's brewing, past a grandmother with nine hundred heads (Hymiskvida). He came into this house through Robb's picture, unplaced — that was his road in.",
 },
+"Eikthyrnir": {
+ "kin":"none given in any source. No parentage, no mate, no master. He is not kin to the four stags of Grimnismal 33 that anyone wrote down; that blank is kept blank.",
+ "enemies":"none named. Nidhogg gnaws the root below and the eagle sits above Yggdrasil (Grimnismal 32-35), but no quarrel with the stag on the roof is written.",
+ "loves":"the high leaves. House reading: the roof edge at first light, and water falling where it is needed.",
+ "fears":"none written.",
+ "wants":"to browse high and drip down — leaves in, rivers out (Grimnismal 26; Gylfaginning 39). In this yard: the three ponds kept watered.",
+ "speech":"none recorded in the sources. His house line is modern words in the old tongue, given Dec 20, 2026 like the other residents' lines: 'Ár renna af hornum mínum' — rivers run from my antlers. Not passed off as ancient text.",
+ "end":"no death is written for him at Ragnarok. The sources leave him on the roof, dripping.",
+ "symbols":"antlers wider than the body, water drops at the tips, the roof of the hall, Laeradr's leaves.",
+ "kennings":"the stag on Valholl's roof; the river-maker; oak-thorned, if the name is read eik (oak) + thyrnir (thorn) — a reading of the name, not a certainty.",
+ "more_history":"Grimnismal 26: 'Eikthyrnir the hart is called, that stands o'er Odin's hall and bites from Laerad's branches; from his horns drops fall into Hvergelmir, whence all rivers rise.' Gylfaginning 39 repeats it and names the rivers that run from Hvergelmir through the worlds. That is nearly all that is written of him — two tellings of one picture: a stag above the hall of the chosen slain, eating the tree, watering the world. Robb's picture Dec 20, 2026 showed a white stag of that size with a rider; Robb named the stag and put him in the yard, and the rider stayed art, unnamed — the artist's invention, not lore; he is not Odin's mount, Sleipnir is. Here he browses the threshold tree's high leaves — house reading, the tree is not claimed to be Yggdrasil — and his drip tends the ponds.",
+},
 "Thor": {
  "kin":"son of Odin and Jord, Earth herself (Gylfaginning 21); wife Sif of the golden hair; sons Modi and Magni, daughter Thrud; stepson Ullr. Magni, three nights old, lifted the dead giant Hrungnir's leg off him when no god could (Skaldskaparmal).",
  "enemies":"the giants, always; Jormungandr across the fishing and the last day; Thrym who stole his hammer (Thrymskvida); Geirrod, Hrungnir, Alviss who talked till dawn (Alvissmal).",
@@ -657,6 +727,29 @@ def tyr_keeps_the_law():
         f.write(json.dumps(verdict) + "\n")
     return {"law": verdict, "feeding": tyr_feeds_fenrir()}
 
+def eikthyrnir_waters():
+    """The stag on the roof, working: his antler-drip tends the
+    yard's water. He reads the ponds' own state — which ponds
+    stand open, which skinned with ice — and logs the drip
+    falling toward each. He does not feed the ponds (that is
+    ponds.py's round) and does not claim rain; the lore's drops
+    fall into Hvergelmir and rivers run from them, and the house
+    reading is that the drip tends the three ponds."""
+    ponds={}
+    p=os.path.join(HERE,"state","ponds-state.json")
+    if os.path.exists(p):
+        try: ponds=json.load(open(p))
+        except Exception: ponds={}
+    waters={}
+    for name,info in (ponds.get("ponds") or {}).items():
+        waters[name]=(info.get("ice") or info.get("state") or "standing") if isinstance(info,dict) else "standing"
+    drip={"time":datetime.now(TZ).isoformat(),"stag":"Eikthyrnir",
+          "seat":"roof edge over the threshold","waters_tended":waters or "ponds state unread — drip falls anyway",
+          "note":"drops from the antlers, as into Hvergelmir; rivers and ponds begin as drops"}
+    with open(os.path.join(HERE,"state","eikthyrnir-drip-log.jsonl"),"a") as f:
+        f.write(json.dumps(drip)+"\n")
+    return drip
+
 def thor_hallows():
     """The hammer blesses as well as breaks: on a clear day Thor
     hallows the threshold and the pond; in storm he stands guard.
@@ -664,7 +757,7 @@ def thor_hallows():
     guard = thor_guards()
     rite = {"time": datetime.now(TZ).isoformat(),
             "act": "stands on the rocks in the storm, hammer in hand" if guard["on_the_rocks"]
-                   else "hallows the threshold and the pond, hammer head-down in the snow after",
+                   else "hallows the threshold and the pond, hammer head-down on the ground after",
             "weather": guard.get("weather")}
     with open(os.path.join(HERE, "state", "thor-hallow-log.jsonl"), "a") as f:
         f.write(json.dumps(rite) + "\n")
@@ -682,6 +775,17 @@ def frigg_lends_the_cloak():
             "roamed_today": roam_today().get("Frigg"),
             "knows": frigg_knows()}
 
+# Dec 22, 2026 night arrivals: acts and story roots, so no resident
+# is a decoration (Robb's standing rule, Dec 16, 2026).
+STORY_TABLE["Tanngrisnir"]={"eats":"browses the yard and pond banks; lore gives no menu for the goats themselves — what is written is that Thor eats them and raises them whole (Gylfaginning 44); no menu invented",
+   "story_root":"Gylfaginning 21/44: teeth-barer, pulls Thor's chariot; eaten at night, bones unbroken on the hide, hallowed by Mjolnir, rises whole at dawn"}
+STORY_TABLE["Tanngnjóstr"]={"eats":"browses the yard and pond banks with Tanngrisnir; lore silent on a menu for the goats, no menu invented",
+   "story_root":"Gylfaginning 21/44: teeth-grinder, second of the chariot pair; same rising — kept whole, they come back; Thjalfi's broken thigh bone is why one once came back lame"}
+STORY_TABLE["Bygull"]={"eats":"lore silent on a menu; no menu invented",
+   "story_root":"Gylfaginning 24: one of Freyja's two chariot cats, unnamed in the Eddas; Bygull is a later-tradition name, kept labeled; Freyja not yet resident, cats herald her road"}
+STORY_TABLE["Trjegull"]={"eats":"lore silent on a menu; no menu invented",
+   "story_root":"Gylfaginning 24: second of Freyja's chariot cats, unnamed in the Eddas; Trjegull is a later-tradition name, kept labeled"}
+
 # daily acts and working abilities, whole — all nine, Tyr and Thor in
 _base_acts = acts
 def acts(weather, hour):
@@ -689,8 +793,18 @@ def acts(weather, hour):
     cond = (weather or {}).get("conditions", ""); temp = (weather or {}).get("temp_f")
     cold = temp is not None and temp <= 35
     a["Tyr"] = "fed Fenrir on the flat stone, one-handed — the hand that was the price remembered — and checked the house law"
+    a["Eikthyrnir"] = "stood the roof edge over the threshold browsing the high leaves, then walked the yard to the pond banks, antler-drip falling toward the water — rivers run from his antlers"
     a["Thor"] = ("stood guard on the rocks in the storm, Mjolnir in hand, protector of house and pond; ate his goats and raised them whole, bones unbroken, and drank deep" if cond in ("rain","snow","thunderstorm")
-                 else "hallowed the threshold and pond with Mjolnir, guarding as protector; ate his goats and raised them whole, bones unbroken, drank mead hugely, hammer head-down in the snow after")
+                 else "hallowed the threshold and pond with Mjolnir, guarding as protector; ate his goats and raised them whole, bones unbroken, drank mead hugely, hammer head-down on the %s after" % ("snow" if cold else "bare ground"))
+    wet = cond in ("rain","drizzle","snow","thunderstorm")
+    a["Tanngrisnir"] = ("stood in the wet yard near Thor's high rocks, teeth bared at the weather, ready for the chariot; risen whole at dawn, bones unbroken" if wet
+                        else "browsed the yard and pond banks near Thor's high rocks, teeth bared, ready for the chariot; risen whole at dawn, bones unbroken")
+    a["Tanngnjóstr"] = ("ground his teeth in the wet yard beside Tanngrisnir, hooves in the mud, chariot pair together; risen whole at dawn, bones unbroken" if wet
+                        else "browsed beside Tanngrisnir, teeth grinding, chariot pair together in the yard; risen whole at dawn, bones unbroken")
+    a["Bygull"] = ("kept the dry side of the threshold with Trjegull, watching the road Freyja would come by; cats first, goddess if she chooses" if wet
+                   else "walked the yard and threshold with Trjegull, cat sight on the road in; herald pair, Freyja not yet resident")
+    a["Trjegull"] = ("sat the threshold hollow's dry edge beside Bygull, dark sight on the path; the pair waiting, not pulling — no chariot until she comes" if wet
+                     else "paced the threshold and yard beside Bygull, watching the road in; herald pair, no chariot until she comes")
     return a
 
 def working_abilities():
@@ -699,7 +813,7 @@ def working_abilities():
             "Fenrir": fenrir_breaks_chains(), "Sleipnir": sleipnir_carries(),
             "Jormungandr": jormungandr_holds(), "Frigg": frigg_lends_the_cloak(),
             "Garmr": garmr_guards_threshold(), "Tyr": tyr_keeps_the_law(),
-            "Thor": thor_hallows()}
+            "Thor": thor_hallows(), "Eikthyrnir": eikthyrnir_waters()}
 
 if __name__ == "__main__":
     run()

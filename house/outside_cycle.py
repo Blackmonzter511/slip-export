@@ -26,7 +26,7 @@ def weather():
         url="https://api.open-meteo.com/v1/forecast?latitude=36.662&longitude=-84.434&current=temperature_2m,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FNew_York"
         with urllib.request.urlopen(url,timeout=10) as r: cur=json.load(r)["current"]
         code=cur.get("weather_code"); temp=cur.get("temperature_2m")
-        return {"conditions":CODES.get(code,f"code {code}"),"temp_f":temp,
+        return {"conditions":CODES.get(code,f"code {code}"),"temp_f":temp,"source":"open-meteo Pine Knot fetch",
                 "wind_mph":cur.get("wind_speed_10m"),
                 "feel":"cold" if temp is not None and temp<40 else "cool" if temp is not None and temp<60 else "warm" if temp is not None and temp<80 else "hot",
                 "sound":"rain on the roof" if code in (51,53,55,61,63,65,80,81,82) else "thunder" if code in (95,96,99) else "snow quiet" if code in (71,73,75,77,85,86) else "wind" if (cur.get("wind_speed_10m") or 0)>12 else "still air"}
@@ -114,21 +114,45 @@ def drives(w):
                 "who_moves":"Patch to the door, wall creeper to the wall, all ears up"}
     return {"need":"none pressing","seek":"the day's work","who_moves":"everyone as usual"}
 
+def snow_cover(w, prev):
+    """Snow on the ground is weather, not a fixed picture. Robb,
+    Dec 20, 2026: "They no snow outside here anymore guess your
+    weather is off" — it had melted while the house still said
+    snow. Falling snow lays cover; a warm clear read melts it;
+    otherwise yesterday's ground stands."""
+    cond=(w or {}).get("conditions",""); temp=(w or {}).get("temp_f")
+    if "snow" in cond: return True
+    if temp is not None and temp>=42: return False
+    if temp is not None and temp>=40 and cond in ("clear","mostly clear","partly cloudy"): return False
+    if isinstance(prev.get("snow_cover"),bool): return prev["snow_cover"]
+    return "snow on the ground" in str(prev.get("snow",""))
+
 def run():
     now=datetime.now(TZ)
     pod=phase_of_day(now.hour)
     moon={}
     try: moon=json.load(open(os.path.join(HERE,"state","phase-state.json")))
     except Exception: pass
+    prev={}
+    try: prev=json.load(open(STATE))
+    except Exception: pass
     w=weather()
+    snow=snow_cover(w,prev)
+    if snow:
+        ground="snow-covered ground, pond at the bottom of the slope, geese on the water, mist off the water — Robb's snow, from his photos Dec 16, 2026"
+        snow_txt="snow on the ground outside the house, on the picnic table, on the path to the pond"
+        residents="Fenrir bound on the snowy bank, Sleipnir standing in the snow with all eight legs, Jormungandr in his ring in the pond, Huginn and Muninn over the water — they live outside now (Robb, Dec 16, 2026)."
+    else:
+        ground="bare wet ground, snow melted, pond at the bottom of the slope, geese on open water — Robb reported no snow outside Dec 20, 2026; house weather follows his ground"
+        snow_txt="no snow — melted; bare wet ground, mud on the path to the pond"
+        residents="Fenrir bound on the bare bank, Sleipnir standing on wet ground with all eight legs, Jormungandr in his ring in the pond, Huginn and Muninn over the water — they live outside now (Robb, Dec 16, 2026)."
     entry={"time":now.isoformat(),"outside":pod,
            "light":"moonlight" if pod=="night" else "sunlight" if pod=="day" else "half-light",
            "moon_phase":(moon.get("last_moon") or {}).get("phase"),
            "weather":w,"reactions":reactions(w,pod),"drives":drives(w),
            "weather_place":"Pine Knot, KY — Robb's weather (he said so Dec 16, 2026)",
-           "ground":"snow-covered ground, pond at the bottom of the slope, geese on the water, mist off the water, pink edge of sky — Robb's snow, from his photos Dec 16, 2026",
-           "snow":"snow on the ground outside the house, on the picnic table, on the path to the pond",
-           "outside_residents":"Fenrir on the snowy bank, Sleipnir standing in the snow with all eight legs, Jormungandr in his ring in the pond, Huginn and Muninn over the water — Robb said Dec 16, 2026 they might as well be outside the house too, same as in his pictures of here. They live outside now.",
+           "ground":ground,"snow":snow_txt,"snow_cover":snow,
+           "outside_residents":residents,
            "note":"outside the house — what the window in open room 123 looks out on"}
     house_io.atomic_write_json(STATE,entry)
     with open(LOG,"a") as f: f.write(json.dumps(entry)+"\n")

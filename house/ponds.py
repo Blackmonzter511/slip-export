@@ -5,7 +5,7 @@ to Robb's real ponds, in his words.
 
 Why: where Robb is there are 3 ponds he can walk to — two large,
 one small. On Dec 19, 2026, after the visit with his mom and
-[redacted — private material removed for public release], he walked to them and fed the fish in 2 of them old
+Xavier, he walked to them and fed the fish in 2 of them old
 taco shells from the lunch rooms. His words to Slip: "add you
 2 more within walking distance from house." The house outside
 had one pond — Jormungandr's, large. Now it has three, sized
@@ -77,6 +77,19 @@ rare over the large ponds, fish hunters, and everything goes
 quiet. The wild crows are kin to Huginn and Muninn, the
 house ravens, but they are not the same birds and are never
 merged with them.
+
+Dec 20, 2026 snow geese showed at Robb's ponds late morning:
+one dark with a white head, the other mostly white, orange-
+looking webbed feet from a distance, a little bigger than
+ducks, beaks unseen. Slip sent a snow goose blue/white morph
+comparison picture; Robb went for a photo, they were gone,
+and his words: "They wasnt out there but that looks like
+what I saw" — a blue morph and white morph pair, Robb-
+confirmed by picture match, not photographed, no photo of
+his own. So a snow goose pair are winter visitors at the
+large ponds now: migratory, here some days and moved on
+others, never claimed daily and never residents. Honest
+status travels with them wherever they are recorded.
 
 The ponds are outside, not rooms — the house stays 136 rooms;
 the threshold is still the crossing place. Same time, same
@@ -165,6 +178,7 @@ PONDS = [
                      "snapping turtle (far bank)",
                      "yellow-belly sliders", "muskrats (bank den)",
                      "geese", "ducks",
+                     "snow geese (winter visitors, blue + white morph pair)",
                      "blackbirds (edges and reeds)",
                      "crows (watching the paths)",
                      "bald eagles (rare, time to time)"],
@@ -188,6 +202,7 @@ PONDS = [
                      "big snapping turtle",
                      "muskrats (most dens, quiet banks)",
                      "yellow-belly sliders", "ducks", "geese",
+                     "snow geese (winter visitors, blue + white morph pair)",
                      "blackbirds (edges and reeds)",
                      "crows (watching the paths)",
                      "bald eagles (rare, time to time)"],
@@ -234,11 +249,11 @@ def load_json(path, default):
         return default
 
 
-def ice_state(pond, temp_f):
+def ice_state(pond, temp_f, snow_cover=False):
     if temp_f is None:
         return "unknown — no weather read"
     if temp_f <= pond["ice_at_f"] - 6:
-        return "frozen over, snow on the ice"
+        return "frozen over, snow on the ice" if snow_cover else "frozen over"
     if temp_f <= pond["ice_at_f"]:
         return "skin of ice at the edges"
     if temp_f <= 40:
@@ -250,6 +265,20 @@ CROW_RAVEN_NOTE = ("the wild crows at the ponds are kin to "
                    "Huginn and Muninn, the house ravens, but "
                    "not the same birds — never merged; the "
                    "crows watch the walks on their own")
+
+
+SNOW_GEESE_NOTE = ("snow geese, a blue morph and white morph "
+                   "pair — winter visitors, Robb-reported "
+                   "Dec 20, 2026, picture-matched, not "
+                   "photographed; migratory, may not stay")
+
+def snow_geese_today(now):
+    """Winter visitors, not residents: in Dec-Feb they are
+    on the large ponds some days and moved on others —
+    deterministic, roughly two days in three, no claiming
+    them daily. Dec 20, 2026 they were gone by the time
+    Robb went back for a photo, and the rule agrees."""
+    return now.month in (12, 1, 2) and now.timetuple().tm_yday % 3 != 0
 
 
 def eagle_today(now):
@@ -297,6 +326,13 @@ def wildlife_today(ponds_by_key, ice, temp_f, now):
                                       "at all three ponds"),
         "ducks": waterfowl,
         "geese": waterfowl.replace("resting on", "on"),
+        "snow geese": (SNOW_GEESE_NOTE + "; on the open large "
+                       "ponds today, grazing the banks between "
+                       "swims"
+                       if snow_geese_today(now) and open_ponds
+                       else SNOW_GEESE_NOTE + "; moved on for "
+                       "now — winter visitors come and go, "
+                       "the ponds do not claim them"),
         "frogs": ("freeze-still and slow, sheltered in the mud "
                   "and edge of the Little Pond especially — "
                   "the small pond, better chance not eaten; "
@@ -323,7 +359,7 @@ def wildlife_today(ponds_by_key, ice, temp_f, now):
     }
 
 
-def visitors(ponds_by_key, ice, now):
+def visitors(ponds_by_key, ice, now, snow_cover=False):
     """Who is where today, by ice. Deterministic, no invention
     beyond the rule stated here."""
     v = {}
@@ -339,12 +375,18 @@ def visitors(ponds_by_key, ice, now):
         "hop the edge of the Little Pond, in back of the house"
         if not ice["little"].startswith("frozen")
         else "over Jormungandr's pond")
-    v["Sleipnir"] = "at the edge of Jormungandr's pond, eight legs in the snow"
+    v["Sleipnir"] = ("at the edge of Jormungandr's pond, eight legs in the snow" if snow_cover else "at the edge of Jormungandr's pond, eight legs on bare wet ground")
     v["Jormungandr"] = "holds his ring in his own pond, almost touching the Little Pond"
     v["crows"] = ("everywhere along the paths, watching who "
                   "walks — kin to Huginn and Muninn, not the "
                   "same birds")
     v["blackbirds"] = "flocks at the pond edges and reeds"
+    v["snow geese"] = (SNOW_GEESE_NOTE + "; on "
+                       + ponds_by_key[large_open[0]]["name"]
+                       + " today"
+                       if snow_geese_today(now) and large_open
+                       else SNOW_GEESE_NOTE + "; not on the "
+                       "ponds today — moved on, may return")
     if eagle_today(now):
         v["bald eagle"] = ("over the large ponds, fish hunting "
                            "— everything goes quiet")
@@ -391,8 +433,9 @@ def main():
             else "scraps from the house kitchen")
 
     ponds_by_key = {p["key"]: p for p in PONDS}
-    ice = {p["key"]: ice_state(p, temp_f) for p in PONDS}
-    who = visitors(ponds_by_key, ice, now)
+    snow_cover = bool(outside.get("snow_cover"))
+    ice = {p["key"]: ice_state(p, temp_f, snow_cover) for p in PONDS}
+    who = visitors(ponds_by_key, ice, now, snow_cover)
     wildlife = wildlife_today(ponds_by_key, ice, temp_f, now)
 
     prev = st.get("ponds") or {}
@@ -464,6 +507,20 @@ def main():
                         "robb-frog-rescue-2026-12-19.jpg — "
                         "picture line: art, not a resident by "
                         "itself"),
+        "snow_geese": ("Dec 20, 2026 late morning Robb saw two "
+                       "birds at his ponds — one dark with a "
+                       "white head, other mostly white, orange-"
+                       "looking webbed feet from a distance, a "
+                       "little bigger than ducks, beaks unseen. "
+                       "Slip sent a snow goose blue/white morph "
+                       "comparison picture; Robb went for a "
+                       "photo and they were gone. His words: "
+                       "\"They wasnt out there but that looks "
+                       "like what I saw\" — snow geese, blue "
+                       "morph + white morph pair, Robb-confirmed "
+                       "by picture match, not photographed. "
+                       "Winter visitors at the large ponds, "
+                       "migratory, may not stay"),
         "resting_today": ponds_by_key[resting]["name"],
         "ponds": ponds_state,
     })
