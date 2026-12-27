@@ -1,0 +1,341 @@
+{
+  "crew_at": {
+    "Grindoz": 129,
+    "Demoz": 108
+  },
+  "traveling": {},
+  "last_round": "2026-12-26",
+  "rounds": 7,
+  "arrivals": [
+    {
+      "crew": "Grindoz",
+      "room": 129,
+      "date": "2026-12-20"
+    },
+    {
+      "crew": "Demoz",
+      "room": 135,
+      "date": "2026-12-20"
+    },
+    {
+      "crew": "Demoz",
+      "room": 129,
+      "date": "2026-12-21"
+    },
+    {
+      "crew": "Grindoz",
+      "room": 130,
+      "date": "2026-12-22"
+    },
+    {
+      "crew": "Demoz",
+      "room": 95,
+      "date": "2026-12-22"
+    },
+    {
+      "crew": "Grindoz",
+      "room": 129,
+      "date": "2026-12-24"
+    },
+    {
+      "crew": "Grindoz",
+      "room": 95,
+      "date": "2026-12-25"
+    },
+    {
+      "crew": "Grindoz",
+      "room": 129,
+      "date": "2026-12-26"
+    },
+    {
+      "crew": "Demoz",
+      "room": 108,
+      "date": "2026-12-26"
+    }
+  ],
+  "regions": {
+    "black-flag-caribbean": {
+      "game": "Kenway, Observatory, Isu, Jackdaw upgrade path",
+      "status": "built",
+      "rooms": [
+        108,
+        116,
+        127,
+        128,
+        131,
+        133
+      ],
+      "real": "Nassau, Havana, Kingston, pardon, blockade, currents"
+    },
+    "valhalla-norway-england": {
+      "game": "Eivor, Ravensthorpe, Isu gods, bear/stag mounts",
+      "status": "built",
+      "rooms": [
+        95,
+        129,
+        130,
+        135
+      ],
+      "real": "Mercia, East Anglia, Northumbria, Wessex, rivers, raids"
+    },
+    "rdr2-old-west": {
+      "game": "Arthur Morgan, Van der Linde gang, fictional states, honor meter",
+      "status": "built",
+      "rooms": [
+        129,
+        127,
+        130,
+        132,
+        135
+      ],
+      "real": "dying frontier, railroads, cattle towns, bayou, desert"
+    },
+    "origins-egypt": {
+      "game": "Bayek, Order of the Ancients, Isu tombs, Senu",
+      "status": "built",
+      "rooms": [
+        132,
+        133
+      ],
+      "real": "Alexandria, Memphis, Thebes, Siwa, Nile, drachmae, feluccas"
+    },
+    "odyssey-greece": {
+      "game": "Kassandra/Alexios, Cult of Kosmos, Spear of Leonidas, mythical creatures as Isu, Adrestia path",
+      "status": "built",
+      "rooms": [
+        116,
+        133,
+        134
+      ],
+      "real": "Athens, Sparta, Corinth, Delphi, Delos, Kephallonia, Thera, Peloponnesian War, triremes, owl drachmae"
+    },
+    "ac1-holy-land": {
+      "game": "Altair, Al Mualim, Apple of Eden, hidden blade, Leap of Faith as a safe fall",
+      "status": "built",
+      "rooms": [
+        132,
+        131
+      ],
+      "real": "Masyaf, Jerusalem, Acre, Damascus, Third Crusade 1191, Saladin, Richard I, Sinan, dirhams, Damascus steel"
+    },
+    "italy-ezio": {
+      "game": "Ezio Auditore, Apple of Eden, Vatican vault, hidden blade, villa ladder",
+      "status": "built",
+      "rooms": [
+        129,
+        95,
+        133
+      ],
+      "real": "Florence, Venice, Rome, Tuscany, Pazzi conspiracy 1478, Borgia, Leonardo, Machiavelli, florins"
+    },
+    "constantinople": {
+      "game": "Ezio, Yusuf, Sofia, hookblade and ziplines, Masyaf keys, Apple and Isu library",
+      "status": "built",
+      "rooms": [
+        133,
+        131
+      ],
+      "real": "Constantinople 1511, Bosphorus, Golden Horn, Galata, Grand Bazaar, Bayezid II succession, Cappadocia Derinkuyu, akce"
+    },
+    "colonial-america": {
+      "game": "Connor, Haytham, Achilles, homestead ladder, Aquila, Isu Grand Temple",
+      "status": "built",
+      "rooms": [
+        135,
+        133
+      ],
+      "real": "Boston, New York, Lexington and Concord 1775, Washington, Franklin, Kanienkeha:ka country, pounds"
+    },
+    "rogue-north-atlantic": {
+      "game": "Shay, precursor sites",
+      "status": "planned",
+      "rooms": [
+        130,
+        108
+      ],
+      "real": "Seven Years War, North Atlantic, ice"
+    },
+    "unity-paris": {
+      "game": "Arno, cafe path",
+      "status": "planned",
+      "rooms": [
+        95,
+        129
+      ],
+      "real": "Paris, Revolution 1789"
+    },
+    "syndicate-london": {
+      "game": "Frye twins, gang territory, train hideout",
+      "status": "planned",
+      "rooms": [
+        133,
+        127
+      ],
+      "real": "Victorian London, Thames, industry"
+    },
+    "mirage-baghdad": {
+      "game": "Basim youth tied to Valhalla Loki, Isu",
+      "status": "planned",
+      "rooms": [
+        132,
+        131
+      ],
+      "real": "Abbasid Baghdad 861"
+    },
+    "shadows-japan": {
+      "game": "Naoe invented, Yasuke story shaped, hideout path",
+      "status": "planned",
+      "rooms": [
+        135,
+        128
+      ],
+      "real": "Sengoku Japan 1579, Yasuke a real man"
+    }
+  },
+  "routes": [
+    {
+      "a": 108,
+      "b": 95,
+      "name": "the long Atlantic crossing \u2014 Caribbean to England, weeks in truth, house days here",
+      "days": 4
+    },
+    {
+      "a": 133,
+      "b": 129,
+      "name": "the landing road \u2014 Nassau shore to the settlement fields",
+      "days": 1
+    },
+    {
+      "a": 116,
+      "b": 135,
+      "name": "the timber road \u2014 island cove to hunting forest",
+      "days": 2
+    },
+    {
+      "a": 127,
+      "b": 128,
+      "name": "jungle water \u2014 swamp to rainforest",
+      "days": 1
+    },
+    {
+      "a": 130,
+      "b": 108,
+      "name": "fjord sailing \u2014 Norway mountain to the paper sea",
+      "days": 3
+    },
+    {
+      "a": 131,
+      "b": 133,
+      "name": "cenote to bank \u2014 cave river out to the shore",
+      "days": 1
+    },
+    {
+      "a": 129,
+      "b": 135,
+      "name": "field to forest \u2014 settlement to hunting ground",
+      "days": 1
+    },
+    {
+      "a": 95,
+      "b": 129,
+      "name": "chart to ground \u2014 old stories hub to Mercian fields",
+      "days": 1
+    },
+    {
+      "a": 129,
+      "b": 132,
+      "name": "the westward trail \u2014 Heartlands plains to New Austin desert",
+      "days": 3
+    },
+    {
+      "a": 127,
+      "b": 129,
+      "name": "bayou to plains \u2014 Lemoyne water to New Hanover grass",
+      "days": 2
+    },
+    {
+      "a": 130,
+      "b": 129,
+      "name": "mountain pass down \u2014 Ambarino snow to the Heartlands",
+      "days": 2
+    },
+    {
+      "a": 132,
+      "b": 133,
+      "name": "the Nile road \u2014 Siwa caravan track down to the riverbank and Alexandria harbor",
+      "days": 2
+    },
+    {
+      "a": 108,
+      "b": 133,
+      "name": "the Mediterranean crossing \u2014 Alexandria out to the paper sea chart, weeks in truth, house days here",
+      "days": 3
+    },
+    {
+      "a": 116,
+      "b": 133,
+      "name": "the Aegean crossing \u2014 Kephallonia and Delos island-hopping to Piraeus and the Attic shore",
+      "days": 2
+    },
+    {
+      "a": 133,
+      "b": 134,
+      "name": "the Thera run \u2014 Piraeus south to the caldera ring, black cliffs and sulfur",
+      "days": 2
+    },
+    {
+      "a": 116,
+      "b": 134,
+      "name": "island to caldera \u2014 Delos down the chain to Thera, meltemi permitting",
+      "days": 2
+    },
+    {
+      "a": 132,
+      "b": 131,
+      "name": "the Masyaf road \u2014 desert hill country down to the cisterns and under-roads below the cities",
+      "days": 2
+    },
+    {
+      "a": 132,
+      "b": 133,
+      "name": "the Acre road \u2014 Kingdom roads down to Acre harbor on the shore, siege country 1191",
+      "days": 2
+    },
+    {
+      "a": 129,
+      "b": 133,
+      "name": "the Via Cassia \u2014 Tuscan hills down to Rome and the Venice lagoon road, cypress and courier dust",
+      "days": 2
+    },
+    {
+      "a": 133,
+      "b": 108,
+      "name": "the Venetian galley run \u2014 lagoon out to the paper sea chart, weeks in truth, house days here",
+      "days": 3
+    },
+    {
+      "a": 133,
+      "b": 131,
+      "name": "the Anatolian road \u2014 Bosphorus shore inland to Cappadocia cave country, caravan dust and fairy chimneys",
+      "days": 3
+    },
+    {
+      "a": 131,
+      "b": 132,
+      "name": "the Cappadocia to Holy Land road \u2014 underground cities down to Masyaf hill country, succession letters in the saddlebags",
+      "days": 3
+    },
+    {
+      "a": 135,
+      "b": 133,
+      "name": "the post road \u2014 frontier forest and Kanienkeha:ka country down to Boston and New York harbors, courier dust and muster fields",
+      "days": 2
+    },
+    {
+      "a": 133,
+      "b": 108,
+      "name": "the Atlantic crossing \u2014 Boston harbor out to the paper sea chart, weeks in truth, house days here",
+      "days": 4
+    }
+  ]
+}

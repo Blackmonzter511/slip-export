@@ -1,0 +1,272 @@
+{
+  "dirhams": {
+    "Grindoz": 0,
+    "Demoz": 63
+  },
+  "stock": {
+    "Grindoz": {
+      "linen": 0
+    },
+    "Demoz": {}
+  },
+  "gear": {
+    "Grindoz": [
+      {
+        "item": "linen robe, white",
+        "date": "2026-12-25",
+        "wear": "bureau white over leather \u2014 the game's look, marked dressing"
+      }
+    ],
+    "Demoz": [
+      {
+        "item": "dates, sack",
+        "date": "2026-12-26",
+        "wear": "bought from Dirhamgrin, Damascus souk stall, dirhams and bezants both weighed"
+      },
+      {
+        "item": "feather marker, dyed",
+        "date": "2026-12-26",
+        "wear": "bought from Pigeonmaw, bureau desk by the cistern shafts, pigeons overhead"
+      },
+      {
+        "item": "bandage linen, roll",
+        "date": "2026-12-26",
+        "wear": "bought from Myrrhledger, Jerusalem apothecary by the cistern stair"
+      },
+      {
+        "item": "olive oil, jar",
+        "date": "2026-12-26",
+        "wear": "bought from Saltjaw, Acre harbor stall, ships in from Cyprus and Italy"
+      }
+    ]
+  },
+  "bureau": {
+    "Grindoz": {
+      "pigeon coop": 0,
+      "roof garden": 0,
+      "forge": 0,
+      "library": 0,
+      "hay carts": 0
+    },
+    "Demoz": {
+      "pigeon coop": 0,
+      "roof garden": 0,
+      "forge": 0,
+      "library": 0,
+      "hay carts": 0
+    }
+  },
+  "gear_path": {
+    "Grindoz": {
+      "sword": 0,
+      "short blade": 0,
+      "throwing knives": 0,
+      "robe and armor": 0,
+      "hidden blade, replica": 0
+    },
+    "Demoz": {
+      "sword": 0,
+      "short blade": 0,
+      "throwing knives": 0,
+      "robe and armor": 0,
+      "hidden blade, replica": 0
+    }
+  },
+  "leaps": [],
+  "last_round": "2026-12-25",
+  "rounds": 2,
+  "chart": {
+    "places": [
+      {
+        "name": "Masyaf",
+        "status": "real",
+        "note": "the Nizari fortress town in the Syrian hills, Rashid ad-Din Sinan's seat \u2014 the real Old Man of the Mountain. The game's Brotherhood castle and its leap platform are shaped on it; the hill and the fortress were real."
+      },
+      {
+        "name": "Jerusalem",
+        "status": "real",
+        "note": "the city both armies marched for: Saladin took it in 1187, Richard came within sight of it in 1191-92 and never took it back. Dome, walls and markets real; the game's bureau and viewpoints are dressing."
+      },
+      {
+        "name": "Acre",
+        "status": "real",
+        "note": "the great port, besieged 1189-1191 and surrendered to Richard and Philip in July 1191 \u2014 the war's hinge that year. Harbor, walls and sea trade real."
+      },
+      {
+        "name": "Damascus",
+        "status": "real",
+        "note": "Saladin's Syrian capital, souks and steel famous before the Crusades and after: Damascus blades were real craft, wootz ingots shipped in from India, honest."
+      },
+      {
+        "name": "the Kingdom roads",
+        "status": "real",
+        "note": "the dry roads between the cities \u2014 Arsuf, Jaffa, the Jordan crossings \u2014 caravan and army both walked them; the game's Kingdom map squeezes them, the ground was real and hard."
+      },
+      {
+        "name": "Solomon's Temple tunnels",
+        "status": "game",
+        "note": "the game opens under Jerusalem hunting the Apple; cisterns and old workings under the city are real kinds of places, that vault and its Apple are game, Isu marked game."
+      }
+    ],
+    "people": "Saladin, Richard I, Conrad of Montferrat, Rashid ad-Din Sinan \u2014 real people, game-shaped story. Reynald of Chatillon real, dead 1187 before this chart. Templars and Hospitallers real orders. Altair, Al Mualim, the nine targets as a conspiracy \u2014 invented.",
+    "invention": "Altair and Al Mualim, Apple of Eden and Isu, hidden blade and eagle-vision as shown, the Leap of Faith as a safe fall \u2014 game. Cities, crusade, dirhams, Damascus steel, pigeons, hay carts \u2014 real."
+  },
+  "animals": {
+    "mountain gazelle": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "gazelle hide": 1,
+        "meat": 2,
+        "gazelle horn": 2
+      },
+      "danger": 0.15,
+      "note": "the hills' own animal, quick and thin-hided; horn for bow work, hide for waterskins."
+    },
+    "Nubian ibex": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "ibex hide": 1,
+        "ibex horn": 2
+      },
+      "danger": 0.25,
+      "note": "cliff goat of the Jordan rift and Sinai edges; great ridged horns, sure feet where men crawl."
+    },
+    "wild boar": {
+      "rooms": [
+        132,
+        131
+      ],
+      "materials": {
+        "boar hide": 1,
+        "boar tusk": 2
+      },
+      "danger": 0.45,
+      "note": "reed beds and oak scrub; both armies ate it or shunned it by their own law, the boar charged either way."
+    },
+    "striped hyena": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "hyena pelt": 1
+      },
+      "danger": 0.4,
+      "note": "night walker of the dry country, laughs over battlefields \u2014 the crusade fed it well, honest and grim."
+    },
+    "Arabian wolf": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "wolf pelt": 1
+      },
+      "danger": 0.4,
+      "note": "rare in the hills by then, honest \u2014 small desert wolf, a pelt prices like the rarity it is."
+    },
+    "Cape hare": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "hare pelt": 1,
+        "meat": 1
+      },
+      "danger": 0.05,
+      "note": "snare and sling work off the road; the quiet earning."
+    },
+    "chukar partridge": {
+      "rooms": [
+        132
+      ],
+      "materials": {
+        "partridge": 2,
+        "feathers": 1
+      },
+      "danger": 0.05,
+      "note": "red-legged coveys on the stony hills; feathers for fletching, birds for the pot."
+    }
+  },
+  "recipes": {
+    "gazelle hide waterskin": {
+      "cost": {
+        "gazelle hide": 2
+      },
+      "wear": "waterskin, Kingdom-road carry"
+    },
+    "ibex horn bow": {
+      "cost": {
+        "ibex horn": 2,
+        "cedar": 1
+      },
+      "wear": "horn bow, hill work"
+    },
+    "boar hide bracer": {
+      "cost": {
+        "boar hide": 2
+      },
+      "wear": "thick bracer, blade-arm guard"
+    },
+    "wolf pelt cloak": {
+      "cost": {
+        "wolf pelt": 1
+      },
+      "wear": "rare honest cloak, hill cold"
+    },
+    "Damascus steel short blade": {
+      "cost": {
+        "damascus steel": 2,
+        "leather": 1
+      },
+      "wear": "watered steel, real craft, wootz shipped in"
+    },
+    "linen robe, white": {
+      "cost": {
+        "linen": 3
+      },
+      "wear": "bureau white over leather \u2014 the game's look, marked dressing"
+    },
+    "feather marker, dyed": {
+      "cost": {
+        "feathers": 1
+      },
+      "wear": "the bureau's proof feather is game; a dyed marker is honest work"
+    },
+    "glass vial set": {
+      "cost": {
+        "glass": 2
+      },
+      "wear": "Tyre glass vials, apothecary carry"
+    }
+  },
+  "sides": "Crusader Kingdom men against Ayyubid men, bureau work taken between them \u2014 the feud in 1191 dress, never merged",
+  "leap_points": [
+    {
+      "place": "Masyaf fortress platform",
+      "room": 132,
+      "landing": "hay",
+      "note": "the game's initiation leap; echoes the old Hashshashin devotion story \u2014 story, not record, and hay does not save a man in truth"
+    },
+    {
+      "place": "Jerusalem viewpoint, city wall tower",
+      "room": 132,
+      "landing": "hay cart",
+      "note": "see the whole city first, then trust the fall \u2014 game tradition, marked game"
+    },
+    {
+      "place": "Acre lighthouse tower",
+      "room": 133,
+      "landing": "water",
+      "note": "harbor water below, Robb's \"or water\" \u2014 the one Holy Land leap that lands wet"
+    },
+    {
+      "place": "Damascus minaret viewpoint",
+      "room": 132,
+      "landing": "hay cart",
+      "note": "souks and steel below; the fall is the deed, the cart is game kindness"
+    }
+  ]
+}

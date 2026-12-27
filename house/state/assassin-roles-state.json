@@ -1,0 +1,280 @@
+{
+  "rounds": 5,
+  "index": 5,
+  "history": [
+    {
+      "time": "2026-12-24T16:44:31.663062+00:00",
+      "region": "black-flag-caribbean",
+      "assassin_crew": "Grindoz",
+      "order_crew": "Demoz",
+      "assassin_role": "pirate assassin \u2014 hood under a tricorn, hidden blade, rigging runs",
+      "order_role": "Templar hunters and naval patrols \u2014 cross mark, fort towers",
+      "roofs": "Nassau rooftops and ship rigging, mast to mast",
+      "viewpoint": "the fort tower / flagship crow nest",
+      "leap": "harbor water",
+      "stake": "the fort powder store key",
+      "winner": "Grindoz",
+      "loser": "Demoz",
+      "how": "Grindoz assassins eagle-eye from the viewpoint, marked every patrol, then moved; Demoz order control point held, cross banner over the street, too late \u2014 the fort powder store key taken, hidden blade mark left where it hung",
+      "feelings": {
+        "winner_feeling": "Grindoz proud and boasting, grudge settled \u2014 they took it back",
+        "loser_feeling": "Demoz angry and ashamed, pride hurt, already wanting the fort powder store key back \u2014 that wanting is the next fight",
+        "stake": "the fort powder store key"
+      }
+    },
+    {
+      "time": "2026-12-24T16:45:07.443425+00:00",
+      "region": "valhalla-norway-england",
+      "assassin_crew": "Demoz",
+      "order_crew": "Grindoz",
+      "assassin_role": "Hidden Ones in Norse dress \u2014 hood, arm ring, hidden blade",
+      "order_role": "Order of the Ancients in Saxon dress \u2014 cross mark, burh guards",
+      "roofs": "longhouse roofs and church towers, Lunden rooftops",
+      "viewpoint": "the highest church tower",
+      "leap": "hay cart below the tower",
+      "stake": "the burh gate key",
+      "winner": "Demoz",
+      "loser": "Grindoz",
+      "how": "Hood of the assassin crew and Gate of the order crew in it: Demoz assassins climbed hand over hand, hidden blade popping a lock on the way; Grindoz order searched the hay carts one by one, spears first, too late \u2014 the burh gate key taken, hidden blade mark left where it hung",
+      "assassin_member": "Hood",
+      "order_member": "Gate",
+      "feelings": {
+        "winner_feeling": "Demoz proud and boasting, grudge settled \u2014 they took it back",
+        "loser_feeling": "Grindoz angry and ashamed, pride hurt, already wanting the burh gate key back \u2014 that wanting is the next fight",
+        "stake": "the burh gate key"
+      }
+    },
+    {
+      "time": "2026-12-25T17:05:09.846171+00:00",
+      "region": "rdr2-old-west",
+      "assassin_crew": "Demoz",
+      "order_crew": "Grindoz",
+      "assassin_role": "hooded gunslinger-assassin \u2014 rooftop and water-tower runs, hidden blade for ropes and locks",
+      "order_role": "Pinkerton-style order men \u2014 badges, wanted posters, town patrols (game dressing on a real frontier)",
+      "roofs": "Valentine rooftops, water tower, train roofs",
+      "viewpoint": "the water tower",
+      "leap": "hay wagon by the stable",
+      "stake": "the wanted poster plate \u2014 whose face is on it",
+      "winner": "Demoz",
+      "loser": "Grindoz",
+      "how": "Leap of the assassin crew and Hunt of the order crew in it: Demoz assassins cut the banner rope with the hidden blade and let it fall; Grindoz order wanted posters up by morning, every gate watching faces, too late \u2014 the wanted poster plate \u2014 whose face is on it taken, hidden blade mark left where it hung",
+      "assassin_member": "Leap",
+      "order_member": "Hunt",
+      "feelings": {
+        "winner_feeling": "Demoz proud and boasting, the wanted poster plate \u2014 whose face is on it theirs now",
+        "loser_feeling": "Grindoz angry and ashamed, pride hurt, already wanting the wanted poster plate \u2014 whose face is on it back \u2014 that wanting is the next fight",
+        "stake": "the wanted poster plate \u2014 whose face is on it"
+      }
+    },
+    {
+      "time": "2026-12-26T02:23:39.627622+00:00",
+      "region": "origins-egypt",
+      "assassin_crew": "Demoz",
+      "order_crew": "Grindoz",
+      "assassin_role": "Hidden Ones \u2014 Medjay hood, hidden blade, temple climbs",
+      "order_role": "Order of the Ancients \u2014 masks, garrison patrols, lighthouse guards",
+      "roofs": "Alexandria rooftops, temple pylons, lighthouse stairs",
+      "viewpoint": "the Pharos lighthouse top",
+      "leap": "harbor water / hay by the docks",
+      "stake": "the garrison seal",
+      "winner": "Demoz",
+      "loser": "Grindoz",
+      "how": "Eye of the assassin crew and Hunt of the order crew in it: Demoz assassins cut the banner rope with the hidden blade and let it fall; Grindoz order control point held, cross banner over the street, too late \u2014 the garrison seal taken, hidden blade mark left where it hung",
+      "assassin_member": "Eye",
+      "order_member": "Hunt",
+      "feelings": {
+        "winner_feeling": "Demoz proud and boasting, the garrison seal theirs now",
+        "loser_feeling": "Grindoz angry and ashamed, pride hurt, already wanting the garrison seal back \u2014 that wanting is the next fight",
+        "stake": "the garrison seal"
+      }
+    },
+    {
+      "time": "2026-12-26T16:10:43.296943+00:00",
+      "region": "odyssey-greece",
+      "assassin_crew": "Demoz",
+      "order_crew": "Grindoz",
+      "assassin_role": "misthios-assassin \u2014 hood, Spear-point hidden blade, temple roofs",
+      "order_role": "Cult of Kosmos \u2014 masks, fort commanders, rooftop archers",
+      "roofs": "Athens rooftops, temple columns, fort walls",
+      "viewpoint": "the Parthenon roof / fort tower",
+      "leap": "hay cart in the agora",
+      "stake": "the fort commander seal",
+      "winner": "Grindoz",
+      "loser": "Demoz",
+      "how": "Eye of the assassin crew and Tower of the order crew in it: Grindoz order guard tower bell rung, chase across the rooftops; Demoz assassins cut the banner rope with the hidden blade and let it fall, but the chase cut them off \u2014 the fort commander seal kept, assassins scattered over the roofs",
+      "assassin_member": "Eye",
+      "order_member": "Tower",
+      "feelings": {
+        "winner_feeling": "Grindoz proud and boasting, grudge settled \u2014 they took it back",
+        "loser_feeling": "Demoz angry and ashamed, pride hurt, already wanting the fort commander seal back \u2014 that wanting is the next fight",
+        "stake": "the fort commander seal"
+      }
+    }
+  ],
+  "roles": {
+    "black-flag-caribbean": {
+      "assassin": "pirate assassin \u2014 hood under a tricorn, hidden blade, rigging runs",
+      "order": "Templar hunters and naval patrols \u2014 cross mark, fort towers",
+      "roofs": "Nassau rooftops and ship rigging, mast to mast",
+      "viewpoint": "the fort tower / flagship crow nest",
+      "leap": "harbor water",
+      "stake": "the fort powder store key"
+    },
+    "valhalla-norway-england": {
+      "assassin": "Hidden Ones in Norse dress \u2014 hood, arm ring, hidden blade",
+      "order": "Order of the Ancients in Saxon dress \u2014 cross mark, burh guards",
+      "roofs": "longhouse roofs and church towers, Lunden rooftops",
+      "viewpoint": "the highest church tower",
+      "leap": "hay cart below the tower",
+      "stake": "the burh gate key"
+    },
+    "rdr2-old-west": {
+      "assassin": "hooded gunslinger-assassin \u2014 rooftop and water-tower runs, hidden blade for ropes and locks",
+      "order": "Pinkerton-style order men \u2014 badges, wanted posters, town patrols (game dressing on a real frontier)",
+      "roofs": "Valentine rooftops, water tower, train roofs",
+      "viewpoint": "the water tower",
+      "leap": "hay wagon by the stable",
+      "stake": "the wanted poster plate \u2014 whose face is on it"
+    },
+    "origins-egypt": {
+      "assassin": "Hidden Ones \u2014 Medjay hood, hidden blade, temple climbs",
+      "order": "Order of the Ancients \u2014 masks, garrison patrols, lighthouse guards",
+      "roofs": "Alexandria rooftops, temple pylons, lighthouse stairs",
+      "viewpoint": "the Pharos lighthouse top",
+      "leap": "harbor water / hay by the docks",
+      "stake": "the garrison seal"
+    },
+    "odyssey-greece": {
+      "assassin": "misthios-assassin \u2014 hood, Spear-point hidden blade, temple roofs",
+      "order": "Cult of Kosmos \u2014 masks, fort commanders, rooftop archers",
+      "roofs": "Athens rooftops, temple columns, fort walls",
+      "viewpoint": "the Parthenon roof / fort tower",
+      "leap": "hay cart in the agora",
+      "stake": "the fort commander seal"
+    },
+    "ac1-holy-land": {
+      "assassin": "the Brotherhood \u2014 white hood in crew colors, hidden blade, Masyaf climbs",
+      "order": "Templars \u2014 red cross in crew colors, city patrols, tower guards",
+      "roofs": "Jerusalem rooftops, Damascus domes, Acre harbor cranes",
+      "viewpoint": "the tallest minaret / cathedral tower",
+      "leap": "hay cart in the street",
+      "stake": "the city gate key"
+    },
+    "italy-ezio": {
+      "assassin": "the Brotherhood \u2014 hood, hidden blade, Venice canal roofs and Rome ruins",
+      "order": "Borgia Templars \u2014 cross mark, guard towers, rooftop crossbowmen",
+      "roofs": "Venice rooftops over canals, Florence Duomo climb, Rome Colosseum arches",
+      "viewpoint": "St Mark Campanile / the Duomo top",
+      "leap": "canal water in Venice, hay in Florence and Rome",
+      "stake": "the Borgia tower banner"
+    },
+    "constantinople": {
+      "assassin": "Brotherhood with hookblade replica \u2014 Galata rooftops, ziplines game dressing, climbing real",
+      "order": "Janissary patrols and remnant guard towers, succession stakes",
+      "roofs": "Galata rooftops and ziplines",
+      "viewpoint": "Galata Tower",
+      "leap": "hay cart below",
+      "stake": "the tower key"
+    },
+    "colonial-america": {
+      "assassin": "hooded frontier assassin \u2014 tree runs and Boston roofs",
+      "order": "Templar officers and redcoat patrols, Loyalist men",
+      "roofs": "Boston rooftops, church steeples, frontier trees",
+      "viewpoint": "the Old North steeple",
+      "leap": "hay cart in the street",
+      "stake": "the fort powder key"
+    },
+    "rogue-north-atlantic": {
+      "assassin": "assassin turned hunter \u2014 ice cliffs and ship rigging (planned)",
+      "order": "Templar fleet patrols (planned)",
+      "roofs": "ship rigging and frozen rooftops",
+      "viewpoint": "the flagship mast",
+      "leap": "black water / snow bank",
+      "stake": "the precursor site map"
+    },
+    "unity-paris": {
+      "assassin": "Brotherhood \u2014 cathedral climbs, crowd blending (planned)",
+      "order": "Templar guards and rooftop snipers (planned)",
+      "roofs": "Paris rooftops, Notre Dame towers",
+      "viewpoint": "Notre Dame spire",
+      "leap": "hay cart by the Seine",
+      "stake": "the cafe theatre deed"
+    },
+    "syndicate-london": {
+      "assassin": "Rook assassin \u2014 rope launcher, train roofs (planned)",
+      "order": "Templar gang bosses and borough guards (planned)",
+      "roofs": "London rooftops, Big Ben climb, train roofs",
+      "viewpoint": "Big Ben top",
+      "leap": "hay cart in the yard",
+      "stake": "the borough gang colors"
+    },
+    "mirage-baghdad": {
+      "assassin": "Hidden Ones \u2014 rooftop gardens, crowd blending (planned)",
+      "order": "Order of the Ancients \u2014 palace guards (planned)",
+      "roofs": "Baghdad rooftops and domes",
+      "viewpoint": "the Round City wall tower",
+      "leap": "hay cart in the market",
+      "stake": "the palace seal"
+    },
+    "shadows-japan": {
+      "assassin": "shinobi-assassin \u2014 castle roofs, grapple climbs (planned)",
+      "order": "Templar-backed daimyo guards (planned)",
+      "roofs": "castle rooftops and pagoda tiers",
+      "viewpoint": "the castle tenshu top",
+      "leap": "hay stack in the castle yard",
+      "stake": "the castle banner"
+    }
+  },
+  "assassin_crew": [
+    [
+      "Hood",
+      "shieldmaiden assassin captain, hidden blade, viewpoint first"
+    ],
+    [
+      "Leap",
+      "rooftop runner, hay and water landings"
+    ],
+    [
+      "Climb",
+      "wall and chimney climber, grapple rope"
+    ],
+    [
+      "Blend",
+      "crowd ghost, hood down, nobody sees"
+    ],
+    [
+      "Blade",
+      "hidden blade hand, cuts ropes, pops locks, steals keys"
+    ],
+    [
+      "Eye",
+      "eagle-eye spotter, marks patrols from high places"
+    ]
+  ],
+  "order_crew": [
+    [
+      "Cross",
+      "order captain, cross mark, halberd, control points"
+    ],
+    [
+      "Tower",
+      "guard tower keeper, bell ringer"
+    ],
+    [
+      "Patrol",
+      "street patrol, wanted posters"
+    ],
+    [
+      "Bolt",
+      "rooftop crossbowman, watches the skyline"
+    ],
+    [
+      "Gate",
+      "gate guard, checks faces, holds keys"
+    ],
+    [
+      "Hunt",
+      "chase leader, rooftop pursuit"
+    ]
+  ]
+}

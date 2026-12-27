@@ -1,0 +1,96 @@
+{
+  "chart": {
+    "ports": [
+      {
+        "name": "Nassau, New Providence (Bahamas)",
+        "status": "real",
+        "note": "pirate republic in practice c.1713-1718; fell to Woodes Rogers, the king's pardon and the gallows, 1718. Game hub, north-central."
+      },
+      {
+        "name": "Havana, Cuba",
+        "status": "real",
+        "note": "Spanish treasure-fleet port, real and rich; game hub, west. The fleet route ran Havana through the Florida straits to Spain."
+      },
+      {
+        "name": "Kingston / Port Royal, Jamaica",
+        "status": "real",
+        "note": "Port Royal was the wickedest city, sunk by quake 1692; Kingston grew after. Game hub, east."
+      },
+      {
+        "name": "Charles Towne (Charleston)",
+        "status": "real",
+        "note": "Blackbeard blockaded it a week in May 1718 for a chest of medicine. Far north of the game map's edge in truth; the game pulls it close."
+      },
+      {
+        "name": "Tulum, Yucatan",
+        "status": "mixed",
+        "note": "real Maya walled city on the coast, old before pirates; the Assassin hideout there is game invention."
+      },
+      {
+        "name": "Great Inagua, Bahamas",
+        "status": "mixed",
+        "note": "real island; Kenway's cove, manor and fleet base on it are game invention."
+      },
+      {
+        "name": "Florida coast / Dry Tortuga",
+        "status": "real",
+        "note": "Spanish Florida, mangrove swamp, wrecks on the reefs; treasure fleet water."
+      },
+      {
+        "name": "Principe",
+        "status": "mixed",
+        "note": "real island off Africa; in the game it sits at the map's far south as if Caribbean \u2014 game geography, not real."
+      }
+    ],
+    "routes": [
+      "treasure route: Havana -> Florida straits -> Azores -> Spain, silver and gold under guard; pirates waited on the edges",
+      "pirate road: Nassau <-> Eleuthera <-> Cat Island, shallow banks big warships could not cross \u2014 the republic's moat",
+      "Windward Passage: between Cuba and Hispaniola, the door between Atlantic and Caribbean; forts watch it in game and in truth",
+      "Yucatan Channel: between Cuba and Yucatan, current running north into the Gulf Stream \u2014 a river in the sea",
+      "Jamaica run: Kingston <-> Navassa <-> Ile a Vache, south water, hurricane ground"
+    ],
+    "forts": "11 naval forts in the game, one per zone \u2014 Dry Tortuga, Eleuthera, Gibara, Punta Guarico, Cabo de Cruz, Castillo de Jagua, Conttoyor, Chinchorro, Serranilla, Charlotte, Navassa. Real fortresses guarded these waters (Havana, San Juan, Cartagena), but no lone pirate took eleven forts; that is game.",
+    "wrecks": "7 underwater wreck dives in the game \u2014 San Ignacio, Antocha, La Concepcion, Devil's Eye Caverns, the Black Trench, Kabah Ruins and one more. Real treasure wrecks dot these reefs (the 1715 fleet off Florida above all); diving-bell treasure hunting by one man is game.",
+    "sea_life": [
+      "dolphins bow-riding in the channels and off the cove \u2014 they come to the ship, nobody summons them",
+      "sharks at wrecks and bank edges, dusk patrol; blood and chum draw them, a quiet hull mostly does not",
+      "whales in the deep water off the Windward Passage and the Atlantic side \u2014 spouts on the horizon, too big to hunt from a brig, watched not chased",
+      "turtles in the shallows, rays in tide pools, pelicans and gulls over bait fish, alligators in the Florida swamp"
+    ],
+    "hazards": [
+      "hurricane season June-November: the whole chart can close, sails down, run for a lee shore or ride it out",
+      "waterspouts on the warm banks \u2014 a funnel walking the water, steer wide",
+      "rogue wave: rare, one wave out of the pattern where current runs against wind (Yucatan Channel, Windward Passage); respected, never routine",
+      "reefs and shallow banks: the same shallows that stop warships tear a careless hull; charts and a lead line, or scars",
+      "squalls: black line on the horizon, wind in minutes, gone in an hour"
+    ],
+    "invention": "Edward Kenway, the Observatory, Assassins vs Templars running the Caribbean, compressed distances, Principe in the Caribbean \u2014 game. The ports, the pardon, the blockade, the currents and the reefs \u2014 real."
+  },
+  "rooms": [
+    {
+      "room_no": 108,
+      "room": "paper sea"
+    },
+    {
+      "room_no": 116,
+      "room": "island room"
+    },
+    {
+      "room_no": 127,
+      "room": "swamp room"
+    },
+    {
+      "room_no": 128,
+      "room": "rainforest room"
+    },
+    {
+      "room_no": 131,
+      "room": "cave room"
+    },
+    {
+      "room_no": 133,
+      "room": "shore room"
+    }
+  ],
+  "updated": "2026-12-21T01:52:06.421522+00:00"
+}

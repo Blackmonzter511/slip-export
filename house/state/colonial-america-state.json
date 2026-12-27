@@ -1,0 +1,283 @@
+{
+  "pounds": {
+    "Grindoz": 0,
+    "Demoz": 86
+  },
+  "stock": {
+    "Grindoz": {
+      "beaver pelt": 0
+    },
+    "Demoz": {}
+  },
+  "gear": {
+    "Grindoz": [
+      {
+        "item": "beaver felt hat",
+        "date": "2026-12-26",
+        "wear": "the hat the fur trade killed for, worn knowing"
+      }
+    ],
+    "Demoz": [
+      {
+        "item": "maple sugar, sack",
+        "date": "2026-12-26",
+        "wear": "bought at market"
+      },
+      {
+        "item": "maple sugar cakes",
+        "date": "2026-12-26",
+        "wear": "bought from Deerskinledger, frontier trading counter at the forest edge, pelts graded true"
+      }
+    ]
+  },
+  "homestead": {
+    "Grindoz": {
+      "sawmill": 0,
+      "blacksmith": 0,
+      "tailor": 0,
+      "doctor": 0,
+      "inn": 0,
+      "mine": 0
+    },
+    "Demoz": {
+      "sawmill": 0,
+      "blacksmith": 0,
+      "tailor": 0,
+      "doctor": 0,
+      "inn": 0,
+      "mine": 0
+    }
+  },
+  "gear_path": {
+    "Grindoz": {
+      "flintlock musket": 0,
+      "flintlock pistol": 0,
+      "tomahawk": 0,
+      "bow": 0,
+      "rope dart, replica": 0
+    },
+    "Demoz": {
+      "flintlock musket": 0,
+      "flintlock pistol": 0,
+      "tomahawk": 0,
+      "bow": 0,
+      "rope dart, replica": 0
+    }
+  },
+  "leaps": [],
+  "last_round": "2026-12-26",
+  "rounds": 1,
+  "chart": {
+    "places": [
+      {
+        "name": "Boston",
+        "status": "real",
+        "note": "Old North Church steeple real, harbor real, tea dumped 1773 real, siege and Bunker Hill 1775 real. Rooftop routes and viewpoint hay are dressing."
+      },
+      {
+        "name": "New York",
+        "status": "real",
+        "note": "harbor, Trinity Church, British occupation from 1776 real; the Great Fire of 1776 real and argued over ever since. The game's underground tunnels are dressing."
+      },
+      {
+        "name": "Lexington and Concord",
+        "status": "real",
+        "note": "April 19 1775, the shot heard round the world, Revere's ride real in outline. Who fired first is honestly not settled, and the chart says so."
+      },
+      {
+        "name": "the frontier \u2014 Kanien'keha:ka country",
+        "status": "real",
+        "note": "real nation, real longhouses, real council fires; the Haudenosaunee Confederacy older than the republic that copied pieces of it. The village as the game draws it is shaped; the people are not invented."
+      },
+      {
+        "name": "the Davenport homestead",
+        "status": "game",
+        "note": "Achilles, the manor, the artisans who gather there \u2014 game. Real homesteads, sawmills, smiths and taverns stood all over New England; this one is the game's ladder, marked game."
+      },
+      {
+        "name": "the Isu Grand Temple",
+        "status": "game",
+        "note": "the vault under the frontier, the key, the catastrophe the game promises \u2014 game, Isu marked game. No temple under New York, whatever the chart's hollow ink says."
+      }
+    ],
+    "people": "Washington, Franklin, Samuel Adams, Paul Revere, Charles Lee \u2014 real people, game-shaped story. Connor / Ratonhnhake:ton, Haytham Kenway, Achilles Davenport, the Templar plot as shown \u2014 invented.",
+    "invention": "Connor, homestead ladder, Aquila, rope dart, Grand Temple and Isu, eagle-vision, the Leap as a safe fall \u2014 game. Towns, pounds and pieces of eight, flintlocks, tomahawks, beaver trade, hay carts \u2014 real."
+  },
+  "animals": {
+    "white-tailed deer": {
+      "rooms": [
+        135
+      ],
+      "materials": {
+        "deerskin": 1,
+        "meat": 2,
+        "antler": 1
+      },
+      "danger": 0.15,
+      "note": "oak-wood deer, hunted by crews who eat it, deerskin traded by the pound."
+    },
+    "black bear": {
+      "rooms": [
+        135
+      ],
+      "materials": {
+        "bear pelt": 1,
+        "meat": 2
+      },
+      "danger": 0.5,
+      "note": "deep-forest bear, rare and honest, a pelt priced like the risk."
+    },
+    "beaver": {
+      "rooms": [
+        135
+      ],
+      "materials": {
+        "beaver pelt": 2
+      },
+      "danger": 0.1,
+      "note": "frontier pond beaver \u2014 the fur trade that drove half the map's greed, named plain."
+    },
+    "eastern wolf": {
+      "rooms": [
+        135
+      ],
+      "materials": {
+        "wolf pelt": 1
+      },
+      "danger": 0.45,
+      "note": "frontier wolf, bounty on its head in the towns, kin in older stories."
+    },
+    "red fox": {
+      "rooms": [
+        135
+      ],
+      "materials": {
+        "fox pelt": 1
+      },
+      "danger": 0.1,
+      "note": "field-edge fox, fine winter pelt."
+    },
+    "wild turkey": {
+      "rooms": [
+        135
+      ],
+      "materials": {
+        "meat": 1,
+        "feathers": 1
+      },
+      "danger": 0.05,
+      "note": "oak mast turkey, feathers for fletching."
+    },
+    "cod": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "cod": 3
+      },
+      "danger": 0.2,
+      "note": "Boston cod \u2014 fishers feed families, fishers of men work the same wharves, crews choose."
+    },
+    "harbor fish": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "fish": 4
+      },
+      "danger": 0.1,
+      "note": "wharf fish, salted for winter."
+    }
+  },
+  "recipes": {
+    "deerskin leggings": {
+      "cost": {
+        "deerskin": 2
+      },
+      "wear": "soft deerskin, frontier quiet"
+    },
+    "beaver felt hat": {
+      "cost": {
+        "beaver pelt": 2
+      },
+      "wear": "the hat the fur trade killed for, worn knowing"
+    },
+    "bear pelt cloak": {
+      "cost": {
+        "bear pelt": 1
+      },
+      "wear": "heavy winter cloak, deep forest"
+    },
+    "maple sugar cakes": {
+      "cost": {
+        "maple sugar": 2
+      },
+      "wear": "sweet cakes wrapped for the road \u2014 gift for gift"
+    },
+    "linen shirt, homespun": {
+      "cost": {
+        "linen": 2
+      },
+      "wear": "homespun linen, boycott cloth worn loud"
+    },
+    "iron tomahawk, forged": {
+      "cost": {
+        "iron": 2,
+        "timber": 1
+      },
+      "wear": "forged iron and hickory, real tool of the age"
+    },
+    "powder horn, carved": {
+      "cost": {
+        "horn": 1,
+        "leather": 1
+      },
+      "wear": "carved horn, powder kept dry"
+    },
+    "wool militia coat": {
+      "cost": {
+        "wool": 3
+      },
+      "wear": "militia wool, muster-day coat"
+    }
+  },
+  "sides": "Patriot militia men against Crown redcoat and Loyalist men, Native nations choosing their own sides by their own councils \u2014 the feud in colonial dress, never merged",
+  "leap_points": [
+    {
+      "place": "Old North Church steeple, Boston",
+      "room": 133,
+      "landing": "hay cart",
+      "note": "the harbor and both armies first, then trust the fall \u2014 game tradition, marked game"
+    },
+    {
+      "place": "Boston wharf crane",
+      "room": 133,
+      "landing": "harbor water",
+      "note": "Robb's \"or water\" where the region has it \u2014 cold Atlantic harbor, marked game kindness"
+    },
+    {
+      "place": "frontier cliff over the river",
+      "room": 135,
+      "landing": "leaf pile",
+      "note": "the whole valley first, deer trail and longhouse smoke \u2014 leaves below the rock, game tradition marked game"
+    },
+    {
+      "place": "New York church spire",
+      "room": 133,
+      "landing": "hay cart",
+      "note": "occupied city under one spire, viewpoint first, fall second, marked game"
+    }
+  ],
+  "living_world": {
+    "religions": "Native nations' own religions, specific and by invitation only \u2014 Kanien'keha:ka, Wampanoag, Narragansett, Lenape, Haudenosaunee council ways, medicine people of their own nation; colonial Christianity in its many keeping (Congregational meeting houses, Anglican, Presbyterian, Baptist, Quaker plain speech, Catholic kept quiet under suspicion); Judaism in the port towns (Sabbath, kosher, Torah); African diaspora practice kept alive under slavery's cruelty, named plain; heathen, pagan, witch, druid, monk, shaman, Satanist crew keeping their own law; Salem 1692 remembered as real harm, witch-trial stirrers named evil; lost ways kept \u2014 nobody left out, none trimmed",
+    "jesus_crew": "Jesus crew person among the crew, Mary, apostles, angels and saints of the place \u2014 teacher and healer, bread shared, gift for gift",
+    "practice_law": "each crew person chooses their own practice freely \u2014 Native practice by invitation of that nation only, Christian, Jew, heathen, pagan, witch, druid, monk, shaman, Satanist, seeker choosing slowly \u2014 then the practice fits its own laws: Sabbath rest kept, meeting-house keeping kept, council protocol kept, bl\u00f3t gift for gift; no costume, no trimming; choices can change over a life",
+    "rulers": "George III across the sea, royal governors, the Continental Congress, Washington over the army; sachems and clan mothers and council chiefs of the Native nations, succession by their own law; heir may keep, change, give away or refuse what passes \u2014 crown, land, tools, debts, name; followers choose stay, leave, or follow the dark side",
+    "burial_grounds": "Native burial grounds tended by kin and respected, never robbed without stakes; churchyards, Quaker plain stones, Jewish burial ground, potter's field, enslaved people's burial grounds tended and names spoken where known \u2014 protected or robbed with stakes, mourning in each practice's own way",
+    "families": "families and generations on frontier and wharf: children raised in their family's practice and work \u2014 farm, smithy, printing press, longhouse, ship \u2014 grown free to keep, change or leave it; marriage, elders, inheritance of land, tools and debts; enslaved families torn by sale named plain, resistance and escape real; live grow and die",
+    "dark_side": "dark side lives full life here: slavery and slave traders, land theft by deed and gun, disease devastating Native nations, witch-trial stirrers, press gangs, massacre both ways remembered plain \u2014 dark crews with families, rulers, burial grounds and practice of their own; some choose it, leaving is possible and hard, shelter at the bread table for those who leave; victims resist and escape, never decoration",
+    "makers": "printers and pamphleteers, shipwrights, smiths, teachers, storytellers of every nation, mapmakers, musicians fiddle and drum, history keepers wampum and ledger both; evil minds: witch-trial stirrers, slave traders, land speculators who forge deeds",
+    "weather": "its own weather, days, nights and seasons: nor'easter off the Atlantic, harbor ice in Boston winter, maple sap run in late winter, blackfly season on the frontier, harvest and muster days by calendar; house connector keeps Pine Knot weather",
+    "animals_land": "white-tailed deer in the oak woods, beaver on the frontier ponds, black bear in the deep forest, wild turkey, cod and harbor fish, horses on the post road, crows watching every muster field \u2014 small scale with the crews, land and water push back"
+  }
+}
