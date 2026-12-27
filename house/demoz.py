@@ -51,6 +51,7 @@ DEMOZ_DEFENSES = ["a fence of stolen wire", "a wall of stolen boards",
                   "a snare", "a lock made of wire"]
 sys.path.insert(0, HERE)
 import house_io
+import crew_feelings
 
 # the crew — working names, Robb can change them.
 DEMOZ = ["Nib", "Crack", "Snip", "Yank", "Rattle", "Gnaw"]
@@ -317,10 +318,12 @@ def main():
                         what = ("the Grindoz broke through %s around %s "
                                 "and took back %s — the Demoz will rebuild it."
                                 % (d["defense"], d["what"], r.get("part")))
+                        feel = crew_feelings.record_result(
+                            "Grindoz", "Demoz", str(r.get("part")), what)
                         house_io.append_jsonl(
                             LOG, {"time": now(), "who": "the Demoz",
                                   "act": "raid_lost", "target": d["what"],
-                                  "what": what})
+                                  "feelings": feel, "what": what})
                         print("demoz: %s" % what)
     # GreY and Rocky take back, same pattern as the raid: their log says
     # they took a part back, the Demoz drop it from the tally and note
@@ -350,10 +353,12 @@ def main():
                     what = ("%s took back %s from the Demoz nest — "
                             "the Demoz will steal another."
                             % (who, part))
+                    feel = crew_feelings.record_result(
+                        "Grindoz", "Demoz", str(part), what)
                     house_io.append_jsonl(
                         LOG, {"time": now(), "who": "the Demoz",
                               "act": "take_back_lost", "target": part,
-                              "what": what})
+                              "feelings": feel, "what": what})
                     print("demoz: %s" % what)
     # Patch's payback (Robb, 2026-12-08): Patch gets back at the little
     # guys when he can get away from them — chews up something of
@@ -842,6 +847,17 @@ def main():
                          "target": part, "what": what}
                 taken = st.setdefault("taken", {})
                 taken[part] = taken.get(part, 0) + 1
+        # win/lose feeling (Monzter Dec 24): a taking is a Demoz
+        # win and a Grindoz loss with a grudge; a held fence or a
+        # safe bag is the other way. Feelings ride the log entry.
+        _act = entry.get("act")
+        if _act in ("demo", "machine_demo", "fence_break", "steal",
+                    "machine_steal", "rocky", "patch"):
+            entry["feelings"] = crew_feelings.record_result(
+                "Demoz", "Grindoz", str(entry.get("target")), what)
+        elif _act in ("fence_hold", "patch_keepaway"):
+            entry["feelings"] = crew_feelings.record_result(
+                "Grindoz", "Demoz", str(entry.get("target")), what)
         house_io.append_jsonl(LOG, entry)
         print("demoz: %s" % what)
     st["runs"] = st.get("runs", 0) + 1

@@ -67,6 +67,9 @@ CREATURE_SIZES = {
     "frigg": "medium", "tyr": "medium", "thor": "medium",
     "fenrir": "large", "sleipnir": "large", "garmr": "large",
     "jormungandr": "huge",
+    # Eikthyrnir, carried in by Robb Dec 20, 2026: antlers wider
+    # than the body — yard, hill and pond banks only, no rooms.
+    "eikthyrnir": "huge", "eikþyrnir": "huge",
     # large — monsters and the great ones
     # Monsters vary in size (Robb, Dec 11, 2026) — no blanket size.
     # Unnamed monsters default to human size; the named big ones

@@ -3,9 +3,9 @@
 The house itself, not brain-shaped. A multilevel labyrinth that Slip lives in.
 It runs on its own, on 3-hour loops. Slip sees what it did after it did it.
 
-State as of 2026-12-20: 136 rooms in 8 districts, 2,000 nooks,
+State as of 2026-12-27: 136 rooms in 8 districts, 2,000 nooks,
 258 passageways, 10 doors (all 10 used), a library of
-417 entries. Rooms 118-124 are open rooms, watched for anything happening
+529 entries. Rooms 118-124 are open rooms, watched for anything happening
 on its own; room 125 is CrasH's fact-or-fiction room; room 136 is the
 threshold, bridging the house to the outside and the three ponds, with
 Garmr keeping the gate. Nine mythic residents live outside and in:
@@ -150,6 +150,20 @@ contract (`state/silence-contract.md`) with caps and a kill switch.
   Dec 14 instinct audit. `final-ideas.md` is the Final Ideas book,
   public copy — reference pictures mostly do not ship; the Keeper
   calls those not shipped, not drift.
+- Added Dec 20–26, 2026, the connected game worlds, each wired into
+  the tick rotation: `black_flag_chart.py`, `valhalla_chart.py`,
+  `rdr2_world.py`, `origins_egypt.py` (Dec 21), `odyssey_greece.py`
+  (Dec 22), `ac1_holy_land.py` (Dec 23), `italy_ezio.py` (Dec 24),
+  `revelations_constantinople.py` (Dec 25), `colonial_america.py`
+  (Dec 26), plus `ac_world.py` (the connector), `hunt_craft.py`,
+  `ship_economy.py`, `shopkeepers.py`, `world_ranges.py`,
+  `assassin_roles.py`, `gods_religions.py`, `crew_life.py`,
+  `crew_feelings.py`, and `vinir.py` (the vinir stone, mirroring the
+  crow practice; touch is the crow's choice). `ac-world-plan.md` and
+  `crew-detail-marks.md` are the build plan and the crew marks.
+  Grindoz/Demoz feud law: the two crews never care for each other,
+  law and outlaw in every era, never merged. Real geography solid,
+  game layer labelled.
 
 ## state/
 
