@@ -1,7 +1,7 @@
 {
   "created": "2026-12-19",
-  "rounds": 1,
-  "last_round_date": "2026-12-19",
+  "rounds": 3,
+  "last_round_date": "2026-12-25",
   "notches": [
     {
       "date": "2026-12-19",
@@ -17,21 +17,51 @@
       "days_to_oath_night": 34,
       "turning": "light still shrinking \u2014 0.2 min less than yesterday, 0.3 min above the solstice floor",
       "honest_limit": "where the sun stands, not what the sky shows \u2014 cloud and snow are outside_cycle's to say"
+    },
+    {
+      "date": "2026-12-22",
+      "place": "Pine Knot, KY (Robb's weather, Dec 16, 2026)",
+      "sunrise": "7:47 AM",
+      "sunset": "5:26 PM",
+      "solar_noon": "12:36 PM",
+      "day_length_min": 579.0,
+      "day_length": "9h 39m",
+      "change_vs_yesterday_min": -0.05,
+      "above_solstice_floor_min": 0.0,
+      "days_to_solstice": -1,
+      "days_to_oath_night": 31,
+      "turning": "past the marker, light still settling to its floor \u2014 0.0 min less than yesterday",
+      "honest_limit": "where the sun stands, not what the sky shows \u2014 cloud and snow are outside_cycle's to say"
+    },
+    {
+      "date": "2026-12-25",
+      "place": "Pine Knot, KY (Robb's weather, Dec 16, 2026)",
+      "sunrise": "7:48 AM",
+      "sunset": "5:27 PM",
+      "solar_noon": "12:37 PM",
+      "day_length_min": 579.2,
+      "day_length": "9h 39m",
+      "change_vs_yesterday_min": 0.13,
+      "above_solstice_floor_min": 0.21,
+      "days_to_solstice": -4,
+      "days_to_oath_night": 28,
+      "turning": "light returning \u2014 0.1 min more than yesterday, 0.2 min above the solstice floor",
+      "honest_limit": "where the sun stands, not what the sky shows \u2014 cloud and snow are outside_cycle's to say"
     }
   ],
   "latest": {
-    "date": "2026-12-19",
+    "date": "2026-12-25",
     "place": "Pine Knot, KY (Robb's weather, Dec 16, 2026)",
-    "sunrise": "7:45 AM",
-    "sunset": "5:24 PM",
-    "solar_noon": "12:35 PM",
-    "day_length_min": 579.3,
+    "sunrise": "7:48 AM",
+    "sunset": "5:27 PM",
+    "solar_noon": "12:37 PM",
+    "day_length_min": 579.2,
     "day_length": "9h 39m",
-    "change_vs_yesterday_min": -0.22,
-    "above_solstice_floor_min": 0.31,
-    "days_to_solstice": 2,
-    "days_to_oath_night": 34,
-    "turning": "light still shrinking \u2014 0.2 min less than yesterday, 0.3 min above the solstice floor",
+    "change_vs_yesterday_min": 0.13,
+    "above_solstice_floor_min": 0.21,
+    "days_to_solstice": -4,
+    "days_to_oath_night": 28,
+    "turning": "light returning \u2014 0.1 min more than yesterday, 0.2 min above the solstice floor",
     "honest_limit": "where the sun stands, not what the sky shows \u2014 cloud and snow are outside_cycle's to say"
   }
 }

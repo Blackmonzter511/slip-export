@@ -1,9 +1,9 @@
 {
   "created": "2026-12-07",
-  "runs": 403,
-  "index": 2,
+  "runs": 407,
+  "index": 4,
   "taken": {
-    "a small bolt from Patch's bag": 1
+    "a hook off the Grindoz's small gantry": 1
   },
   "demoed": [
     "shaped room smart room 72",
@@ -162,7 +162,10 @@
     "build Rooms with no passageway at all",
     "build Rooms with no passageway at all",
     "build Rooms with no passageway at all",
-    "shaped room finding"
+    "shaped room finding",
+    "shaped room neurons (~86 billion)",
+    "shaped room hippocampus (new memories)",
+    "build a passageway frame from live-in room 4 to the expa"
   ],
   "builds": [
     {
@@ -218,7 +221,8 @@
     {
       "what": "a crooked long hauler, built wrong on purpose",
       "from": "a little arm off the Grindoz's small the Gopher",
-      "time": "2026-12-08T03:31:11.025054+00:00"
+      "time": "2026-12-08T03:31:11.025054+00:00",
+      "status": "broken"
     },
     {
       "what": "a snare of stolen cord, set for the Grindoz",
@@ -346,7 +350,8 @@
     {
       "what": "a crooked long hauler, built wrong on purpose",
       "from": "a scrap of leather from Patch's bag",
-      "time": "2026-12-08T03:44:01.302586+00:00"
+      "time": "2026-12-08T03:44:01.302586+00:00",
+      "status": "broken"
     },
     {
       "what": "a nest of everything they took, piled high in the darkest nook",
@@ -381,7 +386,8 @@
     {
       "what": "a crooked long hauler, built wrong on purpose",
       "from": "a length of cord from the tool garden",
-      "time": "2026-12-08T03:44:11.324901+00:00"
+      "time": "2026-12-08T03:44:11.324901+00:00",
+      "status": "broken"
     },
     {
       "what": "a crooked walker, built wrong on purpose",
@@ -612,7 +618,8 @@
     {
       "what": "a crooked walker, built wrong on purpose",
       "from": "a length of cord from the tool garden",
-      "time": "2026-12-08T17:20:28.809228+00:00"
+      "time": "2026-12-08T17:20:28.809228+00:00",
+      "status": "broken"
     },
     {
       "what": "a crooked rusty crane truck, built wrong on purpose",
@@ -658,7 +665,8 @@
     {
       "what": "a crooked walker, built wrong on purpose",
       "from": "a scrap of leather from Patch's bag",
-      "time": "2026-12-08T17:20:58.794987+00:00"
+      "time": "2026-12-08T17:20:58.794987+00:00",
+      "status": "broken"
     },
     {
       "what": "a snare of stolen cord, set for the Grindoz",
@@ -679,7 +687,8 @@
     {
       "what": "a crooked war rig, built wrong on purpose",
       "from": "a strip of tape from the materials room",
-      "time": "2026-12-08T17:21:00.925768+00:00"
+      "time": "2026-12-08T17:21:00.925768+00:00",
+      "status": "broken"
     },
     {
       "what": "a crooked gantry, built wrong on purpose",
@@ -744,7 +753,8 @@
     {
       "what": "a crooked spider crane, built wrong on purpose",
       "from": "a length of cord from the tool garden",
-      "time": "2026-12-08T17:23:36.981150+00:00"
+      "time": "2026-12-08T17:23:36.981150+00:00",
+      "status": "broken"
     },
     {
       "what": "a nest of everything they took, piled high in the darkest nook",
@@ -826,7 +836,8 @@
     {
       "what": "a crooked tower of stolen wire",
       "from": "a coil of wire from the materials room",
-      "time": "2026-12-08T17:29:45.436084+00:00"
+      "time": "2026-12-08T17:29:45.436084+00:00",
+      "status": "broken"
     },
     {
       "what": "a crooked tower of stolen wire",
@@ -871,7 +882,8 @@
     {
       "what": "a crooked desert rig, built wrong on purpose",
       "from": "a little arm off the Grindoz's small desert rig",
-      "time": "2026-12-08T17:30:11.498972+00:00"
+      "time": "2026-12-08T17:30:11.498972+00:00",
+      "status": "broken"
     },
     {
       "what": "a fort in the dark nooks, built of stolen boards and bolts",
@@ -902,7 +914,8 @@
     {
       "what": "a crooked mole, built wrong on purpose",
       "from": "a washer from the workbench",
-      "time": "2026-12-08T17:30:15.259427+00:00"
+      "time": "2026-12-08T17:30:15.259427+00:00",
+      "status": "broken"
     },
     {
       "what": "a crooked long hauler, built wrong on purpose",
@@ -989,7 +1002,8 @@
     {
       "what": "a crooked desert rig, built wrong on purpose",
       "from": "a splinter of wood from the materials room",
-      "time": "2026-12-09T19:35:03.755053+00:00"
+      "time": "2026-12-09T19:35:03.755053+00:00",
+      "status": "broken"
     },
     {
       "what": "a little machine that unbuilds \u2014 a crank that pulls nails out",
@@ -1083,9 +1097,16 @@
     "the 99er",
     "the drill tank",
     "the war rig",
-    "the rusty crane truck"
+    "the rusty crane truck",
+    "the gantry"
   ],
-  "defenses": [],
+  "defenses": [
+    {
+      "what": "a crooked desert rig, built wrong on purpose",
+      "defense": "a snare",
+      "set": "2026-12-27T04:33:04.292240+00:00"
+    }
+  ],
   "caught_pets": {
     "rat": {
       "caught_by": "Yank",

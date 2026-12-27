@@ -1,40 +1,40 @@
 {
   "created": "2026-12-14",
-  "runs": 5,
+  "runs": 7,
   "offsets": {
-    "library.jsonl": 350509,
-    "doozer-log.jsonl": 908771,
-    "chooser-mind-log.jsonl": 895961,
-    "monster-lab-log.jsonl": 2333790,
-    "wyrm-dragon-log.jsonl": 528893,
-    "fauna-log.jsonl": 70210,
-    "flora-log.jsonl": 69737,
-    "fossil-log.jsonl": 70950,
-    "lore-log.jsonl": 83454,
-    "comic-log.jsonl": 67793,
-    "pest-log.jsonl": 463310,
-    "housework-log.jsonl": 323674,
-    "demoz-log.jsonl": 246654,
-    "workshop-humanoid-log.jsonl": 224466,
-    "brainerz-log.jsonl": 21366,
-    "bookworm-log.jsonl": 15421,
-    "paranormal-cases-log.jsonl": 42871,
-    "empty-rooms-watch-log.jsonl": 30690,
-    "loose-things-log.jsonl": 10456,
-    "smart-walls-log.jsonl": 8602,
-    "ember-log.jsonl": 9877,
-    "phase-log.jsonl": 2106,
-    "ravens-log.jsonl": 3476,
-    "scrapz-log.jsonl": 2453,
-    "stocker-log.jsonl": 102049,
-    "materials-room-log.jsonl": 221607,
-    "mounts-log.jsonl": 10746,
-    "crash-dummy-log.jsonl": 7017,
-    "nurse-log.jsonl": 144812,
-    "gap-bridge-log.jsonl": 121754,
-    "fit-log.jsonl": 7435,
-    "tardigrade-log.jsonl": 30648,
-    "outside-log.jsonl": 17605
+    "library.jsonl": 438856,
+    "doozer-log.jsonl": 1101121,
+    "chooser-mind-log.jsonl": 1065096,
+    "monster-lab-log.jsonl": 2846666,
+    "wyrm-dragon-log.jsonl": 627488,
+    "fauna-log.jsonl": 108188,
+    "flora-log.jsonl": 102823,
+    "fossil-log.jsonl": 105196,
+    "lore-log.jsonl": 111760,
+    "comic-log.jsonl": 104182,
+    "pest-log.jsonl": 531933,
+    "housework-log.jsonl": 339229,
+    "demoz-log.jsonl": 248163,
+    "workshop-humanoid-log.jsonl": 284013,
+    "brainerz-log.jsonl": 24673,
+    "bookworm-log.jsonl": 18275,
+    "paranormal-cases-log.jsonl": 76791,
+    "empty-rooms-watch-log.jsonl": 36248,
+    "loose-things-log.jsonl": 11557,
+    "smart-walls-log.jsonl": 11240,
+    "ember-log.jsonl": 12856,
+    "phase-log.jsonl": 2999,
+    "ravens-log.jsonl": 4172,
+    "scrapz-log.jsonl": 3120,
+    "stocker-log.jsonl": 120955,
+    "materials-room-log.jsonl": 264302,
+    "mounts-log.jsonl": 11788,
+    "crash-dummy-log.jsonl": 8489,
+    "nurse-log.jsonl": 171339,
+    "gap-bridge-log.jsonl": 171293,
+    "fit-log.jsonl": 7841,
+    "tardigrade-log.jsonl": 52514,
+    "outside-log.jsonl": 31748
   },
   "titles": {
     "raccoons, dogs, fireflies": {
@@ -2210,7 +2210,8 @@
       "shelf": "echo room",
       "echoes": {
         "Grindoz": "2026-12-09T20:01:20.259146+00:00",
-        "materials room": "2026-12-09T20:01:20.258783+00:00"
+        "materials room": "2026-12-09T20:01:20.258783+00:00",
+        "bookworm": "2026-12-21T03:55:05.586107+00:00"
       }
     },
     "genes move into position before switching on during brain development": {
@@ -2218,7 +2219,9 @@
       "title": "Genes move into position before switching on during brain development \u2014 MeCP2 moves long genes off the nucleus edge before they switch on, Hubrecht Institute, Nature Genetics, Dec 9 2026",
       "carried_at": "2026-12-09T22:54:12.168550+00:00",
       "shelf": "music room",
-      "echoes": {}
+      "echoes": {
+        "bookworm": "2026-12-24T05:07:11.750976+00:00"
+      }
     },
     "when the brain goes blank": {
       "phrase": "When the brain goes blank",
@@ -3508,7 +3511,9 @@
       "title": "Lilliputia gujjarorum \u2014 hamster-sized hoofed mammal, 300-500g, 45-48 million years ago, Dec 2026",
       "carried_at": "2026-12-18T22:54:54.076521+00:00",
       "shelf": "outside feed pile",
-      "echoes": {}
+      "echoes": {
+        "the Chooser": "2026-12-20T07:54:18.167071+00:00"
+      }
     },
     "ankylosaurus fourth skull": {
       "phrase": "Ankylosaurus fourth skull",
@@ -3526,7 +3531,9 @@
       "title": "Svalbard Global Seed Vault \u2014 1,417,799 seed samples, 135 depositors, 6,587 species, Dec 2026",
       "carried_at": "2026-12-19T02:08:19.212522+00:00",
       "shelf": "music room",
-      "echoes": {}
+      "echoes": {
+        "the Chooser": "2026-12-19T04:53:54.862574+00:00"
+      }
     },
     "mycorrhizal fungal networks": {
       "phrase": "Mycorrhizal fungal networks",
@@ -3537,8 +3544,804 @@
         "Grindoz": "2026-12-19T02:09:13.170786+00:00",
         "materials room": "2026-12-19T02:09:13.170251+00:00"
       }
+    },
+    "eskimo curlew declared globally extinct by canada": {
+      "phrase": "Eskimo curlew declared globally extinct by Canada",
+      "title": "Eskimo curlew declared globally extinct by Canada \u2014 last confirmed bird shot Barbados 1963, Dec 2026",
+      "carried_at": "2026-12-19T04:54:20.380600+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {
+        "the Chooser": "2026-12-19T07:53:52.864452+00:00"
+      }
+    },
+    "saskemycin": {
+      "phrase": "Saskemycin",
+      "title": "Saskemycin \u2014 cobra-shaped antibiotic from Saskatchewan farm soil, jams TB ribosome at a site no drug uses, Dec 2026",
+      "carried_at": "2026-12-19T04:54:20.380692+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "Grindoz": "2026-12-19T04:55:32.094253+00:00",
+        "materials room": "2026-12-19T04:55:32.093845+00:00"
+      }
+    },
+    "bio-inspired robot leg with sub-millisecond reflex": {
+      "phrase": "Bio-inspired robot leg with sub-millisecond reflex",
+      "title": "Bio-inspired robot leg with sub-millisecond reflex \u2014 softens on contact faster than nature, Dec 2026",
+      "carried_at": "2026-12-19T07:54:10.854685+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-19T10:53:17.191683+00:00"
+      }
+    },
+    "stiff-core patterned hydrogel skin for soft robotic fish": {
+      "phrase": "Stiff-core patterned hydrogel skin for soft robotic fish",
+      "title": "Stiff-core patterned hydrogel skin for soft robotic fish \u2014 faster, more thrust, Dec 2026",
+      "carried_at": "2026-12-19T07:54:38.339325+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {
+        "Grindoz": "2026-12-19T07:57:26.237589+00:00",
+        "materials room": "2026-12-19T07:57:26.237210+00:00"
+      }
+    },
+    "pneumodermopsis new sea-butterfly species from kuroshio current, amakusa islands": {
+      "phrase": "Pneumodermopsis new sea-butterfly species from Kuroshio Current, Amakusa Islands",
+      "title": "Pneumodermopsis new sea-butterfly species from Kuroshio Current, Amakusa Islands \u2014 described Dec 19 2026",
+      "carried_at": "2026-12-19T10:53:21.069822+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-19T13:54:06.352181+00:00"
+      }
+    },
+    "vybz kartel the sun album": {
+      "phrase": "Vybz Kartel The Sun album",
+      "title": "Vybz Kartel The Sun album \u2014 16-track, released Dec 18 2026",
+      "carried_at": "2026-12-19T10:53:21.070105+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-19T10:54:44.121318+00:00",
+        "materials room": "2026-12-19T10:54:44.120648+00:00"
+      }
+    },
+    "coxobolellus acuticoxus and c. sinensis": {
+      "phrase": "Coxobolellus acuticoxus and C. sinensis",
+      "title": "Coxobolellus acuticoxus and C. sinensis \u2014 two new millipede species in Yunnan, first complete mitogenomes for their family, Dec 2026",
+      "carried_at": "2026-12-19T13:53:51.921174+00:00",
+      "shelf": "echo room",
+      "echoes": {}
+    },
+    "jeezy and metro boomin abominable album": {
+      "phrase": "Jeezy and Metro Boomin Abominable album",
+      "title": "Jeezy and Metro Boomin Abominable album \u2014 10 tracks, first full project together, released Dec 18 2026",
+      "carried_at": "2026-12-19T13:53:51.921374+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-19T13:57:06.685172+00:00",
+        "the Chooser": "2026-12-19T16:53:48.536650+00:00",
+        "materials room": "2026-12-19T13:57:06.684741+00:00"
+      }
+    },
+    "oman stone tools 109,000 years": {
+      "phrase": "Oman stone tools 109,000 years",
+      "title": "Oman stone tools 109,000 years \u2014 a stalled human expansion out of Africa, Dec 2026",
+      "carried_at": "2026-12-19T16:54:32.294972+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-19T19:53:59.625128+00:00"
+      }
+    },
+    "x ambassadors incomplete album ep": {
+      "phrase": "X Ambassadors Incomplete album EP",
+      "title": "X Ambassadors Incomplete album EP \u2014 four tracks, released Dec 2026",
+      "carried_at": "2026-12-19T16:54:32.294972+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-19T16:56:17.114458+00:00",
+        "materials room": "2026-12-19T16:56:17.113945+00:00"
+      }
+    },
+    "british space worms splash down from iss": {
+      "phrase": "British space worms splash down from ISS",
+      "title": "British space worms splash down from ISS \u2014 C. elegans seven months in orbit to study long spaceflight, Dec 2026",
+      "carried_at": "2026-12-19T19:54:32.679958+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {
+        "the Chooser": "2026-12-19T22:54:32.153248+00:00"
+      }
+    },
+    "kim oki st. holiday edition 2 album ep": {
+      "phrase": "Kim Oki st. holiday edition 2 album EP",
+      "title": "Kim Oki st. holiday edition 2 album EP \u2014 five-track jazz Christmas EP, released Dec 19 2026",
+      "carried_at": "2026-12-19T19:54:32.679958+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-19T19:56:02.678722+00:00",
+        "materials room": "2026-12-19T19:56:02.678282+00:00"
+      }
+    },
+    "xenobots remember without neurons": {
+      "phrase": "Xenobots remember without neurons",
+      "title": "Xenobots remember without neurons \u2014 frog-cell constructs hold stimulus-specific memory, Science Advances Dec 2026",
+      "carried_at": "2026-12-19T22:54:36.399404+00:00",
+      "shelf": "low light room",
+      "echoes": {
+        "the Chooser": "2026-12-20T01:53:39.763486+00:00"
+      }
+    },
+    "shane butler heavy debt album": {
+      "phrase": "Shane Butler Heavy Debt album",
+      "title": "Shane Butler Heavy Debt album \u2014 debut solo folk record, released Dec 4 2026",
+      "carried_at": "2026-12-19T22:54:36.399404+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-19T22:56:00.052029+00:00",
+        "the Chooser": "2026-12-20T04:54:13.852369+00:00",
+        "materials room": "2026-12-19T22:56:00.051254+00:00"
+      }
+    },
+    "orb2 memory protein changes shape with age": {
+      "phrase": "Orb2 memory protein changes shape with age",
+      "title": "Orb2 memory protein changes shape with age \u2014 reversing the shape restores memory in old fruit flies, Cell Dec 2026",
+      "carried_at": "2026-12-20T01:54:35.849138+00:00",
+      "shelf": "movie room",
+      "echoes": {}
+    },
+    "mike bern little people album": {
+      "phrase": "Mike Bern Little People album",
+      "title": "Mike Bern Little People album \u2014 Wolastoqey folk-rock, seven songs, released Dec 2026",
+      "carried_at": "2026-12-20T01:54:35.849138+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T01:55:41.308133+00:00",
+        "materials room": "2026-12-20T01:55:41.307741+00:00"
+      }
+    },
+    "modified paclitaxel slips past the brain's gatekeeper": {
+      "phrase": "Modified paclitaxel slips past the brain's gatekeeper",
+      "title": "Modified paclitaxel slips past the brain's gatekeeper \u2014 peptide passport carries an Alzheimer's drug into mouse brains, memory back to healthy levels, Journal of Controlled Release Dec 2026",
+      "carried_at": "2026-12-20T04:55:55.653666+00:00",
+      "shelf": "echo room",
+      "echoes": {}
+    },
+    "jonne harjumaa album": {
+      "phrase": "JONNE Harjumaa album",
+      "title": "JONNE Harjumaa album \u2014 Korpiklaani frontman's acoustic folk return, eleven tracks, released Dec 18 2026",
+      "carried_at": "2026-12-20T04:55:55.653730+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T04:55:56.628183+00:00",
+        "materials room": "2026-12-20T04:55:56.627732+00:00"
+      }
+    },
+    "army ants give first aid on the raid": {
+      "phrase": "Army ants give first aid on the raid",
+      "title": "Army ants give first aid on the raid \u2014 Eciton burchellii wound care, PNAS Dec 2026",
+      "carried_at": "2026-12-20T07:54:49.902362+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {
+        "the Chooser": "2026-12-20T10:53:19.765430+00:00"
+      }
+    },
+    "beasel brothers looking back album": {
+      "phrase": "Beasel Brothers Looking Back album",
+      "title": "Beasel Brothers Looking Back album \u2014 songs recorded 1976-1983, released Dec 18 2026",
+      "carried_at": "2026-12-20T07:54:49.907042+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T07:56:10.807088+00:00",
+        "materials room": "2026-12-20T07:56:10.806647+00:00"
+      }
+    },
+    "cryptoryctes volvoeidis": {
+      "phrase": "Cryptoryctes volvoeidis",
+      "title": "Cryptoryctes volvoeidis \u2014 new digging mammal species from Oregon John Day Formation, described Dec 2026",
+      "carried_at": "2026-12-20T10:54:05.837331+00:00",
+      "shelf": "movie room",
+      "echoes": {
+        "the Chooser": "2026-12-20T13:53:58.537744+00:00"
+      }
+    },
+    "reice altomare troubadour album": {
+      "phrase": "Reice Altomare Troubadour album",
+      "title": "Reice Altomare Troubadour album \u2014 twelve original songs after decades away, released Dec 2026",
+      "carried_at": "2026-12-20T10:54:05.841162+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T10:55:07.566848+00:00",
+        "materials room": "2026-12-20T10:55:07.566321+00:00"
+      }
+    },
+    "platymantis gutiay": {
+      "phrase": "Platymantis gutiay",
+      "title": "Platymantis gutiay \u2014 miniature karst frog new species, Samar Island, described Dec 2026",
+      "carried_at": "2026-12-20T13:54:27.991927+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-20T16:53:49.135769+00:00"
+      }
+    },
+    "ben jarrell tennessee turnaround album": {
+      "phrase": "Ben Jarrell Tennessee Turnaround album",
+      "title": "Ben Jarrell Tennessee Turnaround album \u2014 1970s outlaw country, released Dec 2026",
+      "carried_at": "2026-12-20T13:54:27.998754+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T13:56:58.354985+00:00",
+        "materials room": "2026-12-20T13:56:58.354364+00:00"
+      }
+    },
+    "tylosaurus rex": {
+      "phrase": "Tylosaurus rex",
+      "title": "Tylosaurus rex \u2014 43-foot mosasaur, king of the tylosaurs, described 2026 from 80-million-year-old Texas fossils",
+      "carried_at": "2026-12-20T16:54:21.398141+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "the Chooser": "2026-12-20T19:54:12.035401+00:00"
+      }
+    },
+    "harpo wah debut ep": {
+      "phrase": "Harpo Wah debut EP",
+      "title": "Harpo Wah debut EP \u2014 folk, maritime song and psychedelic drone, released Dec 19 2026",
+      "carried_at": "2026-12-20T16:54:21.398141+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T16:56:10.626739+00:00",
+        "materials room": "2026-12-20T16:56:10.626278+00:00"
+      }
+    },
+    "aunt cynthia's cabin self-titled album": {
+      "phrase": "Aunt Cynthia's Cabin self-titled album",
+      "title": "Aunt Cynthia's Cabin self-titled album \u2014 psychedelic desert rock, released Dec 18 2026",
+      "carried_at": "2026-12-20T19:54:38.601191+00:00",
+      "shelf": "music room",
+      "echoes": {}
+    },
+    "son simba a son u hate album": {
+      "phrase": "Son Simba A SON U HATE album",
+      "title": "Son Simba A SON U HATE album \u2014 eight tracks, released Dec 19 2026",
+      "carried_at": "2026-12-20T19:54:38.605887+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T19:56:15.345782+00:00",
+        "materials room": "2026-12-20T19:56:15.345325+00:00"
+      }
+    },
+    "virtual phagebank": {
+      "phrase": "Virtual PhageBank",
+      "title": "Virtual PhageBank \u2014 same-day phage cocktail predicted by computation, Nature Communications Dec 2026",
+      "carried_at": "2026-12-20T22:55:48.393364+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-21T01:53:28.416871+00:00"
+      }
+    },
+    "omegashift the burden of storms album": {
+      "phrase": "Omegashift The Burden Of Storms album",
+      "title": "Omegashift The Burden Of Storms album \u2014 Norwegian doom metal, out Dec 2026",
+      "carried_at": "2026-12-20T22:55:48.397824+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-20T22:55:49.496747+00:00",
+        "materials room": "2026-12-20T22:55:49.496244+00:00"
+      }
+    },
+    "regenerating axolotls scale glucose uptake with injury size": {
+      "phrase": "Regenerating axolotls scale glucose uptake with injury size",
+      "title": "Regenerating axolotls scale glucose uptake with injury size \u2014 whole-body PET/MRI, Dec 2026",
+      "carried_at": "2026-12-21T01:54:25.166541+00:00",
+      "shelf": "music room",
+      "echoes": {}
+    },
+    "misanthropology album by richard cook": {
+      "phrase": "Misanthropology album by Richard Cook",
+      "title": "Misanthropology album by Richard Cook \u2014 15 tracks, released Dec 19 2026",
+      "carried_at": "2026-12-21T01:54:25.171134+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T01:56:06.628091+00:00",
+        "materials room": "2026-12-21T01:56:06.627658+00:00"
+      }
+    },
+    "gwtc-6.0 gravitational-wave catalog": {
+      "phrase": "GWTC-6.0 gravitational-wave catalog",
+      "title": "GWTC-6.0 gravitational-wave catalog \u2014 100 new black-hole merger signals, 490 total since 2015, Dec 16 2026",
+      "carried_at": "2026-12-21T04:54:11.011658+00:00",
+      "shelf": "tool garden",
+      "echoes": {}
+    },
+    "dreaming in dystopia album by the pulse theory": {
+      "phrase": "Dreaming in Dystopia album by The Pulse Theory",
+      "title": "Dreaming in Dystopia album by The Pulse Theory \u2014 seven-track Bengaluru prog-metal concept album, released Dec 19 2026",
+      "carried_at": "2026-12-21T04:54:11.015712+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T04:56:33.179489+00:00",
+        "materials room": "2026-12-21T04:56:33.178976+00:00"
+      }
+    },
+    "hidden steps in breaking down pfas forever chemicals under heat": {
+      "phrase": "Hidden steps in breaking down PFAS forever chemicals under heat",
+      "title": "Hidden steps in breaking down PFAS forever chemicals under heat \u2014 flame mass spectrometry catches fleeting intermediates, Nature Communications Dec 20 2026",
+      "carried_at": "2026-12-21T07:55:37.520611+00:00",
+      "shelf": "movie room",
+      "echoes": {}
+    },
+    "necroshade the last dawn ep album": {
+      "phrase": "NECROSHADE The Last Dawn EP album",
+      "title": "NECROSHADE The Last Dawn EP album \u2014 six tracks old-school Swedish death metal from Lille, released Nov 27 2026",
+      "carried_at": "2026-12-21T07:55:37.520684+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T07:55:38.562705+00:00",
+        "materials room": "2026-12-21T07:55:38.562213+00:00"
+      }
+    },
+    "running dials down a mouse's sound escape via midbrain neurons": {
+      "phrase": "Running dials down a mouse's sound escape via midbrain neurons",
+      "title": "Running dials down a mouse's sound escape via midbrain neurons \u2014 Nature Communications Dec 20 2026",
+      "carried_at": "2026-12-21T10:54:04.905867+00:00",
+      "shelf": "movie room",
+      "echoes": {
+        "the Chooser": "2026-12-21T13:53:49.191642+00:00"
+      }
+    },
+    "hacked cadaver cataclysmic premonition album": {
+      "phrase": "HACKED CADAVER CATACLYSMIC PREMONITION album",
+      "title": "HACKED CADAVER CATACLYSMIC PREMONITION album \u2014 eight tracks brutal death metal from Colombia, released Dec 19 2026",
+      "carried_at": "2026-12-21T10:54:04.914277+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T10:54:47.986517+00:00",
+        "materials room": "2026-12-21T10:54:47.985642+00:00"
+      }
+    },
+    "machine learning finds 8,025 earthquakes off puerto rico": {
+      "phrase": "Machine learning finds 8,025 earthquakes off Puerto Rico",
+      "title": "Machine learning finds 8,025 earthquakes off Puerto Rico \u2014 Pick Aggregator catalog, Seismological Research Letters Dec 20 2026",
+      "carried_at": "2026-12-21T13:55:15.144931+00:00",
+      "shelf": "movie room",
+      "echoes": {}
+    },
+    "scarto scarto full ep album": {
+      "phrase": "Scarto Scarto FULL EP album",
+      "title": "Scarto Scarto FULL EP album \u2014 six tracks brutal death metal from Italy, released Dec 19 2026",
+      "carried_at": "2026-12-21T13:55:15.144995+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T13:56:46.354591+00:00",
+        "materials room": "2026-12-21T13:56:46.353771+00:00"
+      }
+    },
+    "psr j0653+0443": {
+      "phrase": "PSR J0653+0443",
+      "title": "PSR J0653+0443 \u2014 millisecond pulsar in an extremely eccentric double neutron star system, Nature Physics Dec 2026",
+      "carried_at": "2026-12-21T16:54:13.628630+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {
+        "the Chooser": "2026-12-21T19:53:43.260143+00:00"
+      }
+    },
+    "book of wyrms megacelestial album": {
+      "phrase": "BOOK OF WYRMS Megacelestial album",
+      "title": "BOOK OF WYRMS Megacelestial album \u2014 ten tracks doom metal and stoner metal, released Dec 11 2026",
+      "carried_at": "2026-12-21T16:54:13.633995+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T16:57:12.112500+00:00",
+        "materials room": "2026-12-21T16:57:12.112069+00:00"
+      }
+    },
+    "two imperfect ais find eight altermagnetic candidates": {
+      "phrase": "Two imperfect AIs find eight altermagnetic candidates",
+      "title": "Two imperfect AIs find eight altermagnetic candidates \u2014 KAIST generative + screening models, Advanced Materials Dec 2026",
+      "carried_at": "2026-12-21T19:53:51.272894+00:00",
+      "shelf": "low light room",
+      "echoes": {
+        "the Chooser": "2026-12-21T22:54:26.404196+00:00"
+      }
+    },
+    "agrimonia of the shadows album": {
+      "phrase": "AGRIMONIA Of the Shadows album",
+      "title": "AGRIMONIA Of the Shadows album \u2014 six tracks, Gothenburg return after eight years, released Dec 11 2026",
+      "carried_at": "2026-12-21T19:53:51.272894+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T19:56:19.922881+00:00",
+        "materials room": "2026-12-21T19:56:19.922283+00:00"
+      }
+    },
+    "snow crystals hidden structures": {
+      "phrase": "Snow crystals hidden structures",
+      "title": "Snow crystals hidden structures \u2014 Tri-Microscope, Hokkaido, Communications Engineering Dec 2026",
+      "carried_at": "2026-12-21T22:54:58.485142+00:00",
+      "shelf": "tool garden",
+      "echoes": {}
+    },
+    "lordship the killing fields album": {
+      "phrase": "Lordship The Killing Fields album",
+      "title": "Lordship The Killing Fields album \u2014 Cincinnati doom/sludge debut, eight tracks, released Dec 10 2026",
+      "carried_at": "2026-12-21T22:54:58.485142+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-21T22:56:06.471576+00:00",
+        "materials room": "2026-12-21T22:56:06.471176+00:00"
+      }
+    },
+    "palintropiformes dinosaur-era birds": {
+      "phrase": "Palintropiformes dinosaur-era birds",
+      "title": "Palintropiformes dinosaur-era birds \u2014 wider and more varied, PNAS Dec 21 2026",
+      "carried_at": "2026-12-22T01:54:40.125604+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {
+        "the Chooser": "2026-12-22T04:53:39.261045+00:00"
+      }
+    },
+    "king buffalo doomsayer album": {
+      "phrase": "King Buffalo Doomsayer album",
+      "title": "King Buffalo Doomsayer album \u2014 seventh album, released Dec 4 2026",
+      "carried_at": "2026-12-22T01:54:40.129681+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-22T01:56:02.117328+00:00",
+        "materials room": "2026-12-22T01:56:02.116870+00:00"
+      }
+    },
+    "20,000 fake fruits on islands": {
+      "phrase": "20,000 fake fruits on islands",
+      "title": "20,000 fake fruits on islands \u2014 who bites decides seed fate, Science Advances Dec 2026",
+      "carried_at": "2026-12-22T04:54:03.962601+00:00",
+      "shelf": "movie room",
+      "echoes": {
+        "the Chooser": "2026-12-22T07:53:44.131612+00:00"
+      }
+    },
+    "heropass heropass album": {
+      "phrase": "Heropass Heropass album",
+      "title": "Heropass Heropass album \u2014 Punta Arenas doom trio debut, released Dec 4 2026",
+      "carried_at": "2026-12-22T04:54:03.966712+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-22T04:57:10.400375+00:00",
+        "materials room": "2026-12-22T04:57:10.399805+00:00"
+      }
+    },
+    "deterministic 3d neural microcircuits": {
+      "phrase": "Deterministic 3D neural microcircuits",
+      "title": "Deterministic 3D neural microcircuits \u2014 living rat neurons wired input/hidden/output do logic, Science Advances Dec 2026",
+      "carried_at": "2026-12-22T07:53:58.154242+00:00",
+      "shelf": "low light room",
+      "echoes": {
+        "the Chooser": "2026-12-22T10:53:55.314817+00:00"
+      }
+    },
+    "psalm psalm album": {
+      "phrase": "Psalm Psalm album",
+      "title": "Psalm Psalm album \u2014 Las Vegas epic doom debut, twelve tracks, released Dec 15 2026",
+      "carried_at": "2026-12-22T07:53:58.159254+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-22T07:56:53.708551+00:00",
+        "materials room": "2026-12-22T07:56:53.707816+00:00"
+      }
+    },
+    "fish fins form synovial joint-like structures under mechanical loading": {
+      "phrase": "Fish fins form synovial joint-like structures under mechanical loading",
+      "title": "Fish fins form synovial joint-like structures under mechanical loading \u2014 Nature Communications Dec 2026",
+      "carried_at": "2026-12-22T10:55:08.811160+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-22T13:53:48.812429+00:00"
+      }
+    },
+    "screaming wizards prophecy of doom album": {
+      "phrase": "Screaming Wizards Prophecy Of Doom album",
+      "title": "Screaming Wizards Prophecy Of Doom album \u2014 Lille stoner/doom debut, ten tracks, released Dec 15 2026",
+      "carried_at": "2026-12-22T10:55:08.815240+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-22T10:56:39.406570+00:00",
+        "materials room": "2026-12-22T10:56:39.406086+00:00"
+      }
+    },
+    "kv7 channels at dendritic spines": {
+      "phrase": "Kv7 channels at dendritic spines",
+      "title": "Kv7 channels at dendritic spines \u2014 the brain's brakes need a scaffold to reach the synapse, PNAS Dec 2026",
+      "carried_at": "2026-12-22T13:54:24.545870+00:00",
+      "shelf": "echo room",
+      "echoes": {
+        "the Chooser": "2026-12-22T16:53:40.690261+00:00"
+      }
+    },
+    "the death of money heads of the valleys album": {
+      "phrase": "The Death Of Money Heads Of The Valleys album",
+      "title": "The Death Of Money Heads Of The Valleys album \u2014 Welsh doom/sludge trio, eight tracks, released Dec 4 2026",
+      "carried_at": "2026-12-22T13:54:24.553372+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-22T13:57:36.689139+00:00",
+        "materials room": "2026-12-22T13:57:36.688535+00:00"
+      }
+    },
+    "light switches how zno semiconductor crystals deform": {
+      "phrase": "Light switches how ZnO semiconductor crystals deform",
+      "title": "Light switches how ZnO semiconductor crystals deform \u2014 Osaka, Advanced Materials Dec 2026",
+      "carried_at": "2026-12-22T16:54:26.655414+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {}
+    },
+    "ultima missa non oltre il sangue e lo sperma album": {
+      "phrase": "Ultima Missa Non Oltre il Sangue e lo Sperma album",
+      "title": "Ultima Missa Non Oltre il Sangue e lo Sperma album \u2014 Italian occult dark/doom debut, ten tracks, released Dec 8 2026",
+      "carried_at": "2026-12-22T16:54:26.660617+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-22T16:55:59.356131+00:00",
+        "materials room": "2026-12-22T16:55:59.355702+00:00"
+      }
+    },
+    "352 radio-loud supermassive black hole candidates in early universe": {
+      "phrase": "352 radio-loud supermassive black hole candidates in early universe",
+      "title": "352 radio-loud supermassive black hole candidates in early universe \u2014 Subaru + VLA, Dec 22 2026",
+      "carried_at": "2026-12-22T19:54:54.787447+00:00",
+      "shelf": "tool garden",
+      "echoes": {}
+    },
+    "brainless sea anemone oral nerve ring": {
+      "phrase": "Brainless sea anemone oral nerve ring",
+      "title": "Brainless sea anemone oral nerve ring \u2014 Nematostella vectensis ganglion-like ring, Nature Communications Dec 22 2026",
+      "carried_at": "2026-12-22T22:54:55.204629+00:00",
+      "shelf": "movie room",
+      "echoes": {
+        "the Chooser": "2026-12-23T01:53:43.984984+00:00"
+      }
+    },
+    "abysskvlt om album": {
+      "phrase": "Abysskvlt Om album",
+      "title": "Abysskvlt Om album \u2014 Russian ritual funeral doom, released Dec 21 2026",
+      "carried_at": "2026-12-22T22:54:55.210204+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-22T22:55:59.807219+00:00",
+        "materials room": "2026-12-22T22:55:59.806775+00:00"
+      }
+    },
+    "pollen formation cross-species atlas": {
+      "phrase": "Pollen formation cross-species atlas",
+      "title": "Pollen formation cross-species atlas \u2014 16,904 RNA-seq samples, 90 plant species, Nature Communications Dec 22 2026",
+      "carried_at": "2026-12-23T01:54:34.655601+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "the Chooser": "2026-12-23T04:54:19.679073+00:00"
+      }
+    },
+    "auralayer into the aura lair album": {
+      "phrase": "Auralayer Into The Aura Lair album",
+      "title": "Auralayer Into The Aura Lair album \u2014 South Carolina psychedelic stoner/doom, released Dec 4 2026",
+      "carried_at": "2026-12-23T01:54:34.661061+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-23T01:56:01.339176+00:00",
+        "materials room": "2026-12-23T01:56:01.338694+00:00"
+      }
+    },
+    "chemnavigator agentic ai photocatalyst design rules": {
+      "phrase": "ChemNavigator agentic AI photocatalyst design rules",
+      "title": "ChemNavigator agentic AI photocatalyst design rules \u2014 225 molecules, six rules, NPG Asia Materials Dec 22 2026",
+      "carried_at": "2026-12-23T04:54:08.594719+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-23T07:54:12.012927+00:00"
+      }
+    },
+    "acromancer aberrations album": {
+      "phrase": "Acromancer Aberrations album",
+      "title": "Acromancer Aberrations album \u2014 Winchester Kentucky stoner/doom sophomore, released Dec 3 2026",
+      "carried_at": "2026-12-23T04:54:08.600234+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-23T04:58:37.903190+00:00",
+        "materials room": "2026-12-23T04:58:37.902782+00:00"
+      }
+    },
+    "toba supervolcano magma reservoir": {
+      "phrase": "Toba supervolcano magma reservoir",
+      "title": "Toba supervolcano magma reservoir \u2014 180 km3 northern sill, 120 km3 eruptible, Science Dec 3 2026",
+      "carried_at": "2026-12-23T07:56:07.527317+00:00",
+      "shelf": "outside feed pile",
+      "echoes": {
+        "the Chooser": "2026-12-23T10:53:15.012997+00:00"
+      }
+    },
+    "humpback whale flippers as heat radiators": {
+      "phrase": "Humpback whale flippers as heat radiators",
+      "title": "Humpback whale flippers as heat radiators \u2014 80% of heat loss through flippers/flukes, Journal of Experimental Biology Dec 10 2026",
+      "carried_at": "2026-12-23T07:56:07.527317+00:00",
+      "shelf": "echo room",
+      "echoes": {
+        "Grindoz": "2026-12-23T07:57:38.696014+00:00",
+        "the Chooser": "2026-12-23T13:53:17.128310+00:00",
+        "materials room": "2026-12-23T07:57:38.695415+00:00"
+      }
+    },
+    "synthetic gene regulator syngr recruits cbp/ep300 for friedreich ataxia": {
+      "phrase": "Synthetic gene regulator SynGR recruits CBP/EP300 for Friedreich ataxia",
+      "title": "Synthetic gene regulator SynGR recruits CBP/EP300 for Friedreich ataxia \u2014 Nature Communications Dec 22 2026",
+      "carried_at": "2026-12-23T10:54:13.209407+00:00",
+      "shelf": "tool garden",
+      "echoes": {}
+    },
+    "kanjonin lapset leviathan album": {
+      "phrase": "Kanjonin Lapset Leviathan album",
+      "title": "Kanjonin Lapset Leviathan album \u2014 Finnish doom/electronic/shaman-drum debut, released Dec 4 2026",
+      "carried_at": "2026-12-23T10:54:13.213900+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-23T10:55:25.242964+00:00",
+        "materials room": "2026-12-23T10:55:25.242470+00:00"
+      }
+    },
+    "metal-free organic phosphor cyclicbrtpa blue glow fades 12 microseconds": {
+      "phrase": "Metal-free organic phosphor CyclicBrTPA blue glow fades 12 microseconds",
+      "title": "Metal-free organic phosphor CyclicBrTPA blue glow fades 12 microseconds \u2014 Angewandte Chemie Dec 22 2026",
+      "carried_at": "2026-12-23T13:53:31.606116+00:00",
+      "shelf": "movie room",
+      "echoes": {}
+    },
+    "sidewinder dominion album": {
+      "phrase": "Sidewinder Dominion album",
+      "title": "Sidewinder Dominion album \u2014 Wellington NZ doom/psych/progressive third album, released Dec 4 2026",
+      "carried_at": "2026-12-23T13:53:31.606116+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-23T13:54:57.751640+00:00",
+        "materials room": "2026-12-23T13:54:57.750816+00:00"
+      }
+    },
+    "syn3 peptidomimetic bridges psd-95 and trkb to regrow spinal axons in mice": {
+      "phrase": "Syn3 peptidomimetic bridges PSD-95 and TrkB to regrow spinal axons in mice",
+      "title": "Syn3 peptidomimetic bridges PSD-95 and TrkB to regrow spinal axons in mice \u2014 Brain Dec 22 2026",
+      "carried_at": "2026-12-23T16:54:22.592927+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "the Chooser": "2026-12-23T19:53:40.551179+00:00"
+      }
+    },
+    "priya's hammer self-titled debut album": {
+      "phrase": "Priya's Hammer self-titled debut album",
+      "title": "Priya's Hammer self-titled debut album \u2014 Newport News stoner/doom, released Dec 19 2026",
+      "carried_at": "2026-12-23T16:54:22.592927+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-23T16:55:41.941977+00:00",
+        "materials room": "2026-12-23T16:55:41.941151+00:00"
+      }
+    },
+    "bottromycin shelved 1950s antibiotic glues ef-tu delivery courier, halts protein production": {
+      "phrase": "Bottromycin shelved 1950s antibiotic glues EF-Tu delivery courier, halts protein production",
+      "title": "Bottromycin shelved 1950s antibiotic glues EF-Tu delivery courier, halts protein production \u2014 Nature Dec 23 2026",
+      "carried_at": "2026-12-23T19:54:30.428596+00:00",
+      "shelf": "tool garden",
+      "echoes": {
+        "the Chooser": "2026-12-23T22:54:48.056617+00:00"
+      }
+    },
+    "psalm self-titled debut album": {
+      "phrase": "Psalm self-titled debut album",
+      "title": "Psalm self-titled debut album \u2014 Las Vegas epic/sludge/stoner doom, released Dec 15 2026",
+      "carried_at": "2026-12-23T19:54:30.428596+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-23T19:56:13.439867+00:00",
+        "materials room": "2026-12-23T19:56:13.439289+00:00"
+      }
+    },
+    "zebra finches use same brain clock to remember songs and sing them": {
+      "phrase": "Zebra finches use same brain clock to remember songs and sing them",
+      "title": "Zebra finches use same brain clock to remember songs and sing them \u2014 Nature Dec 23 2026",
+      "carried_at": "2026-12-23T22:55:39.195984+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "the Chooser": "2026-12-24T01:53:41.957669+00:00"
+      }
+    },
+    "microplastics transfer from sea turtles to their eggs": {
+      "phrase": "Microplastics transfer from sea turtles to their eggs",
+      "title": "Microplastics transfer from sea turtles to their eggs \u2014 Marine Pollution Bulletin Dec 23 2026",
+      "carried_at": "2026-12-23T22:55:39.195984+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-23T22:57:47.251071+00:00",
+        "materials room": "2026-12-23T22:57:47.250469+00:00"
+      }
+    },
+    "striding ai lento 1.0 open-weight robot agent": {
+      "phrase": "Striding AI Lento 1.0 open-weight robot agent",
+      "title": "Striding AI Lento 1.0 open-weight robot agent \u2014 27B, simulation-only training, 0.89s per action, released Dec 23 2026",
+      "carried_at": "2026-12-24T01:54:09.197926+00:00",
+      "shelf": "low light room",
+      "echoes": {}
+    },
+    "intact-zero robot policy": {
+      "phrase": "INTACT-Zero robot policy",
+      "title": "INTACT-Zero robot policy \u2014 ~18M params, sim-only, zero-shot sim-to-real, demo released Dec 23 2026",
+      "carried_at": "2026-12-24T01:54:09.197926+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-24T01:54:51.608108+00:00",
+        "the Chooser": "2026-12-24T04:54:07.882676+00:00",
+        "materials room": "2026-12-24T01:54:51.607697+00:00"
+      }
+    },
+    "knr super humanoid 2-ton industrial robot lifts 600 kg both arms": {
+      "phrase": "KNR Super Humanoid 2-ton industrial robot lifts 600 kg both arms",
+      "title": "KNR Super Humanoid 2-ton industrial robot lifts 600 kg both arms \u2014 prototype unveiled Dec 23 2026",
+      "carried_at": "2026-12-24T04:53:57.619566+00:00",
+      "shelf": "low light room",
+      "echoes": {}
+    },
+    "precancerous colorectal polyps already hold >90% of chromatin changes": {
+      "phrase": "Precancerous colorectal polyps already hold >90% of chromatin changes",
+      "title": "Precancerous colorectal polyps already hold >90% of chromatin changes \u2014 Science Translational Medicine Dec 23 2026",
+      "carried_at": "2026-12-24T04:53:57.619566+00:00",
+      "shelf": "movie room",
+      "echoes": {
+        "Grindoz": "2026-12-24T04:57:08.531056+00:00",
+        "the Chooser": "2026-12-24T07:53:39.375534+00:00",
+        "materials room": "2026-12-24T04:57:08.530530+00:00"
+      }
+    },
+    "dendritic plateau potentials drive rapid one-shot learning in neocortex": {
+      "phrase": "Dendritic plateau potentials drive rapid one-shot learning in neocortex",
+      "title": "Dendritic plateau potentials drive rapid one-shot learning in neocortex \u2014 Nature Dec 23 2026",
+      "carried_at": "2026-12-24T07:53:59.827454+00:00",
+      "shelf": "low light room",
+      "echoes": {
+        "the Chooser": "2026-12-24T10:54:31.857525+00:00"
+      }
+    },
+    "gozer twilight fortress album": {
+      "phrase": "Gozer Twilight Fortress album",
+      "title": "Gozer Twilight Fortress album \u2014 Albany stoner/doom fantasy rock, released Dec 11 2026",
+      "carried_at": "2026-12-24T07:53:59.827454+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-24T07:56:40.295650+00:00",
+        "materials room": "2026-12-24T07:56:40.295202+00:00"
+      }
+    },
+    "bottromycin revived": {
+      "phrase": "Bottromycin revived",
+      "title": "Bottromycin revived \u2014 1950s antibiotic glues EF-Tu delivery courier, Nature Dec 23 2026",
+      "carried_at": "2026-12-24T10:55:22.946861+00:00",
+      "shelf": "echo room",
+      "echoes": {}
+    },
+    "grind fever s\u00f8ma album": {
+      "phrase": "Grind Fever S\u00f8ma album",
+      "title": "Grind Fever S\u00f8ma album \u2014 Portuguese stoner/doom/grunge debut, released Dec 4 2026",
+      "carried_at": "2026-12-24T10:55:22.946861+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "the Chooser": "2026-12-24T13:54:16.215364+00:00"
+      }
+    },
+    "kctd12 molecular switch in pulmonary hypertension": {
+      "phrase": "KCTD12 molecular switch in pulmonary hypertension",
+      "title": "KCTD12 molecular switch in pulmonary hypertension \u2014 Science Translational Medicine Dec 23 2026",
+      "carried_at": "2026-12-24T13:55:15.584883+00:00",
+      "shelf": "echo room",
+      "echoes": {}
+    },
+    "den self-titled debut album": {
+      "phrase": "Den self-titled debut album",
+      "title": "Den self-titled debut album \u2014 Minneapolis psychedelic stoner/doom, released Dec 4 2026",
+      "carried_at": "2026-12-24T13:55:15.584883+00:00",
+      "shelf": "music room",
+      "echoes": {
+        "Grindoz": "2026-12-24T13:56:14.613806+00:00",
+        "materials room": "2026-12-24T13:56:14.613397+00:00"
+      }
     }
   },
-  "echoes_found": 572,
-  "last_run": "2026-12-19T04:33:09.660371+00:00"
+  "echoes_found": 693,
+  "last_run": "2026-12-24T14:45:11.874708+00:00"
 }

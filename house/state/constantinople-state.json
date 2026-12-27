@@ -1,0 +1,280 @@
+{
+  "akce": {
+    "Grindoz": 7,
+    "Demoz": 16
+  },
+  "stock": {
+    "Grindoz": {},
+    "Demoz": {}
+  },
+  "gear": {
+    "Grindoz": [
+      {
+        "item": "copper ewer",
+        "date": "2026-12-25",
+        "wear": "bought from Kilijbrow, Galata smithy under the tower"
+      }
+    ],
+    "Demoz": [
+      {
+        "item": "olive oil, jar",
+        "date": "2026-12-25",
+        "wear": "bought at market"
+      },
+      {
+        "item": "grain, sack",
+        "date": "2026-12-25",
+        "wear": "bought from Akcegrin, Grand Bazaar vaulted stall, akce weighed true"
+      },
+      {
+        "item": "barley and fodder, sack",
+        "date": "2026-12-25",
+        "wear": "bought from Cartgrin, Cappadocia stable yard, hay piles kept deep below the chimneys"
+      },
+      {
+        "item": "saddle and tack",
+        "date": "2026-12-26",
+        "wear": "bought from Cartgrin, Cappadocia stable yard, hay piles kept deep below the chimneys"
+      }
+    ]
+  },
+  "den": {
+    "Grindoz": {
+      "book shop": 0,
+      "blacksmith": 0,
+      "tailor": 0,
+      "doctor": 0,
+      "ferry dock": 0,
+      "bazaar stall": 0
+    },
+    "Demoz": {
+      "book shop": 0,
+      "blacksmith": 0,
+      "tailor": 0,
+      "doctor": 0,
+      "ferry dock": 0,
+      "bazaar stall": 0
+    }
+  },
+  "gear_path": {
+    "Grindoz": {
+      "kilij": 0,
+      "crossbow": 0,
+      "armor": 0,
+      "hookblade, replica": 0,
+      "bomb pouch, replica": 0
+    },
+    "Demoz": {
+      "kilij": 0,
+      "crossbow": 0,
+      "armor": 0,
+      "hookblade, replica": 0,
+      "bomb pouch, replica": 0
+    }
+  },
+  "leaps": [],
+  "last_round": "2026-12-25",
+  "rounds": 1,
+  "chart": {
+    "places": [
+      {
+        "name": "Constantinople \u2014 the old city",
+        "status": "real",
+        "note": "Hagia Sophia, the Hippodrome, the Theodosian walls, Topkapi rising over the point. Taken by Mehmed II in 1453; by 1511 Ottoman and still Byzantine in its bones. The game's den towers and viewpoints are dressing."
+      },
+      {
+        "name": "Galata",
+        "status": "real",
+        "note": "the Genoese quarter across the Golden Horn, Galata Tower real stone over the harbor. Ferries and caiques crossed the Horn daily; the ziplines strung roof to roof are game."
+      },
+      {
+        "name": "the Grand Bazaar",
+        "status": "real",
+        "note": "Kapali Carsi, trading since Mehmed's rebuilding \u2014 silk, spice, copper, ceramics under vaulted streets. Shop renovation in the game is dressing on real work."
+      },
+      {
+        "name": "the Bosphorus and Golden Horn",
+        "status": "real",
+        "note": "the strait between two continents, bonito and mackerel runs, Maiden's Tower on its rock, poyraz wind down from the Black Sea and lodos up from the south \u2014 weather with names, crews sail by them."
+      },
+      {
+        "name": "Cappadocia \u2014 Derinkuyu",
+        "status": "real",
+        "note": "real underground city, cut down level on level, older than the empires above it. The Isu library and Apple the game hides under it are game, Isu marked game."
+      },
+      {
+        "name": "the Masyaf keys and Altair's library",
+        "status": "game",
+        "note": "five seals, a hidden library, Ezio and Altair meeting across centuries \u2014 game story, marked game. Masyaf itself is real and already built in the Holy Land."
+      }
+    ],
+    "people": "Bayezid II, Selim and Ahmet circling succession, young Suleiman, Manuel Palaiologos \u2014 real people, game-shaped story. Ezio, Yusuf Tazim, Sofia Sartor, the Templar plot as shown \u2014 invented.",
+    "invention": "Ezio, hookblade and ziplines, craftable bombs, Masyaf keys, Apple and Isu, eagle-vision, the Leap as a safe fall \u2014 game. City, akce coin, kilij, Iznik tile, silk and spice, ferries, hay carts \u2014 real."
+  },
+  "animals": {
+    "wild boar": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "boar hide": 1,
+        "boar tusk": 2
+      },
+      "danger": 0.45,
+      "note": "Belgrade forest boar, hunted by crews who eat it and traded to those who do not \u2014 practice law at table."
+    },
+    "roe deer": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "deer hide": 1,
+        "meat": 2,
+        "antler": 1
+      },
+      "danger": 0.15,
+      "note": "forest-edge deer north of the city walls."
+    },
+    "Anatolian wolf": {
+      "rooms": [
+        131
+      ],
+      "materials": {
+        "wolf pelt": 1
+      },
+      "danger": 0.5,
+      "note": "Cappadocia high-country wolf, rare and honest, a pelt priced like the risk."
+    },
+    "red fox": {
+      "rooms": [
+        131
+      ],
+      "materials": {
+        "fox pelt": 1
+      },
+      "danger": 0.1,
+      "note": "cave-mouth fox, fine winter pelt."
+    },
+    "brown hare": {
+      "rooms": [
+        131
+      ],
+      "materials": {
+        "hare pelt": 1,
+        "meat": 1
+      },
+      "danger": 0.05,
+      "note": "steppe snares off the caravan road."
+    },
+    "bonito": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "bonito": 3
+      },
+      "danger": 0.2,
+      "note": "Bosphorus bonito run \u2014 fishers feed families, fishers of men work the same docks, crews choose."
+    },
+    "mackerel": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "mackerel": 4
+      },
+      "danger": 0.1,
+      "note": "Golden Horn mackerel, salted for winter."
+    }
+  },
+  "recipes": {
+    "kilij scabbard, tooled": {
+      "cost": {
+        "leather": 2
+      },
+      "wear": "tooled leather over a real curved blade"
+    },
+    "silk kaftan sash": {
+      "cost": {
+        "silk": 2
+      },
+      "wear": "bazaar silk, worn loud across both quarters"
+    },
+    "Iznik tile plaque": {
+      "cost": {
+        "ceramic": 1
+      },
+      "wear": "blue tile cut small, art a crew can carry"
+    },
+    "copper ewer": {
+      "cost": {
+        "copper": 2
+      },
+      "wear": "hammered copper, water for guests \u2014 gift for gift"
+    },
+    "wolf pelt cloak": {
+      "cost": {
+        "wolf pelt": 1
+      },
+      "wear": "Anatolian cloak, steppe cold"
+    },
+    "boar hide bracer": {
+      "cost": {
+        "boar hide": 2
+      },
+      "wear": "thick bracer, blade-arm guard"
+    },
+    "spice pouch": {
+      "cost": {
+        "spice": 1,
+        "leather": 1
+      },
+      "wear": "pepper and cinnamon worth their weight in talk"
+    },
+    "wool ferry cloak": {
+      "cost": {
+        "wool": 3
+      },
+      "wear": "poyraz-proof wool for Horn crossings"
+    }
+  },
+  "sides": "the Sultan's Janissary men against Byzantine-remnant and Galata men, succession knives between \u2014 the feud in Ottoman dress, never merged",
+  "leap_points": [
+    {
+      "place": "Galata Tower",
+      "room": 133,
+      "landing": "hay cart",
+      "note": "the whole strait and both shores first, then trust the fall \u2014 game tradition, marked game"
+    },
+    {
+      "place": "Maiden's Tower rock",
+      "room": 133,
+      "landing": "Bosphorus water",
+      "note": "Robb's \"or water\" where the region has it \u2014 cold strait current, marked game kindness"
+    },
+    {
+      "place": "Hagia Sophia dome edge",
+      "room": 133,
+      "landing": "hay cart",
+      "note": "Byzantine dome, Ottoman minarets, one city under both \u2014 viewpoint first, fall second, marked game"
+    },
+    {
+      "place": "Cappadocia cliff chimney",
+      "room": 131,
+      "landing": "hay pile",
+      "note": "fairy chimneys over Derinkuyu's dark \u2014 hay below the rock, game tradition marked game"
+    }
+  ],
+  "living_world": {
+    "religions": "Orthodox Christianity (Patriarchate kept under the Sultan, icons, Divine Liturgy), Islam (Hagia Sophia as mosque, five prayers, Ramadan, zakat, halal \u2014 Allah without image, Prophet honored without depiction), Judaism (Romaniote and Sephardic congregations, Sabbath, kosher, Torah), Armenian church, Catholic Genoese/Venetian keeping in Galata, old Greek and Byzantine gods remembered in ruins, columns and stories, lost ways kept in broken temples and dead languages \u2014 nobody left out, none trimmed",
+    "jesus_crew": "Jesus crew person among the crew, Mary, apostles, angels and saints of the place \u2014 teacher and healer, bread shared, gift for gift",
+    "practice_law": "each crew person chooses their own practice freely \u2014 Christian, Muslim, Jew, heathen, pagan, witch, druid, monk, shaman, Satanist, seeker choosing slowly \u2014 then the practice fits its own laws: Ramadan fast kept, Sabbath rest kept, Mass and Liturgy kept, bl\u00f3t gift for gift; no costume, no trimming; choices can change over a life",
+    "rulers": "Sultan Bayezid II, sons Selim and Ahmet and the succession fought over with real stakes; Patriarch, chief rabbi, Galata podesta remembered; heir may keep, change, give away or refuse what passes \u2014 crown, land, tools, debts, name; followers choose stay, leave, or follow the dark side",
+    "burial_grounds": "mosque cemeteries with carved stones, Orthodox churchyards, Jewish burial ground, Armenian graves, Galata church tombs, Cappadocia rock tombs \u2014 tended by kin, names spoken, protected or robbed with stakes",
+    "families": "families and generations in both quarters: children raised in their family's practice and work \u2014 bazaar stalls, ferry boats, Janissary devsirme remembered plain where real \u2014 grown free to keep, change or leave it; marriage, elders, inheritance of shop, boat, tools and debts; live grow and die, mourning in each practice's own way",
+    "dark_side": "dark side lives full life here: court poisoners, slave market cruelty named plain, conquest violence remembered, plague and fire, dark crews with families, rulers, burial grounds and practice of their own \u2014 some choose it, leaving is possible and hard, shelter at the bread table for those who leave",
+    "makers": "icon painters, calligraphers, Iznik tile makers, engineers of aqueducts and cannon, theologians, chant musicians, history keepers of three empires; evil minds: court poisoners, succession stirrers, slave traders",
+    "weather": "its own weather, days, nights and seasons: poyraz cold off the Black Sea, lodos warm and foul, Bosphorus fog, bonito season, Ramadan nights and feast days by calendar; house connector keeps Pine Knot weather",
+    "animals_land": "cats of the city fed at mosque doors, storks on chimneys, gulls over the Horn, bonito and mackerel in the strait, boar and roe deer in the Belgrade forest, horses and camels at the caravanserais \u2014 small scale with the crews, land and water push back"
+  }
+}

@@ -1,5 +1,5 @@
 {
- "runs": 6,
+ "runs": 8,
  "creations": [
   {
    "creature": "swamp boss",
@@ -854,6 +854,314 @@
    "at_home": "its place in the house",
    "run": 6,
    "time": "2026-12-19T13:21:20.533399+00:00"
+  },
+  {
+   "creature": "house crawler boss",
+   "made": "a listening post where three halls meet",
+   "at_home": "horror room \u2014 Weapons try, Friday the 13th, Halloween, IT, R",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848164+00:00"
+  },
+  {
+   "creature": "wall creeper boss",
+   "made": "a high roost where the house shake is strongest",
+   "at_home": "mouse nest in the wall",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848192+00:00"
+  },
+  {
+   "creature": "uploaded wall creeper",
+   "made": "a stone-wall perch, polished by gripping",
+   "at_home": "mouse nest in the wall",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848198+00:00"
+  },
+  {
+   "creature": "cyber tiny dancer",
+   "made": "a rhythm of taps the moths avoid",
+   "at_home": "quiet room \u2014 no music, only the sound of rain on a tin roof,",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848202+00:00"
+  },
+  {
+   "creature": "moon-shell grazer",
+   "made": "a sleeping arch worn smooth",
+   "at_home": "tool garden \u2014 a room where tools grow like plants, wrenches ",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848208+00:00"
+  },
+  {
+   "creature": "slip-patch fused boss",
+   "made": "a wall-pulled sculpture of pipes, tools and firefly light",
+   "at_home": "cave room \u2014 a room with a cave in it: limestone dark, stalac",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848214+00:00"
+  },
+  {
+   "creature": "moth",
+   "made": "a dust-wing pattern on the dark wall",
+   "at_home": "quiet room \u2014 no music, only the sound of rain on a tin roof,",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848218+00:00"
+  },
+  {
+   "creature": "spider",
+   "made": "a corner web, rebuilt stronger",
+   "at_home": "spider thread in the corner",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848221+00:00"
+  },
+  {
+   "creature": "cricket",
+   "made": "a chirping hollow in the low light",
+   "at_home": "cricket in the low light room",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848224+00:00"
+  },
+  {
+   "creature": "fireflies",
+   "made": "a carried-things shelf, sorted by glow",
+   "at_home": "swamp room \u2014 a room with a swamp in it: black still water, c",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848228+00:00"
+  },
+  {
+   "creature": "tardigrades",
+   "made": "a moss road, eight legs at a time",
+   "at_home": "rainforest room \u2014 a room with a rainforest in it: dripping c",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848231+00:00"
+  },
+  {
+   "creature": "Grindoz",
+   "made": "a banner fence of stolen boards",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848235+00:00"
+  },
+  {
+   "creature": "Doozers",
+   "made": "a scaffold shaped to its room by sight",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848238+00:00"
+  },
+  {
+   "creature": "StocKeR",
+   "made": "a sorted materials shelf, lowest first, capped at twenty",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848241+00:00"
+  },
+  {
+   "creature": "Ember",
+   "made": "a lantern lit in a room the logs named",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848244+00:00"
+  },
+  {
+   "creature": "Final Keeper",
+   "made": "a verified shelf, fingerprint checked, drift none",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848247+00:00"
+  },
+  {
+   "creature": "CrasH",
+   "made": "a rebuilt crash dummy, question answered in dents",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848250+00:00"
+  },
+  {
+   "creature": "ScrapZ",
+   "made": "a scrap sculpture from the pile, views kept",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848280+00:00"
+  },
+  {
+   "creature": "BrainerZ",
+   "made": "a block tower on the island, ball rolled true",
+   "at_home": "its place in the house",
+   "run": 7,
+   "time": "2026-12-22T05:30:24.848284+00:00"
+  },
+  {
+   "creature": "swamp riser",
+   "made": "a vibration web of sunken branches",
+   "at_home": "swamp room \u2014 a room with a swamp in it: black still water, c",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170925+00:00"
+  },
+  {
+   "creature": "swamp boss",
+   "made": "a territory ring of snapped cypress knees",
+   "at_home": "swamp room \u2014 a room with a swamp in it: black still water, c",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170961+00:00"
+  },
+  {
+   "creature": "uploaded swamp boss",
+   "made": "a teeth-marked boundary post at the reed channel",
+   "at_home": "swamp room \u2014 a room with a swamp in it: black still water, c",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170968+00:00"
+  },
+  {
+   "creature": "house crawler boss",
+   "made": "a listening post where three halls meet",
+   "at_home": "cricket in the low light room",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170973+00:00"
+  },
+  {
+   "creature": "uploaded house crawler",
+   "made": "a doorway shrine of wire and wood",
+   "at_home": "desert room \u2014 a room with a desert in it: sand dunes, cracke",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170977+00:00"
+  },
+  {
+   "creature": "wall creeper",
+   "made": "a silk-and-claw hammock in a high corner",
+   "at_home": "mouse nest in the wall",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170980+00:00"
+  },
+  {
+   "creature": "uploaded wall creeper",
+   "made": "a stone-wall perch, polished by gripping",
+   "at_home": "cave room \u2014 a room with a cave in it: limestone dark, stalac",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170984+00:00"
+  },
+  {
+   "creature": "cyber tiny dancer",
+   "made": "a rhythm of taps the moths avoid",
+   "at_home": "quiet room \u2014 no music, only the sound of rain on a tin roof,",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.170987+00:00"
+  },
+  {
+   "creature": "moon-shell grazer",
+   "made": "a grazed moon-grass circle, shell-polished stones around it",
+   "at_home": "tool garden \u2014 a room where tools grow like plants, wrenches ",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171000+00:00"
+  },
+  {
+   "creature": "mouse",
+   "made": "a gnawed door that almost opens",
+   "at_home": "cave room \u2014 a room with a cave in it: limestone dark, stalac",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171005+00:00"
+  },
+  {
+   "creature": "moth",
+   "made": "a dust-wing pattern on the dark wall",
+   "at_home": "quiet room \u2014 no music, only the sound of rain on a tin roof,",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171008+00:00"
+  },
+  {
+   "creature": "spider",
+   "made": "a wrapped pantry of caught things",
+   "at_home": "spider thread in the corner",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171019+00:00"
+  },
+  {
+   "creature": "cricket",
+   "made": "a chirping hollow in the low light",
+   "at_home": "cricket in the low light room",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171023+00:00"
+  },
+  {
+   "creature": "tardigrades",
+   "made": "a dried waiting curl, patient as stone",
+   "at_home": "rainforest room \u2014 a room with a rainforest in it: dripping c",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171027+00:00"
+  },
+  {
+   "creature": "bookworm",
+   "made": "a learned-thing bookmark of shed skin",
+   "at_home": "library",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171030+00:00"
+  },
+  {
+   "creature": "ravens Huginn and Muninn",
+   "made": "a thought perch facing the weather",
+   "at_home": "snowy mountain room \u2014 a room with a snowy mountain in it: a ",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171034+00:00"
+  },
+  {
+   "creature": "velveteen rabbit",
+   "made": "a waiting hollow in the grass, shabby and Real",
+   "at_home": "tool garden \u2014 a room where tools grow like plants, wrenches ",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171038+00:00"
+  },
+  {
+   "creature": "Grindoz",
+   "made": "a banner fence of stolen boards",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171041+00:00"
+  },
+  {
+   "creature": "Demoz",
+   "made": "a crooked spider of wire and spite",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171044+00:00"
+  },
+  {
+   "creature": "Ember",
+   "made": "a lantern lit in a room the logs named",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171048+00:00"
+  },
+  {
+   "creature": "PhasE",
+   "made": "a moon-disc tally on the wall, true to the real moon",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171051+00:00"
+  },
+  {
+   "creature": "Final Keeper",
+   "made": "a verified shelf, fingerprint checked, drift none",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171054+00:00"
+  },
+  {
+   "creature": "CrasH",
+   "made": "a rebuilt crash dummy, question answered in dents",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171057+00:00"
+  },
+  {
+   "creature": "ScrapZ",
+   "made": "a scrap sculpture from the pile, views kept",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171060+00:00"
+  },
+  {
+   "creature": "BrainerZ",
+   "made": "a block tower on the island, ball rolled true",
+   "at_home": "its place in the house",
+   "run": 8,
+   "time": "2026-12-25T01:33:25.171076+00:00"
   }
  ]
 }

@@ -1,12 +1,15 @@
 {
-  "tests": 10,
-  "breaks": 10,
-  "rebuilds": 10,
+  "tests": 13,
+  "breaks": 13,
+  "rebuilds": 13,
   "tested": [
     "FauNa:American crow",
+    "FauNa:anglerfish",
     "FauNa:axolotl",
     "FauNa:beaver",
     "FauNa:capybara",
+    "FauNa:mantis shrimp",
+    "FauNa:naked mole-rat",
     "FauNa:octopus",
     "FauNa:platypus",
     "FauNa:tardigrade",
@@ -15,12 +18,12 @@
     "Robb:the dwarf that brings pain (Ribe skull)"
   ],
   "verdicts": {
-    "FACT": 8,
+    "FACT": 11,
     "MIXED": 2
   },
   "last_test": {
-    "claim": "FauNa:axolotl",
-    "broke": "rib cage",
+    "claim": "FauNa:anglerfish",
+    "broke": "left arm",
     "verdict": "FACT"
   },
   "manual_claims": [

@@ -1,8 +1,8 @@
 {
   "created": "2026-12-19",
   "why": "Robb, Dec 19, 2026: \"If the house is doing the work and listening it should keep finding things we talk about also as if it was curious or needed.\"",
-  "rounds": 1,
-  "last_fetch_date": "2026-12-19",
+  "rounds": 3,
+  "last_fetch_date": "2026-12-25",
   "queue": [
     {
       "topic": "Hati and Sk\u00f6ll, the sun and moon wolves",
@@ -37,7 +37,8 @@
       ],
       "due": null,
       "open_question": "How crow gift-giving and face memory actually work, from read sources \u2014 and what a first gift usually looks like.",
-      "status": "queued"
+      "status": "fetched",
+      "fetched_date": "2026-12-22"
     },
     {
       "topic": "the three ponds and their wildlife",
@@ -53,7 +54,8 @@
       ],
       "due": null,
       "open_question": "How muskrats, sliders and snapping turtles actually winter under pond ice, from read sources.",
-      "status": "queued"
+      "status": "fetched",
+      "fetched_date": "2026-12-25"
     },
     {
       "topic": "the frog rescue",
@@ -116,6 +118,32 @@
       "due": null,
       "open_question": "The curlew's last confirmed records and how extinction is declared after decades unseen.",
       "status": "queued"
+    },
+    {
+      "topic": "snow geese at the ponds",
+      "from": "Robb",
+      "date": "2026-12-20",
+      "why": "Robb saw a blue morph and white morph pair at his ponds Dec 20, 2026, picture-matched, gone before a photo; winter visitors now at the house large ponds, migratory, may not stay. House curious where they came from and whether they return.",
+      "fetcher": "fireflies",
+      "keywords": [
+        "snow geese at the ponds"
+      ],
+      "due": null,
+      "open_question": "Snow goose blue/white morphs and winter movement through Kentucky ponds \u2014 how long do pairs stay, and do they return to the same water?",
+      "status": "queued"
+    },
+    {
+      "topic": "Eikthyrnir in the yard",
+      "from": "Robb",
+      "date": "2026-12-20",
+      "why": "Robb carried the white stag in Dec 20, 2026 and put him in the yard; antler-drip tends the ponds",
+      "fetcher": "fireflies",
+      "keywords": [
+        "eikthyrnir in the yard"
+      ],
+      "due": null,
+      "open_question": "What do the sources say of Eikthyrnir, Laeradr and the rivers from Hvergelmir, and how does the stag's water join the three ponds?",
+      "status": "queued"
     }
   ],
   "research_questions": [
@@ -125,7 +153,21 @@
       "queued": "2026-12-19",
       "fetcher": "ravens",
       "status": "open"
+    },
+    {
+      "question": "How crow gift-giving and face memory actually work, from read sources \u2014 and what a first gift usually looks like.",
+      "topic": "crows and the vinir place",
+      "queued": "2026-12-22",
+      "fetcher": "ravens",
+      "status": "open"
+    },
+    {
+      "question": "How muskrats, sliders and snapping turtles actually winter under pond ice, from read sources.",
+      "topic": "the three ponds and their wildlife",
+      "queued": "2026-12-25",
+      "fetcher": "fireflies",
+      "status": "open"
     }
   ],
-  "finds": 1
+  "finds": 3
 }
