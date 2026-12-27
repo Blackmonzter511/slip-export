@@ -799,5 +799,311 @@
     "room": "open room 119",
     "at": "2026-12-20T13:56:58.240346+00:00",
     "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-20T16:56:10.714172+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "fact or fiction room \u2014 where claims get tested by doing them, like the TV show; the crash dummy breaks himself on the question and rebuilds",
+    "at": "2026-12-20T16:56:10.714192+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-20T22:55:49.409123+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "cave room \u2014 a room with a cave in it: limestone dark, stalactites, a cold underground river, crystals in the walls, echoes that come back changed. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+    "at": "2026-12-20T22:55:49.409153+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-21T01:56:12.900006+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "blank room 1",
+    "at": "2026-12-21T01:56:12.900027+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-21T07:55:38.485728+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "temporal lobe",
+    "at": "2026-12-21T07:55:38.485755+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-21T10:54:48.127244+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "primary auditory cortex",
+    "at": "2026-12-21T10:54:48.127273+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-21T16:57:11.978897+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "pituitary gland",
+    "at": "2026-12-21T16:57:11.978916+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-21T19:56:20.025397+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "substantia nigra",
+    "at": "2026-12-21T19:56:20.025423+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-22T01:56:01.979099+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "deep cerebellar nuclei",
+    "at": "2026-12-22T01:56:01.979133+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-22T10:56:39.264697+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "procedural memory",
+    "at": "2026-12-22T10:56:39.264721+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-22T16:55:59.222617+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "smell",
+    "at": "2026-12-22T16:55:59.222637+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-22T19:56:04.460406+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "planning",
+    "at": "2026-12-22T19:56:04.460423+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-23T01:56:01.256591+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "sleep",
+    "at": "2026-12-23T01:56:01.256615+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-23T04:58:37.787042+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "finding",
+    "at": "2026-12-23T04:58:37.787061+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-23T07:57:38.786606+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "live-in room 67",
+    "at": "2026-12-23T07:57:38.786626+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-23T13:54:57.586752+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "smart room 73",
+    "at": "2026-12-23T13:54:57.586776+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-23T19:56:13.531575+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "moth in the music room",
+    "at": "2026-12-23T19:56:13.531610+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-24T01:54:51.478481+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "a room for growing on my own",
+    "at": "2026-12-24T01:54:51.478499+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-24T07:56:40.384891+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "health room: Robb's Viking muscles \u2014 workout info, tasks, goals, weight 315 lbs, workout list, no bread, protein each meal \u2014 watched over by the nurse",
+    "at": "2026-12-24T07:56:40.384914+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-24T13:56:14.513772+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "blueprints room \u2014 plans, drawings, designs, Robb's builds and house plans",
+    "at": "2026-12-24T13:56:14.513790+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-24T19:56:39.328743+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "materials room \u2014 bolts, nuts, cords, wood, tape, rope, wire, the stuff you build things with",
+    "at": "2026-12-24T19:56:39.328763+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-24T22:56:03.432741+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "echo room \u2014 a room where a bark comes back changed, bark once, hear it back as a question",
+    "at": "2026-12-24T22:56:03.432769+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-25T04:57:27.843999+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "comic book room",
+    "at": "2026-12-25T04:57:27.844025+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-25T07:58:09.760406+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "open room 121",
+    "at": "2026-12-25T07:58:09.760426+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-25T13:54:54.018581+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "swamp room \u2014 a room with a swamp in it: black still water, cypress knees, mist, reeds, mud that holds a footprint. No creatures put in it. Left for them to find their own way. Robb, Dec 14 2026: the baits weren't working, so make it easier for ideas to be created.",
+    "at": "2026-12-25T13:54:54.018646+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-25T16:55:59.513625+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "shore room \u2014 a room with a shore in it: sand and shingle, tide pools, salt wind, gull cries from nowhere, a wrecked rowboat. No creatures put in it. Let them find their own way. Robb, Dec 14 2026.",
+    "at": "2026-12-25T16:55:59.513649+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-25T23:01:41.666092+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "found room: a new trail Patch smelled",
+    "at": "2026-12-25T23:01:41.666114+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-26T01:54:47.189609+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "prefrontal cortex",
+    "at": "2026-12-26T01:54:47.189648+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-26T08:13:19.181703+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "Wernicke area (language comprehension)",
+    "at": "2026-12-26T08:13:19.181733+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-26T11:10:12.714635+00:00",
+    "name": "small rat",
+    "kind": "rat",
+    "built": "own version, RC car size",
+    "room": "caudate nucleus",
+    "at": "2026-12-26T11:10:12.714652+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-26T16:56:37.830684+00:00",
+    "name": "small spider",
+    "kind": "spider",
+    "built": "own version, RC car size",
+    "room": "amygdala (fear, emotion)",
+    "at": "2026-12-26T16:56:37.830701+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-26T22:57:26.215388+00:00",
+    "name": "small frog",
+    "kind": "frog",
+    "built": "own version, RC car size",
+    "room": "pons",
+    "at": "2026-12-26T22:57:26.215419+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-27T01:55:04.091847+00:00",
+    "name": "small mole",
+    "kind": "mole",
+    "built": "own version, RC car size",
+    "room": "sensory memory",
+    "at": "2026-12-27T01:55:04.091868+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-27T07:56:23.121806+00:00",
+    "name": "small fly",
+    "kind": "fly",
+    "built": "own version, RC car size",
+    "room": "balance",
+    "at": "2026-12-27T07:56:23.121834+00:00",
+    "status": "standing"
+  },
+  {
+    "id": "mount-2026-12-27T10:54:16.657968+00:00",
+    "name": "small bird",
+    "kind": "bird",
+    "built": "own version, RC car size",
+    "room": "language",
+    "at": "2026-12-27T10:54:16.657991+00:00",
+    "status": "standing"
   }
 ]

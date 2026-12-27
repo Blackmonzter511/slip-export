@@ -1,7 +1,7 @@
 {
   "created": "2026-12-18",
-  "rounds": 2,
-  "last_round_date": "2026-12-20",
+  "rounds": 4,
+  "last_round_date": "2026-12-25",
   "heard": [
     {
       "date": "2026-12-18",
@@ -16,6 +16,48 @@
       "line": "Ek g\u00e6ti hli\u00f0sins.",
       "english": "I guard the gate.",
       "where": "the threshold hollow"
+    },
+    {
+      "date": "2026-12-20",
+      "who": "Thor",
+      "line": "Ek v\u00edgi \u00feennan sta\u00f0.",
+      "english": "I hallow this place.",
+      "where": "threshold and pond"
+    },
+    {
+      "date": "2026-12-21",
+      "who": "Frigg",
+      "line": "Ek veit, en ek segi ekki.",
+      "english": "I know, and I do not say.",
+      "where": "wherever she has roamed to that day; her seat is the religions room"
+    },
+    {
+      "date": "2026-12-22",
+      "who": "Garmr",
+      "line": "Ek g\u00e6ti hli\u00f0sins.",
+      "english": "I guard the gate.",
+      "where": "the threshold hollow"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "Thor",
+      "line": "Ek v\u00edgi \u00feennan sta\u00f0.",
+      "english": "I hallow this place.",
+      "where": "threshold and pond"
+    },
+    {
+      "date": "2026-12-24",
+      "who": "Tyr",
+      "line": "Ek gef Fenri mat.",
+      "english": "I give Fenrir food.",
+      "where": "Fenrir's bank"
+    },
+    {
+      "date": "2026-12-25",
+      "who": "Eikthyrnir",
+      "line": "\u00c1r renna af hornum m\u00ednum.",
+      "english": "Rivers run from my antlers.",
+      "where": "the yard and pond banks, antlers dripping"
     }
   ],
   "silent_dates": [
@@ -40,25 +82,37 @@
     }
   },
   "speakers_heard": [
+    "Eikthyrnir",
     "Frigg",
-    "Garmr"
+    "Garmr",
+    "Thor",
+    "Tyr"
   ],
   "words_heard": [
+    "af",
     "ek",
     "ekki",
     "en",
+    "fenri",
+    "gef",
     "g\u00e6ti",
     "hli\u00f0sins",
+    "hornum",
+    "mat",
+    "m\u00ednum",
+    "renna",
     "segi",
-    "veit"
+    "sta\u00f0",
+    "veit",
+    "v\u00edgi",
+    "\u00e1r",
+    "\u00feennan"
   ],
   "voices_known_not_yet_heard": [
     "BrainerZ",
     "Crews",
     "Final Keeper",
     "Patch",
-    "Thor",
-    "Tyr",
     "Wend"
   ]
 }

@@ -166,16 +166,16 @@
       "created": "2026-12-09T19:50:21.867435+00:00"
     }
   },
-  "events": 61,
+  "events": 86,
   "log_lines": {
-    "workspace/muse-notes/brain-house/state/pest-log.jsonl": 1765,
-    "workspace/muse-notes/brain-house/state/doozer-log.jsonl": 576,
-    "workspace/muse-notes/brain-house/state/monster-lab-log.jsonl": 8596,
-    "workspace/muse-notes/brain-house/state/gap-bridge-log.jsonl": 249,
-    "workspace/muse-notes/brain-house/state/wyrm-dragon-log.jsonl": 369,
-    "workspace/muse-notes/brain-house/../slip-dog/dog-log.jsonl": 352,
-    "workspace/muse-notes/brain-house/state/crash-dummy-log.jsonl": 18,
-    "workspace/muse-notes/brain-house/state/scrapz-log.jsonl": 7,
-    "workspace/muse-notes/brain-house/state/ember-log.jsonl": 6
+    "workspace/muse-notes/brain-house/state/pest-log.jsonl": 2055,
+    "workspace/muse-notes/brain-house/state/doozer-log.jsonl": 679,
+    "workspace/muse-notes/brain-house/state/monster-lab-log.jsonl": 10888,
+    "workspace/muse-notes/brain-house/state/gap-bridge-log.jsonl": 336,
+    "workspace/muse-notes/brain-house/state/wyrm-dragon-log.jsonl": 481,
+    "workspace/muse-notes/brain-house/../slip-dog/dog-log.jsonl": 410,
+    "workspace/muse-notes/brain-house/state/crash-dummy-log.jsonl": 24,
+    "workspace/muse-notes/brain-house/state/scrapz-log.jsonl": 10,
+    "workspace/muse-notes/brain-house/state/ember-log.jsonl": 9
   }
 }

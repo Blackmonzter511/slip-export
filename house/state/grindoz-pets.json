@@ -22,7 +22,9 @@
       "a shield",
       "wheels",
       "a drill",
-      "a periscope"
+      "a periscope",
+      "a saw",
+      "a hook"
     ]
   },
   "spider": {
@@ -32,7 +34,8 @@
     "gear": [
       "a hook",
       "a saddle",
-      "a saw"
+      "a saw",
+      "a cargo rack"
     ]
   },
   "mole": {
@@ -51,7 +54,8 @@
     "look": "a Grindoz war frog \u2014 hardhat, work clothes, green",
     "gear": [
       "a cargo rack",
-      "a lily-pad shield"
+      "a lily-pad shield",
+      "a saw"
     ]
   },
   "fly": {
@@ -61,7 +65,8 @@
     "gear": [
       "a cargo rack",
       "a hook",
-      "a tiny saddle"
+      "a tiny saddle",
+      "a hammer"
     ]
   },
   "bird": {

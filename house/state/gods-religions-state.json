@@ -1,0 +1,395 @@
+{
+  "rounds": 7,
+  "index": 7,
+  "history": [
+    {
+      "time": "2026-12-24T16:48:30.422069+00:00",
+      "region": "black-flag-caribbean",
+      "religions": "Ta\u00edno zem\u00ed shrines, Catholic missions, African diaspora faiths taking root, sailor superstitions",
+      "god_crew": [
+        "Y\u00facahu (Ta\u00edno cassava/sea god crew, zem\u00ed stone in hand)",
+        "Atabey (Ta\u00edno mother of waters crew)",
+        "Guabancex (Ta\u00edno storm crew, hurricane temper)"
+      ],
+      "priest_crew": [
+        "zem\u00ed keeper",
+        "mission priest",
+        "sailor chaplain",
+        "healer"
+      ],
+      "places": "zem\u00ed shrine cave, mission church, harbor shrine",
+      "festival": "harvest are\u00edto with drums and zem\u00ed offerings",
+      "event": "Y\u00facahu (Ta\u00edno cassava/sea god crew, zem\u00ed stone in hand) came among the crew at zem\u00ed shrine cave, mission church, harbor shrine; Demoz gave the offering \u2014 cassava bread and rum poured for the sea \u2014 gift for gift, and the blessing landed on them at the harvest are\u00edto with drums and zem\u00ed offerings",
+      "blessed": "Demoz",
+      "other": "Grindoz",
+      "feelings": {
+        "winner_feeling": "Demoz proud and boasting, the blessing at black-flag-caribbean theirs now",
+        "loser_feeling": "Grindoz angry and ashamed, pride hurt, already wanting the blessing at black-flag-caribbean back \u2014 that wanting is the next fight",
+        "stake": "the blessing at black-flag-caribbean"
+      }
+    },
+    {
+      "time": "2026-12-24T16:48:30.518716+00:00",
+      "region": "valhalla-norway-england",
+      "religions": "Norse heathenry and Saxon Christianity side by side, arguing",
+      "god_crew": [
+        "Thor crew (hammer, goats, storm guard \u2014 house resident visiting)",
+        "Freyja crew (cats, sei\u00f0r, battle-dead \u2014 her cats already in the house)",
+        "T\u00fdr crew (one hand, feeds Fenrir \u2014 house resident visiting)",
+        "Frigg crew (knows, does not say \u2014 house resident visiting)"
+      ],
+      "priest_crew": [
+        "go\u00f0i",
+        "v\u00f6lva",
+        "Saxon priest",
+        "skald"
+      ],
+      "places": "hof temple, bl\u00f3t stone, Saxon church, Yule hall",
+      "festival": "Yule bl\u00f3t, cup passed, gift for gift",
+      "event": "Thor crew (hammer, goats, storm guard \u2014 house resident visiting) came among the crew at hof temple, bl\u00f3t stone, Saxon church, Yule hall; Grindoz gave the offering \u2014 ale poured out, share drunk, cup brought in \u2014 gift for gift, and the blessing landed on them at the Yule bl\u00f3t, cup passed, gift for gift",
+      "blessed": "Grindoz",
+      "other": "Demoz",
+      "feelings": {
+        "winner_feeling": "Grindoz proud and boasting, grudge settled \u2014 they took it back",
+        "loser_feeling": "Demoz angry and ashamed, pride hurt, already wanting the blessing at valhalla-norway-england back \u2014 that wanting is the next fight",
+        "stake": "the blessing at valhalla-norway-england"
+      }
+    },
+    {
+      "time": "2026-12-24T16:49:44.578152+00:00",
+      "region": "rdr2-old-west",
+      "religions": "Native nations religions (Lakota, Apache, Cherokee and others, each their own), frontier Christianity, Catholic missions in the southwest",
+      "god_crew": [],
+      "priest_crew": [
+        "medicine person (of their own nation, respected, not costume)",
+        "frontier preacher",
+        "mission priest",
+        "camp chaplain"
+      ],
+      "places": "sacred ground respected and not entered uninvited, frontier church, mission",
+      "festival": "camp meeting hymns; Native ceremonies held by their own people, crews witness only if invited",
+      "event": "the medicine person (of their own nation, respected, not costume) kept the camp meeting hymns; Native ceremonies held by their own people, crews witness only if invited at sacred ground respected and not entered uninvited, frontier church, mission; Grindoz gave properly \u2014 respect first; tobacco or food given properly, never taken \u2014 and were welcomed in",
+      "blessed": "Grindoz",
+      "other": "Demoz",
+      "feelings": {
+        "winner_feeling": "Grindoz proud and boasting, the blessing at rdr2-old-west theirs now",
+        "loser_feeling": "Demoz angry and ashamed, pride hurt, already wanting the blessing at rdr2-old-west back \u2014 that wanting is the next fight",
+        "stake": "the blessing at rdr2-old-west"
+      }
+    },
+    {
+      "time": "2026-12-25T14:25:45.484438+00:00",
+      "region": "origins-egypt",
+      "religions": "Egyptian temple religion, Greek gods in Alexandria, Jewish community, early Isis worship spreading",
+      "god_crew": [
+        "Ra crew (sun disk, dawn boat)",
+        "Isis crew (wings, magic, mourning and finding)",
+        "Anubis crew (jackal head, weighs hearts, guards the dead)",
+        "Bastet crew (cat, home and music)",
+        "Sobek crew (crocodile, Nile flood)"
+      ],
+      "priest_crew": [
+        "temple priest",
+        "singer of Isis",
+        "embalmer",
+        "oracle keeper"
+      ],
+      "places": "temples of Karnak and Philae, Serapeum, Nile shrines",
+      "festival": "Opet festival, god statues carried by boat on the Nile",
+      "practices": [],
+      "event": "Anubis crew (jackal head, weighs hearts, guards the dead) came among the crew at temples of Karnak and Philae, Serapeum, Nile shrines; Grindoz gave the offering \u2014 bread, beer and flowers on the temple steps \u2014 gift for gift, and the blessing landed on them at the Opet festival, god statues carried by boat on the Nile",
+      "blessed": "Grindoz",
+      "other": "Demoz",
+      "feelings": {
+        "winner_feeling": "Grindoz proud and boasting, grudge settled \u2014 they took it back",
+        "loser_feeling": "Demoz angry and ashamed, pride hurt, already wanting the blessing at origins-egypt back \u2014 that wanting is the next fight",
+        "stake": "the blessing at origins-egypt"
+      }
+    },
+    {
+      "time": "2026-12-25T14:27:11.403497+00:00",
+      "region": "odyssey-greece",
+      "religions": "Olympian gods, mystery cults, oracles, hero shrines",
+      "god_crew": [
+        "Zeus crew (lightning, guest-law)",
+        "Athena crew (owl, wisdom and war craft)",
+        "Apollo crew (bow, prophecy, Delphi)",
+        "Artemis crew (hunt, wild places)",
+        "Poseidon crew (sea, earthquakes, horses)",
+        "Hades crew (the dead, quiet, fair)"
+      ],
+      "priest_crew": [
+        "oracle priestess",
+        "temple keeper",
+        "mystery initiate",
+        "games herald"
+      ],
+      "places": "Parthenon, Delphi oracle, Olympia, island shrines",
+      "festival": "Olympic games truce and Panathenaea procession",
+      "practices": [],
+      "event": "Hades crew (the dead, quiet, fair) came among the crew at Parthenon, Delphi oracle, Olympia, island shrines; Demoz gave the offering \u2014 olive oil, wine poured, first fruits \u2014 gift for gift, and the blessing landed on them at the Olympic games truce and Panathenaea procession",
+      "blessed": "Demoz",
+      "other": "Grindoz",
+      "feelings": {
+        "winner_feeling": "Demoz proud and boasting, grudge settled \u2014 they took it back",
+        "loser_feeling": "Grindoz angry and ashamed, pride hurt, already wanting the blessing at odyssey-greece back \u2014 that wanting is the next fight",
+        "stake": "the blessing at odyssey-greece"
+      }
+    },
+    {
+      "time": "2026-12-26T02:54:35.206840+00:00",
+      "region": "ac1-holy-land",
+      "religions": "Christianity, Islam and Judaism in one land, crusade pressing on all three",
+      "god_crew": [],
+      "priest_crew": [
+        "priest",
+        "imam",
+        "rabbi",
+        "pilgrim guide",
+        "hospitaler brother"
+      ],
+      "places": "Church of the Holy Sepulchre, Dome of the Rock, synagogues, mosques, pilgrim roads",
+      "festival": "pilgrim feasts, calls to prayer over the rooftops, Sabbath quiet",
+      "practices": [],
+      "event": "the hospitaler brother kept the pilgrim feasts, calls to prayer over the rooftops, Sabbath quiet at Church of the Holy Sepulchre, Dome of the Rock, synagogues, mosques, pilgrim roads; Demoz gave properly \u2014 alms, candles, water for pilgrims \u2014 gift for gift \u2014 and were welcomed in",
+      "blessed": "Demoz",
+      "other": "Grindoz",
+      "feelings": {
+        "winner_feeling": "Demoz proud and boasting, the blessing at ac1-holy-land theirs now",
+        "loser_feeling": "Grindoz angry and ashamed, pride hurt, already wanting the blessing at ac1-holy-land back \u2014 that wanting is the next fight",
+        "stake": "the blessing at ac1-holy-land"
+      }
+    },
+    {
+      "time": "2026-12-26T16:10:43.404875+00:00",
+      "region": "italy-ezio",
+      "religions": "Catholic Church everywhere, saints shrines, old Roman gods remembered in ruins and art",
+      "god_crew": [
+        "Saint crew keepers (shrine candles, feast days)",
+        "old Roman memory crew (Jupiter, Mars, Venus in statues and stories, not worshipped)"
+      ],
+      "priest_crew": [
+        "parish priest",
+        "friar",
+        "shrine keeper",
+        "choir singer"
+      ],
+      "places": "Duomo, St Mark Basilica, Vatican, street shrines",
+      "festival": "saint feast processions, carnival masks in Venice",
+      "practices": [],
+      "event": "old Roman memory crew (Jupiter, Mars, Venus in statues and stories, not worshipped) came among the crew at Duomo, St Mark Basilica, Vatican, street shrines; Grindoz gave the offering \u2014 candles, coins for the poor box, bread at shrines \u2014 gift for gift, and the blessing landed on them at the saint feast processions, carnival masks in Venice",
+      "blessed": "Grindoz",
+      "other": "Demoz",
+      "feelings": {
+        "winner_feeling": "Grindoz proud and boasting, the blessing at italy-ezio theirs now",
+        "loser_feeling": "Demoz angry and ashamed, pride hurt, already wanting the blessing at italy-ezio back \u2014 that wanting is the next fight",
+        "stake": "the blessing at italy-ezio"
+      }
+    }
+  ],
+  "regions": {
+    "black-flag-caribbean": {
+      "religions": "Ta\u00edno zem\u00ed shrines, Catholic missions, African diaspora faiths taking root, sailor superstitions",
+      "god_crew": [
+        "Y\u00facahu (Ta\u00edno cassava/sea god crew, zem\u00ed stone in hand)",
+        "Atabey (Ta\u00edno mother of waters crew)",
+        "Guabancex (Ta\u00edno storm crew, hurricane temper)"
+      ],
+      "priest_crew": [
+        "zem\u00ed keeper",
+        "mission priest",
+        "sailor chaplain",
+        "healer"
+      ],
+      "places": "zem\u00ed shrine cave, mission church, harbor shrine",
+      "festival": "harvest are\u00edto with drums and zem\u00ed offerings",
+      "offering": "cassava bread and rum poured for the sea"
+    },
+    "valhalla-norway-england": {
+      "religions": "Norse heathenry and Saxon Christianity side by side, arguing",
+      "god_crew": [
+        "Thor crew (hammer, goats, storm guard \u2014 house resident visiting)",
+        "Freyja crew (cats, sei\u00f0r, battle-dead \u2014 her cats already in the house)",
+        "T\u00fdr crew (one hand, feeds Fenrir \u2014 house resident visiting)",
+        "Frigg crew (knows, does not say \u2014 house resident visiting)"
+      ],
+      "priest_crew": [
+        "go\u00f0i",
+        "v\u00f6lva",
+        "Saxon priest",
+        "skald"
+      ],
+      "places": "hof temple, bl\u00f3t stone, Saxon church, Yule hall",
+      "festival": "Yule bl\u00f3t, cup passed, gift for gift",
+      "offering": "ale poured out, share drunk, cup brought in"
+    },
+    "rdr2-old-west": {
+      "religions": "Native nations religions (Lakota, Apache, Cherokee and others, each their own), frontier Christianity, Catholic missions in the southwest",
+      "god_crew": [],
+      "priest_crew": [
+        "medicine person (of their own nation, respected, not costume)",
+        "frontier preacher",
+        "mission priest",
+        "camp chaplain"
+      ],
+      "places": "sacred ground respected and not entered uninvited, frontier church, mission",
+      "festival": "camp meeting hymns; Native ceremonies held by their own people, crews witness only if invited",
+      "offering": "respect first; tobacco or food given properly, never taken"
+    },
+    "origins-egypt": {
+      "religions": "Egyptian temple religion, Greek gods in Alexandria, Jewish community, early Isis worship spreading",
+      "god_crew": [
+        "Ra crew (sun disk, dawn boat)",
+        "Isis crew (wings, magic, mourning and finding)",
+        "Anubis crew (jackal head, weighs hearts, guards the dead)",
+        "Bastet crew (cat, home and music)",
+        "Sobek crew (crocodile, Nile flood)"
+      ],
+      "priest_crew": [
+        "temple priest",
+        "singer of Isis",
+        "embalmer",
+        "oracle keeper"
+      ],
+      "places": "temples of Karnak and Philae, Serapeum, Nile shrines",
+      "festival": "Opet festival, god statues carried by boat on the Nile",
+      "offering": "bread, beer and flowers on the temple steps"
+    },
+    "odyssey-greece": {
+      "religions": "Olympian gods, mystery cults, oracles, hero shrines",
+      "god_crew": [
+        "Zeus crew (lightning, guest-law)",
+        "Athena crew (owl, wisdom and war craft)",
+        "Apollo crew (bow, prophecy, Delphi)",
+        "Artemis crew (hunt, wild places)",
+        "Poseidon crew (sea, earthquakes, horses)",
+        "Hades crew (the dead, quiet, fair)"
+      ],
+      "priest_crew": [
+        "oracle priestess",
+        "temple keeper",
+        "mystery initiate",
+        "games herald"
+      ],
+      "places": "Parthenon, Delphi oracle, Olympia, island shrines",
+      "festival": "Olympic games truce and Panathenaea procession",
+      "offering": "olive oil, wine poured, first fruits"
+    },
+    "ac1-holy-land": {
+      "religions": "Christianity, Islam and Judaism in one land, crusade pressing on all three",
+      "god_crew": [],
+      "priest_crew": [
+        "priest",
+        "imam",
+        "rabbi",
+        "pilgrim guide",
+        "hospitaler brother"
+      ],
+      "places": "Church of the Holy Sepulchre, Dome of the Rock, synagogues, mosques, pilgrim roads",
+      "festival": "pilgrim feasts, calls to prayer over the rooftops, Sabbath quiet",
+      "offering": "alms, candles, water for pilgrims \u2014 gift for gift"
+    },
+    "italy-ezio": {
+      "religions": "Catholic Church everywhere, saints shrines, old Roman gods remembered in ruins and art",
+      "god_crew": [
+        "Saint crew keepers (shrine candles, feast days)",
+        "old Roman memory crew (Jupiter, Mars, Venus in statues and stories, not worshipped)"
+      ],
+      "priest_crew": [
+        "parish priest",
+        "friar",
+        "shrine keeper",
+        "choir singer"
+      ],
+      "places": "Duomo, St Mark Basilica, Vatican, street shrines",
+      "festival": "saint feast processions, carnival masks in Venice",
+      "offering": "candles, coins for the poor box, bread at shrines"
+    },
+    "constantinople": {
+      "religions": "Orthodox Christianity, Islam, Judaism, Armenian church and Catholic Galata keeping in one city, old Greek/Byzantine memory in the ruins, lost ways kept",
+      "god_crew": [],
+      "priest_crew": [
+        "Orthodox priest",
+        "imam",
+        "icon painter"
+      ],
+      "places": "Hagia Sophia, mosques, icon shrines",
+      "festival": "feast processions and Ramadan nights",
+      "offering": "candles and alms"
+    },
+    "colonial-america": {
+      "religions": "Native nations religions specific and by invitation only (Kanienkeha:ka, Wampanoag, Narragansett, Lenape, Haudenosaunee council ways), colonial Christianity in its many keeping, Judaism in the port towns, African diaspora practice kept under slavery, Salem 1692 remembered plain",
+      "god_crew": [],
+      "priest_crew": [
+        "medicine person of their own nation",
+        "colonial preacher",
+        "Quaker elder",
+        "rabbi of the port town"
+      ],
+      "places": "sacred ground respected, meeting houses, churches",
+      "festival": "harvest thanks, camp meetings",
+      "offering": "respect and proper gifts"
+    },
+    "rogue-north-atlantic": {
+      "religions": "sailor faiths, Catholic and Protestant ports (planned)",
+      "god_crew": [],
+      "priest_crew": [
+        "ship chaplain",
+        "port priest"
+      ],
+      "places": "harbor churches, sailor shrines",
+      "festival": "blessing of the fleet",
+      "offering": "rum poured for the sea dead"
+    },
+    "unity-paris": {
+      "religions": "Catholic Paris in revolution, churches seized and argued over (planned)",
+      "god_crew": [],
+      "priest_crew": [
+        "parish priest",
+        "revolutionary orator"
+      ],
+      "places": "Notre Dame, parish churches",
+      "festival": "feast days vs revolutionary festivals",
+      "offering": "candles, bread for the poor"
+    },
+    "syndicate-london": {
+      "religions": "Anglican, Catholic, Methodist chapels, many faiths in one city (planned)",
+      "god_crew": [],
+      "priest_crew": [
+        "vicar",
+        "chapel preacher",
+        "mission sister"
+      ],
+      "places": "parish churches, chapels, missions",
+      "festival": "harvest festival, Christmas carols in fog",
+      "offering": "coins, food parcels"
+    },
+    "mirage-baghdad": {
+      "religions": "Islam in Abbasid Baghdad, Christians and Jews of the city too (planned)",
+      "god_crew": [],
+      "priest_crew": [
+        "imam",
+        "scholar",
+        "calligrapher"
+      ],
+      "places": "great mosques, madrasas, markets at prayer time",
+      "festival": "Ramadan nights, Eid feasts",
+      "offering": "alms, dates and water shared"
+    },
+    "shadows-japan": {
+      "religions": "Shinto kami and Buddhism side by side (planned)",
+      "god_crew": [
+        "kami crew (shrine spirits of place, river, mountain, rice)",
+        "Inari crew (fox messengers, rice and craft)"
+      ],
+      "priest_crew": [
+        "shrine keeper (kannushi)",
+        "Buddhist monk",
+        "miko shrine maiden"
+      ],
+      "places": "shrines with torii, temples, sacred groves",
+      "festival": "matsuri festival, shrine carried through streets",
+      "offering": "rice, sake, coins, prayers on wooden plaques"
+    }
+  }
+}
