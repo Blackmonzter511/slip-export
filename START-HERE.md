@@ -8,8 +8,8 @@ like. Everything here was run cold from a fresh copy on 2026-12-19.
 network, no accounts. If a command seems to need a package, stop and
 report it; that is a bundle bug, not your mistake.
 
-**Snapshot honesty:** this bundle is a dated snapshot (v6, exported
-2026-12-20) of a living house. Counts below are snapshot numbers —
+**Snapshot honesty:** this bundle is a dated snapshot (v7, exported
+2026-12-27) of a living house. Counts below are snapshot numbers —
 136 small rooms, 258 passageways — and the live house grows weekly,
 so stale counts are normal, not breakage. Newer residents and rooms
 built after the export date are not in here yet.
