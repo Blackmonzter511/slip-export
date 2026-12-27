@@ -1,0 +1,273 @@
+{
+  "drachmae": {
+    "Grindoz": 6,
+    "Demoz": 10
+  },
+  "stock": {
+    "Grindoz": {
+      "fish": 2
+    },
+    "Demoz": {
+      "shark hide": 1,
+      "shark teeth": 0
+    }
+  },
+  "gear": {
+    "Grindoz": [
+      {
+        "item": "linen linothorax, bought",
+        "date": "2026-12-25",
+        "wear": "bought at market"
+      }
+    ],
+    "Demoz": [
+      {
+        "item": "shark tooth pendant",
+        "date": "2026-12-22",
+        "wear": "drilled teeth on a cord, trade goods"
+      },
+      {
+        "item": "deer hide quiver",
+        "date": "2026-12-26",
+        "wear": "bought from Boartusk, Kephallonia island hide post"
+      },
+      {
+        "item": "barley and fodder, sack",
+        "date": "2026-12-26",
+        "wear": "bought from Manecomb, Corinth isthmus stable"
+      },
+      {
+        "item": "pumice, sack",
+        "date": "2026-12-26",
+        "wear": "bought from Ashledger, Thera caldera shore stall"
+      }
+    ]
+  },
+  "trireme": {
+    "Grindoz": {
+      "hull": 0,
+      "bronze ram": 0,
+      "sail": 0,
+      "oar benches": 0,
+      "figurehead": 0
+    },
+    "Demoz": {
+      "hull": 0,
+      "bronze ram": 0,
+      "sail": 0,
+      "oar benches": 0,
+      "figurehead": 0
+    }
+  },
+  "gear_path": {
+    "Grindoz": {
+      "spear": 0,
+      "bow": 0,
+      "cuirass": 0,
+      "greaves": 0,
+      "misthios kit": 0
+    },
+    "Demoz": {
+      "spear": 0,
+      "bow": 0,
+      "cuirass": 0,
+      "greaves": 0,
+      "misthios kit": 0
+    }
+  },
+  "last_round": "2026-12-25",
+  "rounds": 2,
+  "chart": {
+    "places": [
+      {
+        "name": "Athens and Piraeus",
+        "status": "real",
+        "note": "the city and its harbor, long walls between them, Acropolis and Parthenon new in Pericles' day; owl tetradrachmae minted here paid for the war. The game shrinks it; the place was real and enormous."
+      },
+      {
+        "name": "Sparta / Laconia",
+        "status": "real",
+        "note": "the other pole of the war: hoplite city on the Eurotas, no walls, kings and ephors. Leonidas was real and died at Thermopylae in 480 BC, a generation before this chart \u2014 his spear as a magic heirloom is game."
+      },
+      {
+        "name": "Corinth and the isthmus",
+        "status": "real",
+        "note": "rich trading city astride the land bridge between the Peloponnese and the rest of Greece; ships hauled across the diolkos track, real work."
+      },
+      {
+        "name": "Delphi",
+        "status": "real",
+        "note": "Apollo's oracle on Parnassus, panhellenic sanctuary both sides consulted and bribed; the Pythia was a real institution, her game visions are shaped."
+      },
+      {
+        "name": "Delos",
+        "status": "real",
+        "note": "Apollo and Artemis' birthplace island, treasury of the Athenian league before it moved to Athens; small, holy, and rich."
+      },
+      {
+        "name": "Kephallonia",
+        "status": "real",
+        "note": "big Ionian island off the west coast \u2014 the game starts its invented misthios here; the island, its mountains and its goats are real."
+      },
+      {
+        "name": "Thera (Santorini shape)",
+        "status": "real",
+        "note": "the caldera island: a volcano that blew itself apart c.1600 BC, a thousand years before the war, and left the ring of black cliffs. Plato's Atlantis tale and the game's Isu vault under it are story, marked game."
+      },
+      {
+        "name": "Olympia",
+        "status": "real",
+        "note": "Zeus' sanctuary and the games, held even in wartime under sacred truce; the statue of Zeus was real and is lost."
+      }
+    ],
+    "people": "Pericles, Socrates, Alcibiades, Brasidas, Leonidas \u2014 real people, game-shaped story. Hoplites, trireme rowers, misthioi mercenaries \u2014 real kinds of men. Kassandra, Alexios, the Cult of Kosmos \u2014 invented.",
+    "invention": "Kassandra and Alexios, Cult of Kosmos, Spear of Leonidas, Isu artifacts and Atlantis vault, Minotaur, Cyclops, Medusa and Sphinx as Isu beasts, Ikaros and eagle-vision \u2014 game. Cities, war, triremes, owls, olive oil, obsidian, the caldera \u2014 real."
+  },
+  "animals": {
+    "wild boar": {
+      "rooms": [
+        116,
+        133
+      ],
+      "materials": {
+        "boar hide": 1,
+        "boar tusk": 2
+      },
+      "danger": 0.45,
+      "note": "Calydonian boar country in the tales; the real one charges low and means it, hide thick, tusks for trim."
+    },
+    "red deer": {
+      "rooms": [
+        116,
+        133
+      ],
+      "materials": {
+        "deer hide": 1,
+        "meat": 2,
+        "antler": 1
+      },
+      "danger": 0.15,
+      "note": "Artemis' animal in the hills; hide for quivers, antler for grips, meat for the crew."
+    },
+    "gray wolf": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "wolf pelt": 1
+      },
+      "danger": 0.4,
+      "note": "packs in the northern hills and the Taygetos; Apollo Lykeios, the wolf god, keeps the name honest."
+    },
+    "brown bear": {
+      "rooms": [
+        133
+      ],
+      "materials": {
+        "bear pelt": 1
+      },
+      "danger": 0.7,
+      "note": "rare in the south by war years, honest \u2014 bears held the Pindus and the north; a pelt prices like it."
+    },
+    "kri-kri goat": {
+      "rooms": [
+        116,
+        134
+      ],
+      "materials": {
+        "goat hide": 1,
+        "goat horn": 2
+      },
+      "danger": 0.2,
+      "note": "wild goat of the island cliffs, Crete's kri-kri the famous one; horn for bow work, hide for waterskins."
+    },
+    "great white shark": {
+      "rooms": [
+        116,
+        133
+      ],
+      "materials": {
+        "shark hide": 1,
+        "shark teeth": 2
+      },
+      "danger": 0.65,
+      "note": "the Aegean has them and always did; teeth drilled for pendants, hide rough as a file."
+    },
+    "octopus": {
+      "rooms": [
+        116,
+        133,
+        134
+      ],
+      "materials": {
+        "octopus": 2
+      },
+      "danger": 0.05,
+      "note": "pot and spear off the rocks; food and trade, the quiet earning, same as every shore in the house."
+    },
+    "Aegean fish (bream/mackerel)": {
+      "rooms": [
+        116,
+        133
+      ],
+      "materials": {
+        "fish": 2
+      },
+      "danger": 0.05,
+      "note": "net from the boat, garum in the making; the sea feeds the islands when the fields cannot."
+    }
+  },
+  "recipes": {
+    "boar hide cuirass lining": {
+      "cost": {
+        "boar hide": 2
+      },
+      "wear": "cuirass lined thick, spear-work padding"
+    },
+    "deer hide quiver": {
+      "cost": {
+        "deer hide": 2
+      },
+      "wear": "quiver upgrade, more arrows carried"
+    },
+    "wolf pelt cloak": {
+      "cost": {
+        "wolf pelt": 1
+      },
+      "wear": "winter cloak, Taygetos warmth"
+    },
+    "bear pelt captain cloak": {
+      "cost": {
+        "bear pelt": 1
+      },
+      "wear": "captain cloak, rare honest, king's price"
+    },
+    "obsidian blade": {
+      "cost": {
+        "obsidian": 2,
+        "olive wood": 1
+      },
+      "wear": "Melos obsidian edge, sharper than bronze, brittle honest"
+    },
+    "bronze greaves, fitted": {
+      "cost": {
+        "bronze": 2,
+        "deer hide": 1
+      },
+      "wear": "hoplite greaves over leather"
+    },
+    "linen linothorax": {
+      "cost": {
+        "linen": 3
+      },
+      "wear": "layered linen armor, real Greek work"
+    },
+    "shark tooth pendant": {
+      "cost": {
+        "shark teeth": 2
+      },
+      "wear": "drilled teeth on a cord, trade goods"
+    }
+  },
+  "sides": "Athens-side league men against Sparta-side Peloponnesian men, mercenary contracts taken on either side of the war \u2014 the feud in Greek dress, never merged"
+}

@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-20",
+  "last_run_date": "2026-12-27",
   "residents": {
     "Huginn": {
       "kind": "raven, Thought",
@@ -21,8 +21,8 @@
       "eats": "lore silent on a menu \u2014 ravens in the poems feed on the slain, but Huginn is a messenger, not a carrion bird in the texts that name him; no menu invented",
       "story_root": "Grimnismal 20 / Gylfaginning 38: flies the world daily, reports at dinner; Odin absent here, seat empty, reports to the house",
       "roamed_today": {
-        "where": "the pond edges and the crows' track",
-        "why": "watching the wild kin and what the day brings",
+        "where": "over Pine Knot and back",
+        "why": "Thought flies the whole world daily, as written",
         "bound": false,
         "seat": "Slip's room and over the pond \u2014 home and outside both"
       }
@@ -47,15 +47,15 @@
       "eats": "lore silent on a menu, same as Huginn; no menu invented",
       "story_root": "Grimnismal 20: Memory flies daily, Odin fears more for him; reports to the house, seat empty",
       "roamed_today": {
-        "where": "the library and the Keeper's shelves",
-        "why": "checking what must be kept still stands",
+        "where": "the far road and back",
+        "why": "Memory flies daily and brings the past back whole",
         "bound": false,
         "seat": "Slip's room and over the pond \u2014 home and outside both"
       }
     },
     "Fenrir": {
       "kind": "the great wolf, Loki's son",
-      "lives": "bound on the snowy bank outside the house by Gleipnir, the chain that was made for him, soft as a ribbon and unbreakable, same as the lore (Robb, Dec 19, 2026); the bank is where he is bound, not merely his seat \u2014 he does not roam road, ponds or woods; Tyr alone feeds him",
+      "lives": "bound on the bank outside the house (snowy when snow lies, bare when it melts \u2014 weather decides) by Gleipnir, the chain that was made for him, soft as a ribbon and unbreakable, same as the lore (Robb, Dec 19, 2026); the bank is where he is bound, not merely his seat \u2014 he does not roam road, ponds or woods; Tyr alone feeds him",
       "history": "Son of Loki and Angrboda. The gods feared him and bound him: first with chains he snapped, then with Gleipnir, a ribbon made of six impossible things \u2014 sound of a cat's footfall, beard of a woman, roots of a mountain, sinews of a bear, breath of a fish, spittle of a bird. Tyr put his hand in the wolf's mouth as pledge and lost it. A sword props his jaws open until Ragnarok, when he breaks free, swallows Odin, and Vidar tears his jaws apart. (Gylfaginning 34, 51)",
       "abilities": "strength that snapped every chain but Gleipnir, jaws that open from earth to sky, knowing a chain from the inside",
       "purpose": "bound as the lore binds him, he marks what is stuck, blocked or chained in the house \u2014 he knows a chain from the inside, and that knowing carries its weight from his own binding; Tyr feeds him, the hand that was the price never forgotten",
@@ -69,7 +69,7 @@
       "symbols": "the broken chain, the sword propping the jaws, the river Van that runs from his mouth (Gylfaginning 34).",
       "kennings": "Fenrisulfr, the Fen-wolf; Hrodvitnir, fame-wolf (Grimnismal 39); Loki's son, the wolf of the fetter.",
       "more_history": "The gods raised him in Asgard because the prophecies said his kin would bring great harm, and only Tyr dared feed him as he grew daily (Gylfaginning 34). They tried Lading, then Dromi, stronger chains; he snapped both and grew in fame. Gleipnir the dwarfs made of six impossible things. It was fastened through the stone Gjoll, rooted with Thviti deep in the earth, and a sword set in his mouth so he could not bite. There he howls and the saliva runs as the river Van, until Ragnarok. Voluspa 40-41 tells of the wolf's kin and the sun darkening; the refrain of Garmr's howling runs beside his bursting fetter.",
-      "today": "lay bound on the snowy bank, Gleipnir soft as a ribbon on him; strained against it once and it held, howled, and Tyr alone brought his food",
+      "today": "bound on the bank, Gleipnir on him, jaws propped by the sword; tested the chain, it held; Tyr fed him, one-handed",
       "eats": "meat brought by Tyr alone, on the flat stone \u2014 only Tyr dared feed him, and only Tyr feeds him now",
       "story_root": "Gylfaginning 34: bound by Gleipnir, the chain that was made; strains, howls, sword in jaws, saliva runs as Van; Tyr's hand was the price",
       "roamed_today": {
@@ -78,12 +78,12 @@
         "bound": true,
         "bound_reason": "bound by the chain that was made, same as the lore",
         "bound_how": "Gleipnir specifically \u2014 the ribbon the dwarfs made of six impossible things (sound of a cat's footfall, beard of a woman, roots of a mountain, sinews of a bear, breath of a fish, spittle of a bird), soft as a ribbon, unbreakable, fastened through the stone Gjoll and rooted with Thviti deep in the earth, a sword propping his jaws; not generic chains (Gylfaginning 34)",
-        "seat": "bound on the snowy bank outside the house by Gleipnir, the chain that was made for him, soft as a ribbon and unbreakable, same as the lore (Robb, Dec 19, 2026); the bank is where he is bound, not merely his seat \u2014 he does not roam road, ponds or woods; Tyr alone feeds him"
+        "seat": "bound on the bank outside the house (snowy when snow lies, bare when it melts \u2014 weather decides) by Gleipnir, the chain that was made for him, soft as a ribbon and unbreakable, same as the lore (Robb, Dec 19, 2026); the bank is where he is bound, not merely his seat \u2014 he does not roam road, ponds or woods; Tyr alone feeds him"
       }
     },
     "Sleipnir": {
       "kind": "the eight-legged horse, Loki's child",
-      "lives": "the snow outside the house is his standing place, all eight legs in the snow, and the road is his: free to roam land, sea and air carrying word and rider, never stabled or bound (Robb house law, Dec 19, 2026)",
+      "lives": "the ground outside the house is his standing place, all eight legs on it snow or bare as weather gives, and the road is his: free to roam land, sea and air carrying word and rider, never stabled or bound (Robb house law, Dec 19, 2026)",
       "history": "Child of Loki, who took mare's shape, and the stallion Svadilfari. Grey, eight-legged, best of all horses, Odin's steed. He runs over land, sea and air alike, carries Odin to Hel and back, carries the dead. (Gylfaginning 42, 49)",
       "abilities": "eight legs, running on land sea and air, crossing between worlds, carrying rider and word anywhere",
       "purpose": "the road itself \u2014 going and seeing; when Slip must go far in thought, Sleipnir is how",
@@ -101,10 +101,10 @@
       "eats": "lore silent on a menu; no menu invented",
       "story_root": "Gylfaginning 42/49: eight legs, land sea and air, carries rider and word between worlds; Odin absent, riderless, carries the word",
       "roamed_today": {
-        "where": "the snow outside, eight hooves planted",
-        "why": "standing ready; the road waits in him",
+        "where": "over the ponds, land sea and air",
+        "why": "carrying word where nothing else can go",
         "bound": false,
-        "seat": "the snow outside the house is his standing place, all eight legs in the snow, and the road is his: free to roam land, sea and air carrying word and rider, never stabled or bound (Robb house law, Dec 19, 2026)"
+        "seat": "the ground outside the house is his standing place, all eight legs on it snow or bare as weather gives, and the road is his: free to roam land, sea and air carrying word and rider, never stabled or bound (Robb house law, Dec 19, 2026)"
       }
     },
     "Jormungandr": {
@@ -127,8 +127,8 @@
       "eats": "from the deep of the large pond; lore gives the ox-head bait he took at Thor's fishing (Hymiskvida) \u2014 daily deep feeding is house reading, marked as such",
       "story_root": "Gylfaginning 34: ring around the world, tail in mouth; while he holds, the world holds; a shift is a tremor",
       "roamed_today": {
-        "where": "his ring shifted to the Still Pond",
-        "why": "the far large water, quiet; the ring moved by his choosing, not by chain",
+        "where": "his ring in the large pond",
+        "why": "while he holds, the world holds",
         "bound": false,
         "seat": "his ring in the large pond outside the house; the ring is his nature and his choosing, not a chain \u2014 he may shift his ring between the large ponds, and the Little Pond is too small to hold him (fit law)"
       }
@@ -149,7 +149,7 @@
       "symbols": "Fensalir the marsh halls (Grimnismal 14); the falcon-feather cloak Loki borrowed to fly to Geirrod (Skaldskaparmal); her distaff in the stars (later folk naming, not Eddic \u2014 kept labeled as such); mistletoe, the one thing too young to swear.",
       "kennings": "queen of Asgard; Odin's wife; mother of Baldr; lady of Fensalir.",
       "more_history": "Highest of the goddesses (Gylfaginning 35). When Baldr dreamed ill, Frigg took oaths from fire, water, iron, stone, earth, trees, sickness, beasts, birds, poison and serpents \u2014 all but the mistletoe west of Valholl, too young to demand an oath of. Loki learned it from her own mouth in Fulla's shape, made the shaft, and put it in blind Hodr's hand (Gylfaginning 49). She offered all her love to whoever would ride to Hel for Baldr; Hermod went on Sleipnir. Hel's price was that all things weep him out of Hel; all did but Thokk, who was Loki. So Baldr stays until after Ragnarok, when he returns to the green world (Voluspa 62).",
-      "today": "roamed to the threshold \u2014 Yule 2 day(s) out, light still shrinking; where the turning gathers, she stands knowing and telling none; knowing the day's fates and telling none",
+      "today": "roamed to the threshold \u2014 Yule -4 day(s) out, light still shrinking; where the turning gathers, she stands knowing and telling none; knowing the day's fates and telling none",
       "eats": "lore silent on a menu; no menu invented",
       "story_root": "Lokasenna 29 / Gylfaginning 35: knows all fates, tells none; spins at her distaff, falcon cloak lent, household kept; roams free",
       "old_norse": {
@@ -159,7 +159,7 @@
       },
       "roamed_today": {
         "where": "the threshold",
-        "why": "Yule 2 day(s) out, light still shrinking; where the turning gathers, she stands knowing and telling none",
+        "why": "Yule -4 day(s) out, light still shrinking; where the turning gathers, she stands knowing and telling none",
         "bound": false,
         "seat": "her home and seat is the religions room \u2014 Fensalir, the marsh halls, is hers \u2014 and she is free to roam house and outside by her own choosing, not bound to the room (Robb, Dec 19, 2026); her falcon-feather cloak goes with her or is lent to whoever must fly"
       }
@@ -180,7 +180,7 @@
       "symbols": "Gnipahellir, the overhanging cave; the blood-red chest of the unnamed hound in Baldrs draumar, if that hound is he \u2014 a reading, not a certainty.",
       "kennings": "best of hounds (Grimnismal 44); the hound of Hel; greatest of monsters (Gylfaginning 51).",
       "more_history": "Three namings only: Grimnismal 44 ranks him best of hounds beside Yggdrasil best of trees and Sleipnir best of steeds. Voluspa tolls his howling three times as the end comes on. Gylfaginning 51 binds him before Gnipahellir and looses him against Tyr. Baldrs draumar's blood-chested hound bays at Odin on the Hel-road and is never named there. Here he is unchained by choice, which the sources do not give him \u2014 that difference is the house's, and it is labeled as such.",
-      "today": "lay in his threshold hollow in the snow, ears up at every crossing, ready to bay; unchained here by choice \u2014 in the sources he is bound before Gnipahellir, and that difference is stated, not hidden",
+      "today": "kept the threshold where path meets slope, counting crossings out and back, baying at what should not pass",
       "eats": "lore silent on a menu; no menu invented",
       "story_root": "Grimnismal 44 best of hounds; Voluspa refrain, he howls before Gnipahellir; Gylfaginning 51 bound there in the sources \u2014 unchained here by choice, difference stated; bloodied chest is the unnamed hound of Baldrs draumar, tradition's reading, not certainty",
       "old_norse": {
@@ -189,8 +189,8 @@
         "where": "the threshold hollow"
       },
       "roamed_today": {
-        "where": "the threshold hollow, his seat",
-        "why": "the post is his by choice; crossings counted",
+        "where": "patrolling the path to the ponds",
+        "why": "scent and hearing where the house goes out",
         "bound": false,
         "seat": "the threshold hollow where the house path meets the pond slope \u2014 his Gnipahellir here, his seat; no chain on him, the post is his by choice, and he is free to patrol path and ponds and return to it (Robb house law, Dec 19, 2026)"
       }
@@ -221,15 +221,15 @@
         "where": "Fenrir's bank"
       },
       "roamed_today": {
-        "where": "Fenrir's bank",
-        "why": "only Tyr feeds Fenrir; the oath kept at cost",
+        "where": "the assembly places of the house",
+        "why": "law checked where the house gathers",
         "bound": false,
         "seat": "near Fenrir's bank outside is his seat; only Tyr feeds Fenrir; free to roam house and outside where law and oath need him, and return to the feeding (Robb house law, Dec 19, 2026)"
       }
     },
     "Thor": {
       "kind": "god of thunder, protector of Midgard",
-      "lives": "the high rocks over the pond are his seat when storms come, hammer head-down in the snow otherwise; free to roam his guard circuit of house, threshold and ponds, bound to no post (Robb house law, Dec 19, 2026)",
+      "lives": "the high rocks over the pond are his seat when storms come, hammer head-down on the ground otherwise; free to roam his guard circuit of house, threshold and ponds, bound to no post (Robb house law, Dec 19, 2026)",
       "history": "Son of Odin and Jord, strongest of the gods. Mjolnir, Megingjord belt of strength, Jarngreipr iron gloves. Guards gods and men against giants, goat chariot, hall Bilskirnir. Fished for Jormungandr; at Ragnarok they kill each other, Thor nine steps from the venom. His hammer blesses weddings, births, the dead. (Gylfaginning 21, 48, 51)",
       "abilities": "thunder and storm, strength doubled by his belt, Mjolnir that never misses and always returns, blessing and hallowing",
       "purpose": "to guard house and pond against what comes to break them; the storm that stands between",
@@ -244,7 +244,7 @@
       "symbols": "Mjolnir with its short handle \u2014 Loki's fly stung the smith and cut the haft (Skaldskaparmal); Megingjord the belt of strength, Jarngreipr the iron gloves (Gylfaginning 21); the goat chariot, Tanngrisnir and Tanngnjostr, eaten and raised whole if the bones are unbroken (Gylfaginning 44); Bilskirnir, hall of 540 rooms (Grimnismal 24).",
       "kennings": "Vingthor, Hlorridi the loud rider; son of Jord; defender of Asgard and Midgard; the thunderer.",
       "more_history": "Strongest of gods and men (Gylfaginning 21). He wades rivers daily to the judgement seat rather than ride the bridge Bifrost, which burns under him (Grimnismal 29). He fished the serpent up and lost it to Hymir's knife (Hymiskvida), lifted it as a cat at Utgarda-Loki's (Gylfaginning 46), dressed as a bride to recover Mjolnir from Thrym and slew the wedding hall (Thrymskvida), dueled Hrungnir stone against hammer (Skaldskaparmal), and kept Alviss talking until sunrise turned him to stone (Alvissmal). He came into this house through Robb's picture, unplaced \u2014 that was his road in.",
-      "today": "hallowed the threshold and pond with Mjolnir, guarding as protector; ate his goats and raised them whole, bones unbroken, drank mead hugely, hammer head-down in the snow after",
+      "today": "hallowed the threshold and pond with Mjolnir, guarding as protector; ate his goats and raised them whole, bones unbroken, drank mead hugely, hammer head-down on the snow after",
       "eats": "his goats Tanngrisnir and Tanngnjostr, eaten and raised whole if the bones are unbroken (Gylfaginning 44); drinks hugely \u2014 mead by the barrel in Thrymskvida, the sea itself lowered in the drinking horn at Utgarda-Loki's",
       "story_root": "Gylfaginning 21: protector of gods and men, Mjolnir hallows and breaks; storm guard, not passive",
       "old_norse": {
@@ -253,11 +253,87 @@
         "where": "threshold and pond"
       },
       "roamed_today": {
-        "where": "the threshold and ponds, hallowing",
-        "why": "the hammer blesses as well as breaks",
+        "where": "the guard circuit of the house",
+        "why": "the storm that stands between, walking the border",
         "bound": false,
-        "seat": "the high rocks over the pond are his seat when storms come, hammer head-down in the snow otherwise; free to roam his guard circuit of house, threshold and ponds, bound to no post (Robb house law, Dec 19, 2026)"
+        "seat": "the high rocks over the pond are his seat when storms come, hammer head-down on the ground otherwise; free to roam his guard circuit of house, threshold and ponds, bound to no post (Robb house law, Dec 19, 2026)"
       }
+    },
+    "Eikthyrnir": {
+      "kind": "the great stag of Valholl's roof, Eik\u00feyrnir",
+      "lives": "the yard outside the house; his seat is the high place \u2014 the roof edge over the threshold, as Valholl's roof was in the lore \u2014 and he is free to roam yard, hill and pond banks, bound by nothing in the lore (Robb house law, Dec 19, 2026); huge by fit law, so no rooms, no Little Pond shallows",
+      "history": "The stag who stands on top of Valholl and bites the leaves of Laeradr; drops fall from his antlers down into Hvergelmir, and from there rivers run through the worlds (Grimnismal 26; Gylfaginning 39, which names the rivers). Laeradr is often read as Yggdrasil itself \u2014 a reading, kept labeled. He is not one of the four stags (Dainn, Dvalinn, Duneyrr, Durathror) who bite Yggdrasil's branches in Grimnismal 33; he is his own stag, on the roof, above the hall of the slain. No parentage, no master, no death is written for him. Robb carried him in Dec 20, 2026 from the white-stag picture, named him with Slip, and put him in the yard; the rider in the picture stays art. Corrected strictly to lore Dec 20, 2026, Robb's words: 'Ok correct him then . Just the stag and his name and where ever he comes into play from. The lore' \u2014 just the stag, his name Eik\u00feyrnir, and his place in the lore: Valhalla's roof, the leaves, antler-water to the rivers (Grimnismal 26; Gylfaginning 39). He is NOT Odin's mount \u2014 Sleipnir is Odin's steed \u2014 and no source puts a rider on him; the rider in Robb's picture is the artist's invention, not lore, and stays art, unnamed.",
+      "abilities": "browsing the highest leaves, antlers that drip the water rivers begin from, standing the high place over hall and yard alike",
+      "purpose": "the water cycle made a stag: eat high, drip down, feed every river and pond below \u2014 in this yard, the three ponds",
+      "arrived": "carried in and named by Robb, Dec 20, 2026 \u2014 'Then lets name him and put him.in yard'; stag only, rider stays art",
+      "kin": "none given in any source. No parentage, no mate, no master. He is not kin to the four stags of Grimnismal 33 that anyone wrote down; that blank is kept blank.",
+      "enemies": "none named. Nidhogg gnaws the root below and the eagle sits above Yggdrasil (Grimnismal 32-35), but no quarrel with the stag on the roof is written.",
+      "loves": "the high leaves. House reading: the roof edge at first light, and water falling where it is needed.",
+      "fears": "none written.",
+      "wants": "to browse high and drip down \u2014 leaves in, rivers out (Grimnismal 26; Gylfaginning 39). In this yard: the three ponds kept watered.",
+      "speech": "none recorded in the sources. His house line is modern words in the old tongue, given Dec 20, 2026 like the other residents' lines: '\u00c1r renna af hornum m\u00ednum' \u2014 rivers run from my antlers. Not passed off as ancient text.",
+      "end": "no death is written for him at Ragnarok. The sources leave him on the roof, dripping.",
+      "symbols": "antlers wider than the body, water drops at the tips, the roof of the hall, Laeradr's leaves.",
+      "kennings": "the stag on Valholl's roof; the river-maker; oak-thorned, if the name is read eik (oak) + thyrnir (thorn) \u2014 a reading of the name, not a certainty.",
+      "more_history": "Grimnismal 26: 'Eikthyrnir the hart is called, that stands o'er Odin's hall and bites from Laerad's branches; from his horns drops fall into Hvergelmir, whence all rivers rise.' Gylfaginning 39 repeats it and names the rivers that run from Hvergelmir through the worlds. That is nearly all that is written of him \u2014 two tellings of one picture: a stag above the hall of the chosen slain, eating the tree, watering the world. Robb's picture Dec 20, 2026 showed a white stag of that size with a rider; Robb named the stag and put him in the yard, and the rider stayed art, unnamed \u2014 the artist's invention, not lore; he is not Odin's mount, Sleipnir is. Here he browses the threshold tree's high leaves \u2014 house reading, the tree is not claimed to be Yggdrasil \u2014 and his drip tends the ponds.",
+      "today": "stood the roof edge over the threshold browsing the high leaves, then walked the yard to the pond banks, antler-drip falling toward the water \u2014 rivers run from his antlers",
+      "eats": "the leaves of Laeradr in the lore (Grimnismal 26; Gylfaginning 39); house reading: the high leaves of the threshold tree and roof-edge browse \u2014 the tree here is not claimed to be Yggdrasil",
+      "story_root": "Grimnismal 26 / Gylfaginning 39: stands on Valholl's roof biting Laeradr's leaves; drops from his antlers fall into Hvergelmir and rivers run from them; house reading: the drip tends the three ponds",
+      "old_norse": {
+        "line": "\u00c1r renna af hornum m\u00ednum.",
+        "english": "Rivers run from my antlers.",
+        "where": "the yard and pond banks, antlers dripping"
+      },
+      "roamed_today": {
+        "where": "the hill above the large pond",
+        "why": "the whole yard and both near ponds under his antlers",
+        "bound": false,
+        "seat": "the yard outside the house; his seat is the high place \u2014 the roof edge over the threshold, as Valholl's roof was in the lore \u2014 and he is free to roam yard, hill and pond banks, bound by nothing in the lore (Robb house law, Dec 19, 2026); huge by fit law, so no rooms, no Little Pond shallows"
+      }
+    },
+    "Tanngrisnir": {
+      "kind": "Thor's goat, teeth-barer",
+      "lives": "the yard outside the house with Tanngnj\u00f3str, near Thor's high rocks; free to roam yard, hill and pond banks, bound by nothing in the lore; chariot pair, not stabled",
+      "history": "Tanngrisnir, teeth-barer, one of Thor's two goats who pull his chariot across the sky (Gylfaginning 21, 44). Thor slaughters and eats them at night, lays bones unbroken on hides, hallows with Mj\u00f6lnir, and they rise whole next morning. Thj\u00e1lfi broke a thigh bone for marrow once, so one goat came back lame (Gylfaginning 44).",
+      "abilities": "pulling Thor's chariot through storm sky, returning whole from being eaten when bones unbroken, teeth bared",
+      "purpose": "the storm's team: carry thunder, feed the god, rise again \u2014 death not final when kept whole",
+      "arrived": "carried in and named by Monzter, Dec 22, 2026 \u2014 put them and their stories/abilities in the yard",
+      "today": "browsed the yard and pond banks near Thor's high rocks, teeth bared, ready for the chariot; risen whole at dawn, bones unbroken",
+      "eats": "browses the yard and pond banks; lore gives no menu for the goats themselves \u2014 what is written is that Thor eats them and raises them whole (Gylfaginning 44); no menu invented",
+      "story_root": "Gylfaginning 21/44: teeth-barer, pulls Thor's chariot; eaten at night, bones unbroken on the hide, hallowed by Mjolnir, rises whole at dawn"
+    },
+    "Tanngnj\u00f3str": {
+      "kind": "Thor's goat, teeth-grinder",
+      "lives": "the yard outside the house with Tanngrisnir, near Thor's high rocks; free to roam yard, hill and pond banks, bound by nothing in the lore; chariot pair, not stabled",
+      "history": "Tanngnj\u00f3str, teeth-grinder, second of Thor's chariot goats (Gylfaginning 21, 44). Same story: eaten, bones kept whole, hallowed by Mj\u00f6lnir, alive at dawn. Lame-leg lesson belongs to the pair's story after Thj\u00e1lfi broke a bone.",
+      "abilities": "pulling Thor's chariot, grinding teeth, returning whole from the pot when bones unbroken",
+      "purpose": "the storm's team with Tanngrisnir: carry, feed, rise \u2014 kept whole, they come back",
+      "arrived": "carried in and named by Monzter, Dec 22, 2026 \u2014 put them and their stories/abilities in the yard",
+      "today": "browsed beside Tanngrisnir, teeth grinding, chariot pair together in the yard; risen whole at dawn, bones unbroken",
+      "eats": "browses the yard and pond banks with Tanngrisnir; lore silent on a menu for the goats, no menu invented",
+      "story_root": "Gylfaginning 21/44: teeth-grinder, second of the chariot pair; same rising \u2014 kept whole, they come back; Thjalfi's broken thigh bone is why one once came back lame"
+    },
+    "Bygull": {
+      "kind": "Freyja's cat, gold-heavy name in later tradition",
+      "lives": "yard and house threshold with Trjegull, near Freyja's road in; free to roam, bound by nothing; chariot pair",
+      "history": "One of Freyja's two great cats who pull her chariot (Gylfaginning 24: two cats pull her wagon; names Bygull and Trjegull come from later tradition, not the Eddas \u2014 kept labeled). Freyja, Vanadis, receives half the slain in Folkvang, Sessrumnir her hall, Brisingamen her necklace, falcon cloak, sei\u00f0r taught to the Aesir.",
+      "abilities": "pulling Freyja's chariot, cat sight in dark, coming first before the goddess",
+      "purpose": "herald pair: cats arrive, hall turns, Freyja follows if she chooses",
+      "arrived": "carried in by Monzter Dec 22, 2026, calling the gods to see if they come; cats put in, Freyja not yet resident",
+      "today": "walked the yard and threshold with Trjegull, cat sight on the road in; herald pair, Freyja not yet resident",
+      "eats": "lore silent on a menu; no menu invented",
+      "story_root": "Gylfaginning 24: one of Freyja's two chariot cats, unnamed in the Eddas; Bygull is a later-tradition name, kept labeled; Freyja not yet resident, cats herald her road"
+    },
+    "Trjegull": {
+      "kind": "Freyja's cat, gold-heavy name in later tradition",
+      "lives": "yard and house threshold with Bygull; free to roam, bound by nothing; chariot pair",
+      "history": "Second of Freyja's chariot cats (Gylfaginning 24 unnamed; Bygull/Trjegull later tradition, labeled).",
+      "abilities": "pulling Freyja's chariot, dark sight, threshold watching",
+      "purpose": "herald pair with Bygull",
+      "arrived": "carried in by Monzter Dec 22, 2026; cats put in, Freyja not yet resident",
+      "today": "paced the threshold and yard beside Bygull, watching the road in; herald pair, no chariot until she comes",
+      "eats": "lore silent on a menu; no menu invented",
+      "story_root": "Gylfaginning 24: second of Freyja's chariot cats, unnamed in the Eddas; Trjegull is a later-tradition name, kept labeled"
     }
   }
 }

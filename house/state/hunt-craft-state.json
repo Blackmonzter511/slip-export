@@ -1,0 +1,264 @@
+{
+  "stock": {
+    "Grindoz": {
+      "ocelot pelt": 0,
+      "turtle shell": 0
+    },
+    "Demoz": {
+      "gator hide": 1,
+      "gator teeth": 0,
+      "macaw feathers": 0
+    }
+  },
+  "gear": {
+    "Grindoz": [
+      {
+        "item": "ocelot sash",
+        "date": "2026-12-22",
+        "wear": "officer sash"
+      },
+      {
+        "item": "turtle shell buckler",
+        "date": "2026-12-25",
+        "wear": "small shield, salvage shell"
+      }
+    ],
+    "Demoz": [
+      {
+        "item": "gator tooth trim",
+        "date": "2026-12-20",
+        "wear": "headwear trim"
+      },
+      {
+        "item": "macaw feather plume",
+        "date": "2026-12-25",
+        "wear": "headwear plume, rank shown"
+      }
+    ]
+  },
+  "last_round": "2026-12-25",
+  "rounds": 3,
+  "animals": {
+    "bull shark": {
+      "rooms": [
+        133,
+        127
+      ],
+      "materials": {
+        "shark teeth": 2,
+        "shark hide": 1,
+        "shark bone": 1
+      },
+      "note": "bank edge and mangrove mouth at dusk; blood draws them, harpoon work from a small boat, teeth and rough hide the take. Dangerous, named so."
+    },
+    "tiger shark": {
+      "rooms": [
+        133,
+        116
+      ],
+      "materials": {
+        "shark teeth": 3,
+        "shark hide": 1,
+        "shark bone": 2
+      },
+      "note": "deep bank water off the cove; the game harpoons them, history feared them. Bigger take, worse odds."
+    },
+    "humpback whale": {
+      "rooms": [
+        108
+      ],
+      "materials": {
+        "whale bone": 3,
+        "whale oil": 2
+      },
+      "note": "deep water off the Windward Passage, charted in 108, hunted from the sea rooms. Historically hunted for oil and bone \u2014 marked historical. In the house mostly watched; a harpoon hunt is rare and usually the whale sounds and is gone."
+    },
+    "howler monkey": {
+      "rooms": [
+        128
+      ],
+      "materials": {
+        "monkey pelt": 1
+      },
+      "note": "canopy troops at Tulum; the whole troop screams the alarm, so most hunts come home empty-handed and deafened. Game has them; real howlers own that jungle."
+    },
+    "green iguana": {
+      "rooms": [
+        116,
+        133,
+        128
+      ],
+      "materials": {
+        "iguana skin": 1
+      },
+      "note": "sunning on shore rocks and cove posts; slow, armored, tail like a whip. Skin makes tough gloves and boots."
+    },
+    "jaguar": {
+      "rooms": [
+        128
+      ],
+      "materials": {
+        "jaguar pelt": 1,
+        "big cat teeth": 2
+      },
+      "note": "the rainforest cat \u2014 NOT cheetah. Cheetahs are Africa and Asia; the Caribbean and Yucatan have jaguar and ocelot, and the game knows it. A jaguar pelt is a captain's cloak and everybody knows whose."
+    },
+    "ocelot": {
+      "rooms": [
+        128,
+        127
+      ],
+      "materials": {
+        "ocelot pelt": 1
+      },
+      "note": "smaller spotted cat, night hunter at the swamp edge. Sash and trim work."
+    },
+    "white-tailed deer": {
+      "rooms": [
+        116,
+        128
+      ],
+      "materials": {
+        "deer hide": 2,
+        "deer bone": 1
+      },
+      "note": "island and jungle edge; hide is the workhorse leather of every coat in the house."
+    },
+    "american alligator": {
+      "rooms": [
+        127
+      ],
+      "materials": {
+        "gator hide": 1,
+        "gator teeth": 2
+      },
+      "note": "Florida black water; hide like armor plate, teeth for trim. Stillness or scars."
+    },
+    "scarlet macaw": {
+      "rooms": [
+        128,
+        116
+      ],
+      "materials": {
+        "macaw feathers": 3
+      },
+      "note": "feathers taken molted and traded more than hunted \u2014 plume work for headwear. Loud enough to warn the whole jungle."
+    },
+    "sea turtle": {
+      "rooms": [
+        116,
+        133
+      ],
+      "materials": {
+        "turtle shell": 1
+      },
+      "note": "shallows and cove; historically taken for shell and meat, marked historical. House crews take shed shell and salvage first; a live take is rare."
+    }
+  },
+  "recipes": {
+    "jaguar pelt cloak": {
+      "cost": {
+        "jaguar pelt": 1
+      },
+      "wear": "captain, rank trim"
+    },
+    "ocelot sash": {
+      "cost": {
+        "ocelot pelt": 1
+      },
+      "wear": "officer sash"
+    },
+    "shark-tooth necklace": {
+      "cost": {
+        "shark teeth": 2
+      },
+      "wear": "crew trim, fear worn plain"
+    },
+    "shark hide coat": {
+      "cost": {
+        "shark hide": 2,
+        "deer hide": 1
+      },
+      "wear": "boarding coat, rough as sandpaper"
+    },
+    "iguana skin gloves": {
+      "cost": {
+        "iguana skin": 2
+      },
+      "wear": "grapple and rigging gloves"
+    },
+    "iguana skin boots": {
+      "cost": {
+        "iguana skin": 3
+      },
+      "wear": "shore boots"
+    },
+    "deer hide coat": {
+      "cost": {
+        "deer hide": 3
+      },
+      "wear": "crew coat, the standard"
+    },
+    "deer bone buttons": {
+      "cost": {
+        "deer bone": 1
+      },
+      "wear": "coat buttons, carved"
+    },
+    "whale bone comb": {
+      "cost": {
+        "whale bone": 1
+      },
+      "wear": "carved comb, trade goods"
+    },
+    "whale bone stays": {
+      "cost": {
+        "whale bone": 2
+      },
+      "wear": "sail and coat stiffening"
+    },
+    "lantern oil refill": {
+      "cost": {
+        "whale oil": 1
+      },
+      "wear": "feeds war-supply lantern oil"
+    },
+    "monkey pelt cap": {
+      "cost": {
+        "monkey pelt": 2
+      },
+      "wear": "fitted headwear, jungle cap"
+    },
+    "macaw feather plume": {
+      "cost": {
+        "macaw feathers": 3
+      },
+      "wear": "headwear plume, rank shown"
+    },
+    "gator hide vest": {
+      "cost": {
+        "gator hide": 1,
+        "deer hide": 1
+      },
+      "wear": "armor vest"
+    },
+    "gator tooth trim": {
+      "cost": {
+        "gator teeth": 2
+      },
+      "wear": "headwear trim"
+    },
+    "turtle shell buckler": {
+      "cost": {
+        "turtle shell": 1
+      },
+      "wear": "small shield, salvage shell"
+    },
+    "big cat tooth pendant": {
+      "cost": {
+        "big cat teeth": 1
+      },
+      "wear": "captain pendant"
+    }
+  }
+}

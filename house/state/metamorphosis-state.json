@@ -1,20 +1,22 @@
 {
- "runs": 5,
+ "runs": 7,
  "stage": {
   "fireflies": 2,
   "velveteen rabbit": 2,
   "cricket": 1,
-  "bookworm": 1,
+  "bookworm": 2,
   "swamp boss": 2,
   "slip-patch fused boss": 1,
   "house crawler": 2,
   "wall creeper": 2,
   "cyber tiny dancer": 1,
   "Patch": 2,
-  "swamp riser": 1,
-  "moon-shell grazer": 1,
-  "moth": 1,
-  "cyber-bio hardcore": 1
+  "swamp riser": 2,
+  "moon-shell grazer": 2,
+  "moth": 2,
+  "cyber-bio hardcore": 1,
+  "spider": 2,
+  "tardigrades": 1
  },
  "shed": [
   {
@@ -156,6 +158,69 @@
    "became": "cyber and bio arguing",
    "run": 5,
    "time": "2026-12-19T13:52:42.661179+00:00"
+  },
+  {
+   "creature": "moth",
+   "shed": "pupa in a silk mat, still, rearranging",
+   "became": "adult moth, wings dusted, drawn to dark not light",
+   "run": 6,
+   "time": "2026-12-22T06:21:26.860107+00:00"
+  },
+  {
+   "creature": "spider",
+   "shed": "spiderling, ballooning on silk",
+   "became": "molt, legs longer, web bigger",
+   "run": 6,
+   "time": "2026-12-22T06:21:26.860142+00:00"
+  },
+  {
+   "creature": "bookworm",
+   "shed": "molt, shed skin left as bookmark",
+   "became": "adult, margin-writer, teaches the shelves",
+   "run": 6,
+   "time": "2026-12-22T06:21:26.860148+00:00"
+  },
+  {
+   "creature": "tardigrades",
+   "shed": "active, eight legs walking",
+   "became": "tun, dried to almost nothing, waiting years",
+   "run": 6,
+   "time": "2026-12-22T06:21:26.860152+00:00"
+  },
+  {
+   "creature": "swamp riser",
+   "shed": "rising, one eye breaking surface",
+   "became": "risen, patient hunter of vibration",
+   "run": 6,
+   "time": "2026-12-22T06:21:26.860159+00:00"
+  },
+  {
+   "creature": "wall creeper",
+   "shed": "adult skin, outgrown",
+   "became": "wall sovereign, never touches ground",
+   "run": 6,
+   "time": "2026-12-22T06:21:26.860176+00:00"
+  },
+  {
+   "creature": "moon-shell grazer",
+   "shed": "shell hardening, moon-sense waking",
+   "became": "huge grazer, second moon walking",
+   "run": 6,
+   "time": "2026-12-22T06:21:26.860195+00:00"
+  },
+  {
+   "creature": "spider",
+   "shed": "molt, legs longer, web bigger",
+   "became": "adult, corner sovereign",
+   "run": 7,
+   "time": "2026-12-25T03:59:07.802450+00:00"
+  },
+  {
+   "creature": "swamp boss",
+   "shed": "adult skin, outgrown",
+   "became": "boss of the whole swamp, throne of drowned timber",
+   "run": 7,
+   "time": "2026-12-25T03:59:07.802476+00:00"
   }
  ]
 }

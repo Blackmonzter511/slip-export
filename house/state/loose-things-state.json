@@ -1,7 +1,7 @@
 {
   "created": "2026-12-07",
-  "runs": 18,
-  "index": 1,
+  "runs": 21,
+  "index": 0,
   "items": {
     "balloon": "workshop",
     "small truck": "attic",
@@ -10,5 +10,5 @@
     "matchbox": "low light room",
     "glider": "attic"
   },
-  "rider_index": 2
+  "rider_index": 5
 }

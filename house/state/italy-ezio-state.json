@@ -1,0 +1,261 @@
+{
+  "florins": {
+    "Grindoz": 0,
+    "Demoz": 41
+  },
+  "stock": {
+    "Grindoz": {
+      "deer hide": 1,
+      "meat": 2,
+      "antler": 2
+    },
+    "Demoz": {
+      "hare pelt": 1,
+      "meat": 1
+    }
+  },
+  "gear": {
+    "Grindoz": [],
+    "Demoz": [
+      {
+        "item": "deer hide gloves",
+        "date": "2026-12-26",
+        "wear": "bought from Silkledger, Florence tailor shop off the Arno"
+      }
+    ]
+  },
+  "villa": {
+    "Grindoz": {
+      "blacksmith": 0,
+      "tailor": 0,
+      "doctor": 0,
+      "art gallery": 0,
+      "bank": 0,
+      "well and mine": 0
+    },
+    "Demoz": {
+      "blacksmith": 0,
+      "tailor": 0,
+      "doctor": 0,
+      "art gallery": 0,
+      "bank": 0,
+      "well and mine": 0
+    }
+  },
+  "gear_path": {
+    "Grindoz": {
+      "sword": 0,
+      "dagger": 0,
+      "crossbow": 0,
+      "armor": 0,
+      "hidden blade, replica": 0
+    },
+    "Demoz": {
+      "sword": 0,
+      "dagger": 0,
+      "crossbow": 0,
+      "armor": 0,
+      "hidden blade, replica": 0
+    }
+  },
+  "leaps": [
+    {
+      "crew": "Demoz",
+      "place": "Venice, St Mark's Campanile",
+      "landing": "canal water",
+      "date": "2026-12-24",
+      "first_in_region": true
+    },
+    {
+      "crew": "Demoz",
+      "place": "Venice, St Mark's Campanile",
+      "landing": "canal water",
+      "date": "2026-12-25",
+      "first_in_region": false
+    }
+  ],
+  "last_round": "2026-12-25",
+  "rounds": 2,
+  "chart": {
+    "places": [
+      {
+        "name": "Florence",
+        "status": "real",
+        "note": "the Medici city: Duomo and Brunelleschi's dome, the Arno, bankers' palazzi. The Pazzi conspiracy struck in the cathedral in 1478 and Lorenzo lived \u2014 real. The game's Auditore bank and viewpoints are dressing."
+      },
+      {
+        "name": "Tuscany \u2014 Monteriggioni, San Gimignano",
+        "status": "real",
+        "note": "walled hill towns, cypress roads, vineyards and olive groves, San Gimignano's towers real stone. The Auditore villa at Monteriggioni is game dressing on a real town; rebuilding a town shop by shop was real work."
+      },
+      {
+        "name": "Venice",
+        "status": "real",
+        "note": "the lagoon republic: canals, gondolas, the Campanile, glass from Murano, ducats struck gold. Carnival masks real; the game's carnival assassination is shaped story."
+      },
+      {
+        "name": "Rome",
+        "status": "real",
+        "note": "Brotherhood's city, 1500-1507: Borgia Rome, the Tiber, Castel Sant'Angelo, ruins in the fields. Rodrigo and Cesare Borgia real; the Apple under the Vatican is game, Isu marked game."
+      },
+      {
+        "name": "Forli",
+        "status": "real",
+        "note": "Caterina Sforza held its fortress against real armies; the game borrows her fire and shapes the rest."
+      },
+      {
+        "name": "the Vatican vault",
+        "status": "game",
+        "note": "Minerva's message under St Peter's is game, Isu marked game; the basilica above it is real stone."
+      }
+    ],
+    "people": "Lorenzo de' Medici, Rodrigo and Cesare Borgia, Leonardo da Vinci, Machiavelli, Caterina Sforza \u2014 real people, game-shaped story. Ezio and the Auditore, the Templar conspiracy as shown \u2014 invented.",
+    "invention": "Ezio, Apple of Eden and Isu, hidden and poison blades, eagle-vision, the Leap of Faith as a safe fall \u2014 game. Cities, florins, ducats, wool and silk, marble, gondolas, hay carts \u2014 real."
+  },
+  "animals": {
+    "red deer": {
+      "rooms": [
+        129
+      ],
+      "materials": {
+        "deer hide": 1,
+        "meat": 2,
+        "antler": 2
+      },
+      "danger": 0.15,
+      "note": "Apennine-edge deer, lord's hunting in truth \u2014 poachers fed villages anyway, honest."
+    },
+    "wild boar": {
+      "rooms": [
+        129
+      ],
+      "materials": {
+        "boar hide": 1,
+        "boar tusk": 2
+      },
+      "danger": 0.45,
+      "note": "oak woods and vineyard edges; cinghiale on every Tuscan table that could afford it."
+    },
+    "Apennine wolf": {
+      "rooms": [
+        129
+      ],
+      "materials": {
+        "wolf pelt": 1
+      },
+      "danger": 0.4,
+      "note": "the real Italian wolf of the mountains, feared and hunted, a pelt priced like the risk."
+    },
+    "red fox": {
+      "rooms": [
+        129
+      ],
+      "materials": {
+        "fox pelt": 1
+      },
+      "danger": 0.1,
+      "note": "vineyard fox, fine red pelt for trim."
+    },
+    "brown hare": {
+      "rooms": [
+        129
+      ],
+      "materials": {
+        "hare pelt": 1,
+        "meat": 1
+      },
+      "danger": 0.05,
+      "note": "field snares off the cypress road; quiet earning."
+    },
+    "pheasant": {
+      "rooms": [
+        129
+      ],
+      "materials": {
+        "pheasant": 2,
+        "feathers": 1
+      },
+      "danger": 0.05,
+      "note": "bright birds in the stubble; feathers for fletching and hat work."
+    }
+  },
+  "recipes": {
+    "deer hide gloves": {
+      "cost": {
+        "deer hide": 2
+      },
+      "wear": "soft gloves, Florence workshop work"
+    },
+    "boar hide bracer": {
+      "cost": {
+        "boar hide": 2
+      },
+      "wear": "thick bracer, blade-arm guard"
+    },
+    "wolf pelt cloak": {
+      "cost": {
+        "wolf pelt": 1
+      },
+      "wear": "Apennine cloak, mountain cold"
+    },
+    "fox trim hood": {
+      "cost": {
+        "fox pelt": 1,
+        "wool": 1
+      },
+      "wear": "hood with real fox trim"
+    },
+    "steel stiletto": {
+      "cost": {
+        "steel": 2,
+        "walnut": 1
+      },
+      "wear": "belt stiletto, honest steel"
+    },
+    "wool cloak, dyed": {
+      "cost": {
+        "wool": 3
+      },
+      "wear": "Florentine wool, the trade that built the city"
+    },
+    "silk sash": {
+      "cost": {
+        "silk": 2
+      },
+      "wear": "Lucca silk, worn loud"
+    },
+    "marble cameo": {
+      "cost": {
+        "marble": 1
+      },
+      "wear": "Carrara marble cut small, art a crew can carry"
+    }
+  },
+  "sides": "Medici Florence men against Borgia Rome men, Pazzi knives between \u2014 the feud in Renaissance dress, never merged",
+  "leap_points": [
+    {
+      "place": "Florence, Giotto's Campanile",
+      "room": 129,
+      "landing": "hay cart",
+      "note": "the whole city and the dome first, then trust the fall \u2014 game tradition, marked game"
+    },
+    {
+      "place": "Venice, St Mark's Campanile",
+      "room": 133,
+      "landing": "canal water",
+      "note": "lagoon below, Robb's \"or water\" \u2014 Ezio's era adds the wet landing in game lore"
+    },
+    {
+      "place": "Rome, Castel Sant'Angelo",
+      "room": 133,
+      "landing": "Tiber water",
+      "note": "Borgia castle over the river; the fall is the deed, the soft landing is game kindness"
+    },
+    {
+      "place": "Monteriggioni wall tower",
+      "room": 129,
+      "landing": "leaf pile",
+      "note": "Tuscan leaves below the villa walls \u2014 the third landing the games teach, marked game"
+    }
+  ]
+}
